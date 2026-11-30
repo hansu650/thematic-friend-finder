@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "laterMain": "cbecc06548d90b30c41afbbad496ba18bb4ee922",
+  "applicationTree": "72fd3fcef18b27dffe599b228f5f6e6a471364cc",
+  "verifiedApplicationBlobs": 529,
+  "cmdFilesVerifiedAfterDeclaredLineEndingNormalization": [
+    "code/thematic-friend/mvnw.cmd"
+  ],
+  "mismatches": [],
+  "scope": "All tracked application files match the published identical application tree."
+}
