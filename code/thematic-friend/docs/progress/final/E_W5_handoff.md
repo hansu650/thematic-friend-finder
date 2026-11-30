@@ -2,7 +2,7 @@
 
 给秦天及相关复核成员，整理日期为 2026 年 11 月 30 日。
 
-记录通过 codex/e-w5-evidence-20261130 分支回交，主文件为 [E_evidence_and_review.md](./code/thematic-friend/docs/progress/final/E_evidence_and_review.md)。将本目录的 code 子目录按原相对路径放入团队仓库即可。若目标位置已有后续填写内容，应合并本轮章节并保留原内容。
+记录通过 [PR #31](https://github.com/hansu650/thematic-friend-finder/pull/31) 回交，主文件为 [E_evidence_and_review.md](https://github.com/hansu650/thematic-friend-finder/blob/codex/e-w5-evidence-20261130/code/thematic-friend/docs/progress/final/E_evidence_and_review.md)。将本目录的 code 子目录按原相对路径放入团队仓库即可。若目标位置已有后续填写内容，应合并本轮章节并保留原内容。
 
 本轮使用已发布的 85a03f96e7c13937663762473070c5bcc7b0c6a9 候选。79 项 Maven 测试通过，重建 JAR 与公布校验值相同。浏览器通过真实登录权限、回执隔离，以及屏蔽和解除后的同标识重试检查。操作者与自动化辅助已在记录中注明。
 
