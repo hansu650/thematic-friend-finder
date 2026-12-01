@@ -1,0 +1,31 @@
+Actual operator Codex. Run on 30 November 2026, Asia/Shanghai.
+Source 85a03f96e7c13937663762473070c5bcc7b0c6a9.
+Java Temurin 21.0.13+9. Maven Wrapper 3.10.0.
+Command .\mvnw.cmd --offline --batch-mode --no-transfer-progress "-Dmaven.repo.local=C:/Users/win11/Documents/ChatGPT/团队项目/E_第二周开发/code/thematic-friend/.cache/maven/repository" package
+Working directory W5-E-Acceptance/source/code/thematic-friend.
+JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8
+
+Initial sandbox attempt was incomplete.
+Surefire native stream recorded attach pipe access denied (5). No completed suite or process exit is claimed.
+Full original log and dumpstream retained locally.
+
+Retest on the same source outside the sandbox
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.534 s -- in com.example.thematicfriend.AIntegrationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.531 s -- in com.example.thematicfriend.ChangePasswordTests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.176 s -- in com.example.thematicfriend.ChatSendIdempotencyTests
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.878 s -- in com.example.thematicfriend.ConversationReadStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.580 s -- in com.example.thematicfriend.DemoConversationTests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.522 s -- in com.example.thematicfriend.DiscoveryRegressionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.290 s -- in com.example.thematicfriend.EnglishDeliveryTests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.339 s -- in com.example.thematicfriend.EventFlowTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.294 s -- in com.example.thematicfriend.LanguageTests
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.706 s -- in com.example.thematicfriend.PrototypeFlowTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.789 s -- in com.example.thematicfriend.ReportPermissionRegressionTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.203 s -- in com.example.thematicfriend.ThematicFriendApplicationTests
+[INFO] Tests run: 79, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  20.178 s
+[INFO] Finished at: 2026-11-30T17:16:16+08:00
+Recorded process exit code 0.
+JAR SHA-256 FBFAC88545ABF1B56B44F9249D8EF2E45D0E0CB50B3CCD19DBBC355DDC365273
+Full retest output retained locally.

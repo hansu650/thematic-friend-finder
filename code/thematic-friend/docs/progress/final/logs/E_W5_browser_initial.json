@@ -1,0 +1,745 @@
+{
+  "sourceCommit": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "operator": "Codex automated local browser check",
+  "startedAt": "2026-11-30T09:19:11.004Z",
+  "timezone": "Asia/Shanghai",
+  "localDate": "2026-11-30",
+  "jarSha256": "FBFAC88545ABF1B56B44F9249D8EF2E45D0E0CB50B3CCD19DBBC355DDC365273",
+  "node": "v24.22.3",
+  "javaVersion": "openjdk version \"21.0.13\" 2026-10-20 LTS\r\nOpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)\r\nOpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)",
+  "playwrightVersion": "1.62.1",
+  "settings": {
+    "profile": "demo",
+    "demoConversations": true,
+    "bindAddress": "127.0.0.1",
+    "chineseEnabled": false,
+    "configuredStaffMemberId": 1,
+    "database": "new isolated fictional H2 file database",
+    "credentials": "random per run, excluded from evidence",
+    "mode": "headless Edge",
+    "viewport": {
+      "width": 320,
+      "height": 800
+    },
+    "motion": "reduced"
+  },
+  "steps": [
+    {
+      "step": "E5-01 anonymous staff GET",
+      "actual": {
+        "route": "/staff/reports",
+        "status": 302,
+        "redirectPath": "/login"
+      }
+    },
+    {
+      "step": "E5-01 anonymous staff GET",
+      "actual": {
+        "route": "/staff/reports/1",
+        "status": 302,
+        "redirectPath": "/login"
+      }
+    },
+    {
+      "step": "Real form login",
+      "actual": {
+        "fictionalAccount": "demo_lin",
+        "resultingPath": "/explore"
+      }
+    },
+    {
+      "step": "Keyboard reaches fictional contact in Messages",
+      "actual": {
+        "tabCount": 10,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches conversation More",
+      "actual": {
+        "tabCount": 4,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches Report",
+      "actual": {
+        "tabCount": 1,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Report form mobile width",
+      "actual": {
+        "viewportWidth": 320,
+        "pageWidth": 320
+      }
+    },
+    {
+      "step": "Keyboard reaches Reason",
+      "actual": {
+        "tabCount": 4,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches Details",
+      "actual": {
+        "tabCount": 1,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches Save report",
+      "actual": {
+        "tabCount": 1,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Member Safety mobile width",
+      "actual": {
+        "viewportWidth": 320,
+        "pageWidth": 320
+      }
+    },
+    {
+      "step": "Real form login",
+      "actual": {
+        "fictionalAccount": "demo_su",
+        "resultingPath": "/explore"
+      }
+    },
+    {
+      "step": "Real form login",
+      "actual": {
+        "fictionalAccount": "demo_xu",
+        "resultingPath": "/explore"
+      }
+    },
+    {
+      "step": "E5-01 ordinary account STAFF boundary",
+      "actual": {
+        "account": "reporter demo_lin",
+        "statuses": {
+          "/staff/reports": 403,
+          "/staff/reports/1": 403,
+          "POST /staff/reports/1 with CSRF": 403
+        }
+      }
+    },
+    {
+      "step": "E5-01 ordinary account STAFF boundary",
+      "actual": {
+        "account": "target demo_su",
+        "statuses": {
+          "/staff/reports": 403,
+          "/staff/reports/1": 403,
+          "POST /staff/reports/1 with CSRF": 403
+        }
+      }
+    },
+    {
+      "step": "E5-01 ordinary account STAFF boundary",
+      "actual": {
+        "account": "unrelated demo_xu",
+        "statuses": {
+          "/staff/reports": 403,
+          "/staff/reports/1": 403,
+          "POST /staff/reports/1 with CSRF": 403
+        }
+      }
+    },
+    {
+      "step": "Real form login",
+      "actual": {
+        "fictionalAccount": "demo_zhou",
+        "resultingPath": "/explore"
+      }
+    },
+    {
+      "step": "Staff queue mobile width",
+      "actual": {
+        "viewportWidth": 320,
+        "pageWidth": 320
+      }
+    },
+    {
+      "step": "Keyboard reaches staff report link",
+      "actual": {
+        "tabCount": 1,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Staff detail mobile width",
+      "actual": {
+        "viewportWidth": 320,
+        "pageWidth": 320
+      }
+    },
+    {
+      "step": "Keyboard reaches Resolution",
+      "actual": {
+        "tabCount": 2,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches Internal note",
+      "actual": {
+        "tabCount": 1,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches Save resolution",
+      "actual": {
+        "tabCount": 1,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "E5-01 configured STAFF review",
+      "actual": {
+        "account": "demo_zhou",
+        "isolatedMemberId": 1,
+        "queueStatus": 200,
+        "resolutionStatus": 302,
+        "reviewStatus": "REVIEWED",
+        "ordinaryDeniedPOSTsLeftPending": true,
+        "actualLogin": "Spring Security username/password form"
+      }
+    },
+    {
+      "step": "E5-02 own receipt isolation",
+      "actual": {
+        "account": "reporter demo_lin",
+        "route": "/safety",
+        "status": 200,
+        "receiptCount": 1,
+        "ownReportDetailsPresent": true,
+        "internalNotePresent": false
+      }
+    },
+    {
+      "step": "E5-02 reporter receipt after review",
+      "actual": {
+        "labelBefore": "Recorded",
+        "labelAfter": "Recorded",
+        "reviewStatusDisclosed": false
+      }
+    },
+    {
+      "step": "E5-02 own receipt isolation",
+      "actual": {
+        "account": "target demo_su",
+        "route": "/safety",
+        "status": 200,
+        "receiptCount": 0,
+        "ownReportDetailsPresent": false,
+        "internalNotePresent": false
+      }
+    },
+    {
+      "step": "E5-02 own receipt isolation",
+      "actual": {
+        "account": "unrelated demo_xu",
+        "route": "/safety",
+        "status": 200,
+        "receiptCount": 0,
+        "ownReportDetailsPresent": false,
+        "internalNotePresent": false
+      }
+    },
+    {
+      "step": "Final English mode",
+      "actual": {
+        "requestedLanguage": "zh",
+        "documentLanguage": "en",
+        "languageSwitchCount": 0
+      }
+    },
+    {
+      "step": "E5-03 keyed send before boundary",
+      "actual": {
+        "firstStatus": 200,
+        "retryStatus": 200,
+        "firstServerId": 11,
+        "retryServerId": 11,
+        "clientMessageId": "5f62b46c-b07d-4af2-aa22-3b208d88044f",
+        "body": "Fictional W5 contact-boundary message.",
+        "singleTranscriptRow": true
+      }
+    },
+    {
+      "step": "Keyboard reaches More for blocking",
+      "actual": {
+        "tabCount": 4,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "Keyboard reaches Block person",
+      "actual": {
+        "tabCount": 3,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "E5-03 after block, reporter",
+      "actual": {
+        "read": 403,
+        "history": 403,
+        "keyedRetry": 403,
+        "acknowledgement": 403,
+        "conversation": 403,
+        "match": 403
+      }
+    },
+    {
+      "step": "E5-03 after block, target",
+      "actual": {
+        "read": 403,
+        "history": 403,
+        "keyedRetry": 403,
+        "acknowledgement": 403,
+        "conversation": 403,
+        "match": 403
+      }
+    },
+    {
+      "step": "Keyboard reaches Unblock",
+      "actual": {
+        "tabCount": 5,
+        "focusVisible": true,
+        "inViewportAndUncovered": true
+      }
+    },
+    {
+      "step": "E5-03 after unblock, reporter",
+      "actual": {
+        "read": 403,
+        "history": 403,
+        "keyedRetry": 403,
+        "acknowledgement": 403,
+        "conversation": 403,
+        "match": 403
+      }
+    },
+    {
+      "step": "E5-03 after unblock, target",
+      "actual": {
+        "read": 403,
+        "history": 403,
+        "keyedRetry": 403,
+        "acknowledgement": 403,
+        "conversation": 403,
+        "match": 403
+      }
+    },
+    {
+      "step": "E5-03 unblock outcome",
+      "actual": {
+        "postStatus": 302,
+        "blockRemoved": true,
+        "connectionRemainsClosed": true
+      }
+    }
+  ],
+  "failures": [
+    "Denied keyed retries preserved every persisted transcript row.\n+ actual - expected\n\n  [\n    {\n      body: 'Found a bookshop with a tiny record corner today.',\n+     clientMessageId: '15f09963-ea5f-4436-9195-74a27b892aa2',\n-     clientMessageId: null,\n      id: 9\n    },\n    {\n      body: 'Books and music in the same place? That sounds perfect.',\n      clientMessageId: '133a5793-8ac1-49ba-a36d-6303873db44f',\n"
+  ],
+  "assetAudit": [
+    {
+      "page": "Public home",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "loadedFonts": [
+        {
+          "family": "Neu",
+          "weight": "400"
+        },
+        {
+          "family": "Neu",
+          "weight": "500 600"
+        },
+        {
+          "family": "Neu",
+          "weight": "700 900"
+        },
+        {
+          "family": "Bumble",
+          "weight": "400 700"
+        },
+        {
+          "family": "Tiempos",
+          "weight": "400"
+        },
+        {
+          "family": "Modern",
+          "weight": "400"
+        },
+        {
+          "family": "FeeldEdge",
+          "weight": "100 500"
+        },
+        {
+          "family": "FeeldEdge",
+          "weight": "600 900"
+        },
+        {
+          "family": "Diatype",
+          "weight": "400"
+        }
+      ],
+      "referenceImages": [
+        {
+          "path": "/images/reference-sites/feeld-poster.jpg",
+          "loaded": true
+        },
+        {
+          "path": "/images/reference-sites/hinge-fountain.jpg",
+          "loaded": true
+        },
+        {
+          "path": "/images/reference-sites/bumble-card-1.jpg",
+          "loaded": true
+        },
+        {
+          "path": "/images/reference-sites/meetup-autumn.webp",
+          "loaded": true
+        }
+      ],
+      "referenceVideos": [
+        {
+          "path": "/images/reference-sites/feeld-hero.mp4",
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "page": "Privacy",
+      "route": "/privacy",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "loadedFonts": [
+        {
+          "family": "Neu",
+          "weight": "400"
+        },
+        {
+          "family": "Neu",
+          "weight": "500 600"
+        },
+        {
+          "family": "Neu",
+          "weight": "700 900"
+        },
+        {
+          "family": "Bumble",
+          "weight": "400 700"
+        },
+        {
+          "family": "Tiempos",
+          "weight": "600 800"
+        }
+      ],
+      "referenceImages": [],
+      "referenceVideos": []
+    },
+    {
+      "page": "Participant match",
+      "route": "/matches/3",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "loadedFonts": [
+        {
+          "family": "Neu",
+          "weight": "400"
+        },
+        {
+          "family": "Neu",
+          "weight": "500 600"
+        },
+        {
+          "family": "Neu",
+          "weight": "700 900"
+        },
+        {
+          "family": "Tiempos",
+          "weight": "600 800"
+        }
+      ],
+      "referenceImages": [],
+      "referenceVideos": []
+    },
+    {
+      "page": "Events",
+      "route": "/events",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "loadedFonts": [
+        {
+          "family": "Neu",
+          "weight": "400"
+        },
+        {
+          "family": "Neu",
+          "weight": "500 600"
+        },
+        {
+          "family": "Neu",
+          "weight": "700 900"
+        }
+      ],
+      "referenceImages": [],
+      "referenceVideos": []
+    },
+    {
+      "page": "Event detail",
+      "route": "/events/1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "loadedFonts": [
+        {
+          "family": "Neu",
+          "weight": "400"
+        },
+        {
+          "family": "Neu",
+          "weight": "500 600"
+        },
+        {
+          "family": "Neu",
+          "weight": "700 900"
+        }
+      ],
+      "referenceImages": [
+        {
+          "path": "/images/reference-sites/calendar.webp",
+          "loaded": true
+        },
+        {
+          "path": "/images/reference-sites/location.webp",
+          "loaded": true
+        }
+      ],
+      "referenceVideos": []
+    }
+  ],
+  "browserVersion": "158.0.4370.45",
+  "assetRequests": [
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/feeld-poster.jpg",
+      "type": "image",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/feeld-hero.mp4",
+      "type": "media",
+      "status": 206
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/hinge-fountain.jpg",
+      "type": "image",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/meetup-autumn.webp",
+      "type": "image",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/bumble-card-1.jpg",
+      "type": "image",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/FeeldEdge-Semibold.woff",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/FeeldEdge-Regular.woff",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/BumbleSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/Diatype-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/ModernEra-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/NeuSans-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/TiemposHeadline-Regular.woff",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/NeuSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Public home",
+      "path": "/images/reference-sites/fonts/NeuSans-Bold.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Privacy",
+      "path": "/images/reference-sites/fonts/NeuSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Privacy",
+      "path": "/images/reference-sites/fonts/TiemposHeadline-Semibold.woff",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Privacy",
+      "path": "/images/reference-sites/fonts/NeuSans-Bold.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Privacy",
+      "path": "/images/reference-sites/fonts/BumbleSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Privacy",
+      "path": "/images/reference-sites/fonts/NeuSans-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Participant match",
+      "path": "/images/reference-sites/fonts/NeuSans-Bold.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Participant match",
+      "path": "/images/reference-sites/fonts/NeuSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Participant match",
+      "path": "/images/reference-sites/fonts/NeuSans-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Participant match",
+      "path": "/images/reference-sites/fonts/TiemposHeadline-Semibold.woff",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Events",
+      "path": "/images/reference-sites/fonts/NeuSans-Bold.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Events",
+      "path": "/images/reference-sites/fonts/NeuSans-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Events",
+      "path": "/images/reference-sites/fonts/NeuSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Event detail",
+      "path": "/images/reference-sites/calendar.webp",
+      "type": "image",
+      "status": 200
+    },
+    {
+      "page": "Event detail",
+      "path": "/images/reference-sites/location.webp",
+      "type": "image",
+      "status": 200
+    },
+    {
+      "page": "Event detail",
+      "path": "/images/reference-sites/fonts/NeuSans-Medium.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Event detail",
+      "path": "/images/reference-sites/fonts/NeuSans-Regular.woff2",
+      "type": "font",
+      "status": 200
+    },
+    {
+      "page": "Event detail",
+      "path": "/images/reference-sites/fonts/NeuSans-Bold.woff2",
+      "type": "font",
+      "status": 200
+    }
+  ],
+  "finishedAt": "2026-11-30T09:19:24.957Z",
+  "exitCode": 1
+}
