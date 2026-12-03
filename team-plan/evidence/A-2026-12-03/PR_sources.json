@@ -1,0 +1,119 @@
+{
+  "checkedDate": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "beforeThisUpdateMain": "b51dd26c71573a2efd0e0e06a996b72df2f3a66d",
+  "prs": [
+    {
+      "number": 30,
+      "title": "[W5][A] Record the integrated candidate and sourced video outline",
+      "head": "w5/a-candidate-record",
+      "created": "2026-11-28T13:03:15Z",
+      "merged": "2026-11-28T13:03:48Z",
+      "sha": "cbecc06548d90b30c41afbbad496ba18bb4ee922"
+    },
+    {
+      "number": 29,
+      "title": "[W5][A] Fix candidate startup in a fresh PowerShell process",
+      "head": "w5/a-candidate-startup",
+      "created": "2026-11-28T12:51:22Z",
+      "merged": "2026-11-28T12:53:04Z",
+      "sha": "85a03f96e7c13937663762473070c5bcc7b0c6a9"
+    },
+    {
+      "number": 28,
+      "title": "[W5][A] Package versioned candidates with verified English startup",
+      "head": "w5/a-candidate-package",
+      "created": "2026-11-28T12:43:58Z",
+      "merged": "2026-11-28T12:45:20Z",
+      "sha": "44e0645208856d4a517ccd359359be78f84d4126"
+    },
+    {
+      "number": 27,
+      "title": "[W5][A] Prepare dated evidence and integration handover",
+      "head": "w5/a-evidence-handover",
+      "created": "2026-11-28T12:19:56Z",
+      "merged": "2026-11-28T12:31:28Z",
+      "sha": "c86760bde13c91321ec031ff2ead3134aa603233"
+    },
+    {
+      "number": 26,
+      "title": "[W5][A] Make retry actionable and recover from full events",
+      "head": "w5/a-recovery-readiness",
+      "created": "2026-11-28T12:14:22Z",
+      "merged": "2026-11-28T12:30:56Z",
+      "sha": "2cd29593222f27f276f9a7f0a99eff686c84d276"
+    },
+    {
+      "number": 22,
+      "title": "Show RSVP confirmation and animate the chat sticker picker",
+      "head": "w4/a-confirmation-motion",
+      "created": "2026-11-20T03:04:26Z",
+      "merged": "2026-11-20T03:06:32Z",
+      "sha": "05532a19db852e516629303f770afa141b672cb0"
+    },
+    {
+      "number": 19,
+      "title": "Add five motion effects with reduced-motion support",
+      "head": "w3/a-motion-polish",
+      "created": "2026-11-14T10:20:26Z",
+      "merged": "2026-11-14T10:23:15Z",
+      "sha": "90d6b6d9bdee2644f0a9aae3675932df8d46a980"
+    },
+    {
+      "number": 18,
+      "title": "Record three completed Trello deliverables after PR #17",
+      "head": "w3/a-release-board-record",
+      "created": "2026-11-14T09:34:05Z",
+      "merged": "2026-11-14T09:36:15Z",
+      "sha": "1bb0a95ea88a382ac2e798046e5af52d028206bb"
+    },
+    {
+      "number": 17,
+      "title": "Fix Windows backup recovery and publish verified six-week design plan",
+      "head": "w3/a-verification-design",
+      "created": "2026-11-14T09:18:12Z",
+      "merged": "2026-11-14T09:22:01Z",
+      "sha": "cafbccfa064252ea69245d1560145adf2da1a2c3"
+    },
+    {
+      "number": 15,
+      "title": "Publish reference UI and update Scrum ownership",
+      "head": "w2/a-reference-polish",
+      "created": "2026-11-13T07:10:38Z",
+      "merged": "2026-11-13T07:12:34Z",
+      "sha": "91d3b324bd522152bd34e9af44ffb6e1a683d1cb"
+    },
+    {
+      "number": 12,
+      "title": "[W2][A] Refresh Mingle cards and mobile navigation",
+      "head": "w2/a-ui-refresh",
+      "created": "2026-11-13T00:51:28Z",
+      "merged": "2026-11-13T01:46:49Z",
+      "sha": "c9178af876d33640c01db4dd1c9fc87d303129eb"
+    },
+    {
+      "number": 9,
+      "title": "[W2][A] Refine discovery, recovery and shared-flow integration checks",
+      "head": "w2/a-discovery",
+      "created": "2026-11-06T04:45:28Z",
+      "merged": "2026-11-09T00:48:38Z",
+      "sha": "c9d1b7836c4dab4ac73f486309002ac669b8270a"
+    },
+    {
+      "number": 8,
+      "title": "Publish Mingle Java baseline and six named development handoffs",
+      "head": "w2/a-baseline",
+      "created": "2026-11-06T03:25:44Z",
+      "merged": "2026-11-06T04:08:05Z",
+      "sha": "0d2ea54d04311b7c45ed5515b0be0266f8576226"
+    },
+    {
+      "number": 1,
+      "title": "[W1][A] 发现与筛选调研",
+      "head": "w1/a-research",
+      "created": "2026-11-02T02:06:20Z",
+      "merged": "2026-11-02T02:09:26Z",
+      "sha": "92f6eb2653d67cb09f03a53ea638793de28d70d7"
+    }
+  ]
+}

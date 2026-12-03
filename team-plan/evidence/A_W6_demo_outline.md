@@ -1,5 +1,7 @@
 # A's video contribution — sourced working outline
 
+> Archive navigation updated 3 December 2026: this 28 November outline is retained as history. Use the [approved 30-slide presentation and current script](./A-2026-12-03/README.md) for the current demonstration, with 22 main slides budgeted at 14 minutes and eight hidden appendices. The time budget is not a measured rehearsal.
+
 Prepared 28 November 2026 with Codex assistance. This is a technical speaking outline for Qin Tian, not a record that he has already presented it or a completed personal reflection. Use the chosen candidate's actual screens; replace pending conclusions only after the evidence returns.
 
 ## Five facts available now
