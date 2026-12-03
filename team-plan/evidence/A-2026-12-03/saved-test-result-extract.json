@@ -1,0 +1,161 @@
+{
+  "preparedDate": "2026-12-03",
+  "type": "Extract of existing results, not a new execution",
+  "actualOperator": "Codex technical checks on the available desktop",
+  "candidateSource": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "jarSha256": "fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273",
+  "java": {
+    "tests": 79,
+    "classes": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": [
+      {
+        "name": "com.example.thematicfriend.AIntegrationTests",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.ChangePasswordTests",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.ChatSendIdempotencyTests",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.ConversationReadStateTests",
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.DemoConversationTests",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.DiscoveryRegressionTests",
+        "tests": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.EnglishDeliveryTests",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.EventFlowTests",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.LanguageTests",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.PrototypeFlowTests",
+        "tests": 16,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.ReportPermissionRegressionTests",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.example.thematicfriend.ThematicFriendApplicationTests",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "sourceSha256": "ef83609a3458ead78edbbc7b06b4c72b51de6a3b062eda4ad572693a566e3b48"
+  },
+  "nativeJUnitSubset": 8,
+  "runs": [
+    {
+      "sourceFilename": "browser-results.json",
+      "sourceSha256": "b226af2c0e1f67e4eb11d45c76a49a19b3b7fc9cda9b8a898c6c563292fb4eee",
+      "startedAtUTC": "2026-12-02T00:32:16.6549152Z",
+      "completedAtUTC": "2026-12-02T00:32:54.1360535Z",
+      "mode": "browser",
+      "failedCommands": 0,
+      "runs": [
+        {
+          "name": "browser-response-loss-and-keyboard-retry",
+          "exitCode": 0
+        },
+        {
+          "name": "browser-event-capacity-and-english-mode",
+          "exitCode": 0
+        }
+      ]
+    },
+    {
+      "sourceFilename": "backup-results.json",
+      "sourceSha256": "3cf37e428b395ea1297c2d32a0d4b4aebcb3cc8fc9aca8d0452b642b61985375",
+      "startedAtUTC": "2026-12-02T00:33:47.1171375Z",
+      "completedAtUTC": "2026-12-02T00:34:30.0298908Z",
+      "mode": "backup",
+      "failedCommands": 0,
+      "runs": [
+        {
+          "name": "backup-path-and-checksum-safety",
+          "exitCode": 0
+        },
+        {
+          "name": "real-h2-backup-restore",
+          "exitCode": 0
+        }
+      ]
+    },
+    {
+      "sourceFilename": "candidate-results.json",
+      "sourceSha256": "5e9701df8132630aa4965d5a36b0c4ea7ffaa4d7d8d52bb73736a5b1da88188e",
+      "startedAtUTC": "2026-12-02T00:34:51.4590372Z",
+      "completedAtUTC": "2026-12-02T00:37:12.2460037Z",
+      "mode": "candidate",
+      "failedCommands": 0,
+      "runs": [
+        {
+          "name": "actual-zip-start-restart-and-isolation",
+          "exitCode": 0
+        }
+      ]
+    }
+  ],
+  "scopeNotes": [
+    "11 retry assertions and 5 separate event/recovery assertions are distinct browser batches.",
+    "Backup script: 6 PASS and one deliberate Maven SKIP; separate real-H2 exercise: 4 PASS.",
+    "Actual extracted ZIP: 4 groups.",
+    "Terminal screenshots replay the saved logs and are not extra executions.",
+    "Original machine-specific executable/output paths omitted in this labelled extract; original JSON hashes are supplied."
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "preparedDate": "2026-12-03",
+  "operator": "Codex",
+  "approvedWebsiteUnchanged": true,
+  "approvedPresentationUnchanged": true,
+  "newApplicationTestsRun": false,
+  "copiedImages": [
+    {
+      "file": "images/evidence-C01_trello_in_progress_framed.png",
+      "sha256": "17caaecb5d5a6eed7f92a6cd269be989ec56769391c1ae46fc6f133d43d68511",
+      "bytes": 477351,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C01_trello_in_progress_framed.png",
+      "captureDateShanghai": "2026-12-01 22:06:20",
+      "caption": "Current board before evidence/status reconciliation; A integration remains Doing; W6 remains pending; existing published deliverables are in Done.",
+      "fullOriginalSha256": "8bac005fb8c9f4fb1aa3ce7928e3df70851aa5530955e2a5b4ce6aa3d2628583",
+      "sourceUrl": "https://trello.com/b/j4LiifAK/mingle-team-kanban"
+    },
+    {
+      "file": "images/evidence-C02_a_role_and_ownership_framed.png",
+      "sha256": "374ef059aeacab7cee8ed32e31750d6def9bc0fb39e3fc5378fcf17cbcd73ae6",
+      "bytes": 200571,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C02_a_role_and_ownership_framed.png",
+      "captureDateShanghai": "2026-12-01 22:11:39",
+      "caption": "A task card as viewed on 1 December: owner, integration/release role and AI-assisted implementation disclosure; description last updated 14 November.",
+      "fullOriginalSha256": "4bbdfb755ca1caaeb96031a8a9884f73151e5f018e0f885cb3a59ac9ac0fadc9",
+      "sourceUrl": "https://trello.com/c/YQhFPGKX/1-a-qin-tian-integration-release"
+    },
+    {
+      "file": "images/evidence-C03_a_acceptance_checklist_framed.png",
+      "sha256": "4d9b95fb93e045bdf7a492041a15ed7b4c703c8a872d01dce35484342de4e7fb",
+      "bytes": 193931,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C03_a_acceptance_checklist_framed.png",
+      "captureDateShanghai": "2026-12-01 22:12:21",
+      "caption": "A acceptance checklist viewed on 1 December: 1/4 checked; owner acceptance, peer review/reproduction and real Scrum/release evidence remain unchecked.",
+      "fullOriginalSha256": "f9d492eaa3c40bdae7d8620158a8d2d7bfa16be2805b48e75f157629abc01a48",
+      "sourceUrl": "https://trello.com/c/YQhFPGKX/1-a-qin-tian-integration-release"
+    },
+    {
+      "file": "images/evidence-C04_pr26_integration_recovery_framed.png",
+      "sha256": "94c0dbdcdd0046803746d90aeb3528ad690d23376e7722b3a4c5a0f5c5869d7d",
+      "bytes": 390834,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C04_pr26_integration_recovery_framed.png",
+      "captureDateShanghai": "2026-12-01 22:13:11",
+      "caption": "Merged PR 26: actionable chat retry, full-event recovery, reconciliation preserving B PR25 and D PR21, and recorded automated verification; peer review is not claimed.",
+      "fullOriginalSha256": "eafca2bf0ba9c1b6446bc4a1ee11ee8ae75ae6f6ebb78136bdadc76c30e72ea9",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/pull/26"
+    },
+    {
+      "file": "images/evidence-C05_pr29_real_failure_and_fix_framed.png",
+      "sha256": "53d5d22a3278156430c24755728b2098d32e7cdae64d569d2a171519f873ee69",
+      "bytes": 323176,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C05_pr29_real_failure_and_fix_framed.png",
+      "captureDateShanghai": "2026-12-01 22:13:58",
+      "caption": "Merged PR29 records a real packaged-candidate startup failure, its native-process exit-code cause, a regression that failed before the fix, and 10 passing candidate groups afterward.",
+      "fullOriginalSha256": "e67ad5513d14be3895f1a58140de708b7c65068566ef80a424fe3dbf1eb97b5e",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/pull/29"
+    },
+    {
+      "file": "images/evidence-C06_pr29_regression_and_code_framed.png",
+      "sha256": "4c5b45c591449981f323c91e7ed5c9576c90bf745be7514571919c9f8453e480",
+      "bytes": 351263,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C06_pr29_regression_and_code_framed.png",
+      "captureDateShanghai": "2026-12-01 22:14:54",
+      "caption": "Actual PR29 diff: a fresh-process CAND-10 regression and capture of native Java output plus exit code before selecting the version line.",
+      "fullOriginalSha256": "9da59004f660ddedd4adea403a2f06860916ab43719d6745c346adecea5d3e68",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/pull/29/changes"
+    },
+    {
+      "file": "images/evidence-C07_candidate_ci_summary_framed.png",
+      "sha256": "3c8b48dc3dd3118b70c9257e3ac05830d881f46b1c1ad2d5d2559fcccac022a5",
+      "bytes": 216730,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C07_candidate_ci_summary_framed.png",
+      "captureDateShanghai": "2026-12-01 22:15:54",
+      "caption": "Candidate source 85a03f9, CI run 55: verify, backup-windows and candidate-windows succeeded. GitHub also displays non-failing action-runtime warnings.",
+      "fullOriginalSha256": "764fcbed384082949cb83a3c32964463fe7a5253d0d9ace170bd41888fbdac1c",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/actions/runs/46146854821"
+    },
+    {
+      "file": "images/evidence-C08_ci_java_79_tests_framed.png",
+      "sha256": "d6e8a8d0b44639d2293f8a3fbb3f75901b97a635eebd46b9f8876e34270e597f",
+      "bytes": 268775,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C08_ci_java_79_tests_framed.png",
+      "captureDateShanghai": "2026-12-01 22:17:49",
+      "caption": "Actual GitHub Actions log for candidate source: 79 Java tests, zero failures/errors/skipped, BUILD SUCCESS, finished 28 November 2026; captured on 1 December.",
+      "fullOriginalSha256": "0acd6c3c7e6414943f6444e85c60f8d049d5467c6974f5960552c9f6422db638",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/actions/runs/46146854821/job/140984683776"
+    },
+    {
+      "file": "images/evidence-C09_ci_candidate_10_groups_framed.png",
+      "sha256": "71c8614c3c9500a4f7bf73e2f2a351f31bcd6eeab841de75181d59215c87bd45",
+      "bytes": 236014,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C09_ci_candidate_10_groups_framed.png",
+      "captureDateShanghai": "2026-12-01 22:18:53",
+      "caption": "Actual candidate-windows log: all 10 candidate groups passed, including source/JAR consistency, English launch, data protection, occupied-port rejection and fresh PowerShell handling.",
+      "fullOriginalSha256": "737c54d7451700851d9fba01e795afb6836f5b8122d7b17e416576a9436324ef",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/actions/runs/46146854821/job/140984683698"
+    },
+    {
+      "file": "images/evidence-C10_candidate_identity_framed.png",
+      "sha256": "eb7152a2f33dd66ce519b4b6b2f4ded4d8109b931e441644dcf89462a1a259ec",
+      "bytes": 205644,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C10_candidate_identity_framed.png",
+      "captureDateShanghai": "2026-12-01 22:20:15",
+      "caption": "Versioned 28 November candidate handover: source commit, application tree, JAR/source/ZIP hashes and English runtime policy; explicitly prepared for team acceptance, not a frozen final release.",
+      "fullOriginalSha256": "7647e34d30bfafb2487db6ebeb9982ca94c36ef1ca848c95712db74d8cfd8484",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/blob/cbecc06548d90b30c41afbbad496ba18bb4ee922/team-plan/evidence/2026-11-28-candidate/README.md"
+    },
+    {
+      "file": "images/evidence-C11_candidate_runtime_checks_framed.png",
+      "sha256": "3d64ba28680fd9b9e69b74074f129ad784e7629ba5be516103f0d90bff910600",
+      "bytes": 258102,
+      "source": "output/Mingle_A_证据截图_2026-12-01/images/C11_candidate_runtime_checks_framed.png",
+      "captureDateShanghai": "2026-12-01 22:21:28",
+      "caption": "Versioned candidate handover records RC-START, RC-DATA, RC-RESTART and RC-ISOLATION, with the controlled-test scope and independent-reproduction limitation stated explicitly.",
+      "fullOriginalSha256": "5a07c8444b4d8614d4352f23afb8e52f09945e24366c989f460e4eac736ad7bd",
+      "sourceUrl": "https://github.com/hansu650/thematic-friend-finder/blob/cbecc06548d90b30c41afbbad496ba18bb4ee922/team-plan/evidence/2026-11-28-candidate/README.md"
+    },
+    {
+      "file": "images/code-C01_match_controller_framed.png",
+      "sha256": "e6cd445f102a1d63fb4d8f644928375b2521dfbba9d309d08f67da1cba16c761",
+      "bytes": 170403,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/C01_match_controller_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "MatchController 权限检查代码；代码图本身不是运行通过证据。"
+    },
+    {
+      "file": "images/code-C02_discovery_filter_framed.png",
+      "sha256": "a84f79606cc88ceb2c318a3a6e1308d450afbb1b5bca035d6930ff9dc02ef492",
+      "bytes": 236702,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/C02_discovery_filter_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "DiscoveryController 恢复链接保留筛选条件。"
+    },
+    {
+      "file": "images/code-C03_chat_retry_framed.png",
+      "sha256": "9e2ee0eef97af9eca6b705c56037ebc01e5686198d758ff5fdc38b4888f4530d",
+      "bytes": 194565,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/C03_chat_retry_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "原生 Retry 按钮与同一逻辑发送对象。"
+    },
+    {
+      "file": "images/code-C04_integration_permissions_framed.png",
+      "sha256": "29f8b17556f31e460122d7707cbd7b959e1f5b1e6a2dd146231b8e7868954f3d",
+      "bytes": 309373,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/C04_integration_permissions_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "关闭会话后双方的权限断言。"
+    },
+    {
+      "file": "images/code-I01_idea_maven_79_framed.png",
+      "sha256": "bc5a2cea22675434a0e36ada895981e3adb96f410918b768e5ee75a3813dd0cd",
+      "bytes": 80885,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/I01_idea_maven_79_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "IDEA Maven：79 项，0 failure/error/skip，12 个类；2026-12-02 08:31:59 +08:00 完成。"
+    },
+    {
+      "file": "images/code-I02_idea_junit_8_framed.png",
+      "sha256": "96f0f07dfc59328c90617dcb332a4b3915a64308d79496464f7f0015eaa4e55b",
+      "bytes": 198676,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/I02_idea_junit_8_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "IDEA 原生 JUnit：8 项通过、exit 0；这是 79 项的子集。"
+    },
+    {
+      "file": "images/code-T01_browser_checks_framed.png",
+      "sha256": "43227581f099df451260df160fcc4475ecec68d6be23703aa86ab25f90125496",
+      "bytes": 184079,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/T01_browser_checks_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "真实终端回显已保存结果：11 项 Retry 与另 5 项恢复检查；回显不是新执行。"
+    },
+    {
+      "file": "images/code-T02_backup_restore_framed.png",
+      "sha256": "cf2886a45a2a52708a47dbfaacfcd603c837ac5ece9dbbf45f64202ac0495dbd",
+      "bytes": 138506,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/T02_backup_restore_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "真实终端回显：备份脚本 6 PASS/1 个刻意 SKIP；另一次真实 H2 还原 4 PASS。"
+    },
+    {
+      "file": "images/code-T03_candidate_archive_framed.png",
+      "sha256": "f4c05b0dd34becad5a32db13a5859ddc5ec055958f0598842d9ebd50fced78e4",
+      "bytes": 88620,
+      "source": "output/Mingle_A_代码与测试截图_2026-12-02/images/T03_candidate_archive_framed.png",
+      "captureDateShanghai": "2026-12-02",
+      "caption": "真实终端回显：实际 ZIP 启动、18 条英文活动、重启及隔离数据 4 组通过。"
+    },
+    {
+      "file": "images/product-S01_explore_framed.png",
+      "sha256": "06671bbc4e2b57e938e7762ac2fc4d9375b0823513e7026dffd2c4bc06fc6dc9",
+      "bytes": 1428185,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S01_explore_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "当前探索页；是页面截图，不是需求验证。"
+    },
+    {
+      "file": "images/product-S03_discovery_framed.png",
+      "sha256": "326976a4f0ab938e38cd0c917bdea49bc84ff2cfcf0f8356650376690829411e",
+      "bytes": 463507,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S03_discovery_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "当前共同兴趣与筛选页面。"
+    },
+    {
+      "file": "images/product-S04_recipient_unread_framed.png",
+      "sha256": "7ff9770efb2060e958b157909d219f2d664b91f705e0d9cd546f03a84e530be0",
+      "bytes": 114011,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S04_recipient_unread_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "接收方账号实际显示未读状态。"
+    },
+    {
+      "file": "images/product-S05_received_message_framed.png",
+      "sha256": "81c171fef4a62e4a4ac1e27c45ab44283651110e1e7d95419adcbff37c178cee",
+      "bytes": 101572,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S05_received_message_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "接收方打开同一条测试消息。"
+    },
+    {
+      "file": "images/product-S06_delivery_unconfirmed_framed.png",
+      "sha256": "4a8c7438924b4d76dbdf3bc54b21131f5996a9a061def29a23e893f64ccdb5ea",
+      "bytes": 112768,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S06_delivery_unconfirmed_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "受控丢失回执后显示 Delivery unconfirmed 与 Retry。"
+    },
+    {
+      "file": "images/product-S07_retry_confirmed_framed.png",
+      "sha256": "739138e455000beb59fcc5de67c26abdc69354bf2d2b5f039b38cf7ca35e68e0",
+      "bytes": 108433,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S07_retry_confirmed_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "相同 logical ID 重试得到确认；保存行数见原运行记录。"
+    },
+    {
+      "file": "images/product-S08_events_framed.png",
+      "sha256": "05a1156bc158f9e61fde8a2bd2240927ad3a57ba04b13031b114240ba4105da6",
+      "bytes": 1414506,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S08_events_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "当前活动页加载；不是参加真人活动的证据。"
+    },
+    {
+      "file": "images/product-S09_safety_framed.png",
+      "sha256": "14811aebc5399f7bfcaf9bbca03683d21f0562e0cb1bffa121cdb3937b3f6416",
+      "bytes": 103291,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S09_safety_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "安全页加载状态；完整权限结果另见 E #31。"
+    },
+    {
+      "file": "images/product-S10_profile_unsaved_settled_framed.png",
+      "sha256": "ddddc31bd1f673f1400511ca54285ee714e0e3bd5011beef218824fd6ad3d8d6",
+      "bytes": 152858,
+      "source": "output/Mingle_W6_展示截图与PPT_2026-12-01/images/S10_profile_unsaved_settled_framed.png",
+      "captureDateShanghai": "2026-12-01",
+      "caption": "等待状态稳定后的未保存预览；替代较早 S02 画面。"
+    }
+  ],
+  "presentation": {
+    "file": "Mingle_Group2_30_slides_2026-12-02.pptx",
+    "sha256": "eb8d0ac822246a57e1224f1fd4a580e64cb657b3f6d4b2032206e1443d7b3269",
+    "bytes": 17317660
+  },
+  "script": {
+    "originalSha256": "d6f268ff3f409d97c2ab0f60dba971f5668ca00959adb10f54e391298edbaaea",
+    "mainSlides": 22,
+    "hiddenAppendices": 8,
+    "plannedSeconds": 840,
+    "measuredRehearsal": false
+  }
+}
