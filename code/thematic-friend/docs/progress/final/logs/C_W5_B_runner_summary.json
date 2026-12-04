@@ -1,0 +1,179 @@
+{
+  "initial": {
+    "candidate": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+    "jarSha256": "4c849386ccdbdfef668ba45c8715af48c343b53c6f30547097b3890be6b13428",
+    "browser": "158.0.8127.89",
+    "startedAt": "2026-12-04T00:28:50.061Z",
+    "finishedAt": "2026-12-04T00:33:29.390Z",
+    "exitCode": 1,
+    "inboxGeometry": [
+      {
+        "width": 1440,
+        "workspace": {
+          "left": 120,
+          "right": 1320,
+          "width": 1200
+        },
+        "pane": {
+          "left": 121,
+          "right": 471,
+          "width": 350
+        },
+        "controls": [
+          {
+            "tag": "INPUT",
+            "left": 145,
+            "right": 446,
+            "width": 301
+          },
+          {
+            "tag": "A",
+            "left": 145,
+            "right": 446,
+            "width": 301
+          },
+          {
+            "tag": "A",
+            "left": 145,
+            "right": 446,
+            "width": 301
+          }
+        ]
+      },
+      {
+        "width": 390,
+        "workspace": {
+          "left": 20,
+          "right": 370,
+          "width": 350
+        },
+        "pane": {
+          "left": 21,
+          "right": 369,
+          "width": 348
+        },
+        "controls": [
+          {
+            "tag": "INPUT",
+            "left": 41,
+            "right": 349,
+            "width": 308
+          },
+          {
+            "tag": "A",
+            "left": 41,
+            "right": 349,
+            "width": 308
+          },
+          {
+            "tag": "A",
+            "left": 41,
+            "right": 349,
+            "width": 308
+          }
+        ]
+      },
+      {
+        "width": 320,
+        "workspace": {
+          "left": 16,
+          "right": 304,
+          "width": 288
+        },
+        "pane": {
+          "left": 17,
+          "right": 303,
+          "width": 286
+        },
+        "controls": [
+          {
+            "tag": "INPUT",
+            "left": 37,
+            "right": 283,
+            "width": 246
+          },
+          {
+            "tag": "A",
+            "left": 37,
+            "right": 283,
+            "width": 246
+          },
+          {
+            "tag": "A",
+            "left": 37,
+            "right": 283,
+            "width": 246
+          }
+        ]
+      }
+    ],
+    "reducedObservations": null,
+    "checks": [
+      {
+        "id": "B-W4-INBOX",
+        "status": "PASS",
+        "detail": "Seeded conversation previews, search and contact rows remain inside the visible pane at 1440/390/320 px; inner clipping is checked as well as document overflow.",
+        "error": null
+      },
+      {
+        "id": "B-W4-KEYBOARD-390",
+        "status": "PASS",
+        "detail": "Keyboard login, profile edit/reset/save, Meet control, event save and conversation send; 30/300-character profile; no document overflow; final English mode.",
+        "error": null
+      },
+      {
+        "id": "B-W4-KEYBOARD-320",
+        "status": "PASS",
+        "detail": "Keyboard login, profile edit/reset/save, Meet control, event save and conversation send; 30/300-character profile; no document overflow; final English mode.",
+        "error": null
+      },
+      {
+        "id": "B-W4-HISTORY",
+        "status": "PASS",
+        "detail": "109 ordered, unique messages after keyboard history load; no chat arrival effect on history or two subsequent polls.",
+        "error": null
+      },
+      {
+        "id": "B-W4-REDUCED-PREFERENCES",
+        "status": "FAIL",
+        "detail": null,
+        "error": "page.waitForNavigation: Timeout 12000ms exceeded."
+      }
+    ]
+  },
+  "focusedRetest": {
+    "candidate": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+    "jarSha256": "4c849386ccdbdfef668ba45c8715af48c343b53c6f30547097b3890be6b13428",
+    "browser": "158.0.8127.89",
+    "startedAt": "2026-12-04T00:34:44.296Z",
+    "finishedAt": "2026-12-04T00:35:25.289Z",
+    "exitCode": 0,
+    "inboxGeometry": null,
+    "reducedObservations": [
+      {
+        "mode": "manual",
+        "manual": "reduced",
+        "system": false,
+        "setting": "reduced",
+        "reduced": true,
+        "effects": []
+      },
+      {
+        "mode": "system",
+        "manual": null,
+        "system": true,
+        "setting": "reduced",
+        "reduced": true,
+        "effects": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "B-W4-REDUCED-PREFERENCES",
+        "status": "PASS",
+        "detail": "Manual preference with OS no-preference, then independent OS reduce with manual unchecked; profile save and keyboard message send remain usable at 320 px; no JavaScript chat arrival animation and only at-most-0.01 ms CSS transitions.",
+        "error": null
+      }
+    ]
+  }
+}

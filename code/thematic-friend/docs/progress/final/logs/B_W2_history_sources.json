@@ -1,0 +1,36 @@
+{
+  "preparedOn": "2026-12-04",
+  "operator": "Codex",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "number": 6,
+      "url": "https://github.com/hansu650/thematic-friend-finder/pull/6",
+      "title": "[W1][B] Interface and Navigation Research",
+      "author": "Tryitaga1n",
+      "branch": "w1/b-research",
+      "headSha": "a54a17cf3a6069ed27db2da9aaf46ff71dfb9e04",
+      "mergeCommit": "ab2edaea4685e2e2f2a9c27af567f8bf1c83fa54",
+      "createdAtUTC": "2026-11-06T01:49:41Z",
+      "mergedAtUTC": "2026-11-06T02:00:32Z",
+      "createdAtShanghai": "2026-11-06T09:49:41.000+08:00",
+      "mergedAtShanghai": "2026-11-06T10:00:32.000+08:00",
+      "merged": true
+    },
+    {
+      "number": 16,
+      "url": "https://github.com/hansu650/thematic-friend-finder/pull/16",
+      "title": "[W2][B] Add live profile preview and accessible interest selection",
+      "author": "Milkwort-father",
+      "branch": "w2/b-interface",
+      "headSha": "b8e2e394ad3c122be01a18bc32d3097657d93a7d",
+      "mergeCommit": "7764f0eb3ecd3465f264fdf80b0fe92e13aaa751",
+      "createdAtUTC": "2026-11-13T08:38:47Z",
+      "mergedAtUTC": "2026-11-13T08:49:37Z",
+      "createdAtShanghai": "2026-11-13T16:38:47.000+08:00",
+      "mergedAtShanghai": "2026-11-13T16:49:37.000+08:00",
+      "merged": true
+    }
+  ],
+  "attributionCaveat": "PR #6 original document names B (Ziyue Zhou); Wang Yikai's personal participation is unconfirmed."
+}

@@ -1,0 +1,40 @@
+{
+  "week": "W3",
+  "preparedAt": "2026-12-04T01:21:17.656393+00:00",
+  "operator": "Codex automated technical work; personal and human-review items pending",
+  "sourceCommit": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "readingRevision": "921b4acb6fad14fdcf26445321dcb2544b62a888",
+  "fragment": "B_W3_EVIDENCE_FRAGMENT.md",
+  "fragmentSha256": "4f625682334824177f159014ee5b4ead9989cfb2be4e6f1314ca57a5601795d2",
+  "supportingFiles": [
+    {
+      "path": "logs/B_W3_profile_results.json",
+      "sha256": "95713365a9806a4502ec50912a1d1ab7d40bfaf222087c48e071a074401fd7e6",
+      "sourceFile": "results.json",
+      "sourceSha256": "4ce1efd93c0866c08725a5c2c6babfef1d2f6a47eba72e4428d92477c85f65aa",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W3_profile_console.log",
+      "sha256": "2535857bf6aa11d960ef389cc87fee4f26cd94d8cfa600c9f4f55bb6ad86db75",
+      "sourceFile": "B_W3_profile_console.log",
+      "sourceSha256": "2b40fc32ae7f1f0fa578aa4013c51b15d9081ccf5c12c61b3ad9353e90e65ba4",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "images/B_W3_preview.png",
+      "sha256": "3f42a4549495ccfd06c506067059cf5f2d7375f33c791ed562d0c4f71a683598",
+      "sourceFile": "B_normal.png",
+      "sourceSha256": "3f42a4549495ccfd06c506067059cf5f2d7375f33c791ed562d0c4f71a683598",
+      "note": "Unmodified native capture"
+    },
+    {
+      "path": "images/B_W3_interest_limit.png",
+      "sha256": "00afb403da72b8e86be4967297b6289b6e9938cbc2f5bb6d4951b5292da004ec",
+      "sourceFile": "B_boundary.png",
+      "sourceSha256": "00afb403da72b8e86be4967297b6289b6e9938cbc2f5bb6d4951b5292da004ec",
+      "note": "Unmodified native capture"
+    }
+  ],
+  "packaging": "Separate weekly archive; GitHub appends to one canonical evidence record in a stacked branch. No database, passwords or private reflection included."
+}
