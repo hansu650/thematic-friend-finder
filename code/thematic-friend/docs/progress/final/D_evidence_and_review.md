@@ -1,10 +1,10 @@
 # D Zhou Ziyue — Evidence, Acceptance and Reflection
 
-**Status: my W2–W5 evidence has been checked against the available repository record. My W5 acceptance work is complete for the controlled localhost scope. E Wu Zhuoda's independent review and C Tao Jiacheng's response remain pending. This W5 revision is being submitted from `w5/d-reliability-evidence`; the earlier PR #42 was closed when its branch was renamed.**
+**Status: my W2–W5 evidence has been checked against the available repository record. My W5 acceptance work is complete for the controlled localhost scope. E Wu Zhuoda's independent review and C Tao Jiacheng's response remain pending. This W5 revision is submitted for review in PR #48 from `w5/d-reliability-evidence`; the earlier PR #42 was closed when its branch was renamed.**
 
 - Record date / timezone: 2026-12-04 / Asia/Shanghai.
 - Author: Zhou Ziyue (D), GitHub `TryitAga1n`.
-- Current submission: W5 revision from `w5/d-reliability-evidence`; follow-up PR pending.
+- Current submission: W5 revision in PR [#48](https://github.com/hansu650/thematic-friend-finder/pull/48).
 - Candidate: `85a03f96e7c13937663762473070c5bcc7b0c6a9`.
 
 ## 1. What I owned
@@ -171,7 +171,7 @@ Finally, I saw why test tooling itself needs review. My first D5-03 assertion lo
 - E Wu Zhuoda's review of my work: pending.
 - My submission decision: the W5 evidence is ready for review within the stated localhost scope; it is not a claim that messages can never be lost under every network condition.
 - Historical hand-in: W2 evidence was submitted in merged PR [#36](https://github.com/hansu650/thematic-friend-finder/pull/36); the W3 supplement and D-07 test were merged through PR [#40](https://github.com/hansu650/thematic-friend-finder/pull/40) and its first-person revision PR [#47](https://github.com/hansu650/thematic-friend-finder/pull/47).
-- Current hand-in: the renamed `w5/d-reliability-evidence` branch is being submitted as a follow-up PR, with no application-code changes.
+- Current hand-in: W5 is submitted in PR [#48](https://github.com/hansu650/thematic-friend-finder/pull/48), with no application-code changes.
 
 | Hand-in item | Status | Next owner |
 | --- | --- | --- |
