@@ -2,7 +2,7 @@
 
 Prepared **4 December 2026, Asia/Shanghai**. This is my W3 submission record. I completed the historical W3 implementation and verification independently. This supplement rechecks the pinned source, explains the three conversation interfaces, records the boundary decisions I made and adds a focused concurrency test for the remaining risk.
 
-**Status: first-person revision prepared for follow-up review on 4 December 2026; the earlier version was merged in PR #40.** This document does not replace W5 human acceptance or W6 personal reflection, recording and submission.
+**Status: first-person revision submitted for follow-up review in PR #47 on 4 December 2026; the earlier version was merged in PR #40.** This document does not replace W5 human acceptance or W6 personal reflection, recording and submission.
 
 AI assistance: I used AI only to help organise this supplementary record and check its wording; the W3 work, source interpretation and final decisions below are mine.
 
@@ -11,7 +11,7 @@ AI assistance: I used AI only to help organise this supplementary record and che
 | Historical W3 source | [PR #10](https://github.com/hansu650/thematic-friend-finder/pull/10), branch `w2/d-connections`, merged 9 November 2026 |
 | Source checkpoint inspected | `921b4acb6fad14fdcf26445321dcb2544b62a888` |
 | Current integration base | `20b6b9baa3c86a327d4095409113aa796d54e91d` |
-| Supplement submission | Revision of merged [PR #40](https://github.com/hansu650/thematic-friend-finder/pull/40); follow-up PR pending |
+| Supplement submission | First-person revision in [PR #47](https://github.com/hansu650/thematic-friend-finder/pull/47); earlier version merged in [PR #40](https://github.com/hansu650/thematic-friend-finder/pull/40) |
 | Environment | macOS, Temurin Java `21.0.13.1+2`, Maven Wrapper `3.10.0`, Spring Boot `4.1.2`, H2 `2.4.240` |
 | Test data | Disposable in-memory H2 databases and fictional accounts |
 | Focused evidence | [12-test log](./logs/D_W3_focused_tests_20261204.txt) |
@@ -123,7 +123,7 @@ The weak point in the original evidence was concurrency. I did not hide it; I ad
 
 ## 8. Hand-in and remaining boundaries
 
-- The earlier W3 evidence was merged in [#40](https://github.com/hansu650/thematic-friend-finder/pull/40); this first-person revision is being submitted as a follow-up.
+- The earlier W3 evidence was merged in [#40](https://github.com/hansu650/thematic-friend-finder/pull/40); this first-person revision is submitted for follow-up review in [#47](https://github.com/hansu650/thematic-friend-finder/pull/47).
 - The W3 source is [PR #10](https://github.com/hansu650/thematic-friend-finder/pull/10); the historical progress record is [D_progress.md](../week2/D_progress.md).
 - A/C's final contract confirmation and E Wu Zhuoda's independent W3 review remain separate.
 - W5 human acceptance, W6 personal reflection and the final video remain outside this W3 record.
