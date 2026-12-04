@@ -126,7 +126,7 @@ No product defect was found in D5-01–D5-04 within this controlled scope.
 - Own checks completed or coverage gaps stated: **PASS for D5-01–D5-05 within the controlled localhost scope**; C's response and E's independent review remain pending as stated below.
 - Actual peer review: **PARTIAL** — D approved submission; E Wu Zhuoda's independent review is still pending.
 - Evidence links checked: **PASS** — all referenced files exist in this submission directory and were checked on 2026-12-04.
-- Sent to Qin Tian / actual PR: **SUBMISSION IN PROGRESS** — D approved submission on 2026-12-04; the PR link will be added after creation.
+- Sent to Qin Tian / actual PR: draft PR [#42](https://github.com/hansu650/thematic-friend-finder/pull/42) opened on 2026-12-04 after D approval; E Wu Zhuoda's independent review is still pending.
 
 ## 6. Limits
 
