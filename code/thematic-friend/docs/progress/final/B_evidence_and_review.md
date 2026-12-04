@@ -45,3 +45,64 @@ The point for Wang Yikai to explain personally next is: why a server validation-
 | This supplement | Codex checked chronology, code contracts and source attribution | PENDING: personal review and interpretation | Prepared on 4 December; no retrospective hours claimed |
 
 **Status:** historical source audit prepared; personal attribution and independent explanation **PENDING**. No human review is signed off.
+
+## W3 — design and integration supplement
+
+**New work date:** 4 December 2026, Asia/Shanghai. **Actual operator:** Codex. The task was issued on 4 December; this new review is not evidence of work performed in teaching W3. Historical W3 implementation is PR #16 above.
+
+**Reading revision:** `921b4acb6fad14fdcf26445321dcb2544b62a888`.  
+**Runtime tested:** A's candidate source `85a03f96e7c13937663762473070c5bcc7b0c6a9`, independently exported with 529 Git blobs verified. The candidate-to-reading-revision diff under the application adds only E's evidence documents, logs and captures; application `src/` and existing executable checks are identical. The source manifest and W5 build record establish this relationship.
+
+### State and persistence contract
+
+| State | Browser / rendered state | Persistent state | Transition and source |
+|---|---|---|---|
+| Initial GET | Fields and preview are rendered from `ProfileForm(member)`; JavaScript captures an initial form-state string | Current authenticated member's saved values | [AccountController.profile](https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountController.java) and [profile.html](https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/resources/templates/profile.html) |
+| Unsaved editing | Input/change events update text, selected tags, count and `data-dirty`; status is debounced by 300 ms | Unchanged; preview code sends no request | [profile-preview.js: render/state/change](https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/resources/static/js/profile-preview.js). Reset restores that document's initial inputs, not a new server fetch |
+| Validation failure | POST returns the profile view with attempted values and field errors; those values may appear in the preview | Unchanged: the error return occurs before `accounts.update` | `@Valid ProfileForm`, allowed interest/goal checks and `BindingResult.hasErrors()`. On this page, resetting is not proof of returning to persisted data; use a fresh GET |
+| Save success and refresh | Valid POST redirects to GET; fields/card are rendered from updated account data | Updated through transactional `AccountService.update` | [AccountService.update](https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountService.java). A later GET/reload reads saved values |
+
+For back/forward cache restoration, `pageshow` reloads only when `event.persisted` is true. The rationale is to avoid presenting a restored stale draft as the saved profile. It trades away restoration of an unsaved draft and adds a request. This branch was **read in source only** in this run; actual BFCache restoration and assistive-technology behavior were not exercised.
+
+### Five interests and responsibility boundaries
+
+The template supplies `data-max="5"`. On a sixth checked interest, the change handler immediately unchecks **that new choice**, preserves the existing five, rerenders the count and names the rejected interest in feedback. Mouse and Space input are covered by the existing B-02 check.
+
+This is interaction guidance, not an authoritative security boundary. [ProfileForm](https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/ProfileForm.java) has `@Size(max=5)`; `AccountController.saveProfile` invokes bean validation and rejects interests/goals outside the allowed sets before saving. The service also checks allowed values and removes duplicate interests, but **does not independently repeat the five-item size annotation**. Callers must not assume that the service alone enforces every form constraint. The JavaScript-disabled browser case actually submits six interests and verifies rejection without persisted-data loss.
+
+### One reasoned decision and its limits
+
+**Decision:** retain `textContent` for user-supplied preview strings and create tag nodes followed by `replaceChildren`, rather than interpolating draft input into HTML.
+
+**Evidence and reason:** the inspected script assigns nickname, bio and labels as text. This gives the intended literal-text preview and avoids treating an HTML-like draft as executable markup. B-03 actually typed markup-like values and checked that no injected image/script node or dialog appeared.
+
+**Limits:** this narrow browser test is not a complete XSS/security audit. It does not prove every rendering path is safe. The existing 300 ms status debounce reduces per-keystroke updates in the code, but these checks verify eventual status text and ARIA attributes, **not a measured 300 ms timing guarantee or what a screen reader speaks**. No new product change is justified by this review. Wang Yikai's independent explanation/agreement remains **PENDING**.
+
+### Test map and actual execution
+
+Command: `node scripts/profile-browser/run-profile-check.mjs`, from the verified candidate export. Operator: Codex, 4 December. **Exit 0, 7/7 groups passed**. Edge/Chromium 158.0.4370.45; Playwright 1.62.1; Node 24.21.0; Java 21.0.12.1+1; fresh loopback-only H2 data and fictional accounts.
+
+| Existing check | Actual covered behavior | Important boundary |
+|---|---|---|
+| B-01 | All preview fields update; no draft POST; unsaved reload restores data; explicit save persists | Automated evidence, not a comprehension study |
+| B-02 | Mouse/Space fifth/sixth choice, preserved selection, feedback and count | Does not test a human screen reader |
+| B-03 | Inert HTML-like input and 30/300-character values at 390px | One defined input set, not a complete security audit |
+| B-04 | Profile field Tab order, outline, native select/checkbox/reset and status | This script initially focuses a field programmatically; it is not a whole-session keyboard-only test |
+| B-05 | Profile and related navigation at 1440/390px, active destination and overflow | Desktop viewport simulation |
+| B-06 | Development English/Chinese labels and emulated reduced motion | `TONGPIN_CHINESE_ENABLED=true` intentionally; this is not final-language acceptance |
+| B-FALLBACK | No-JavaScript valid save and server rejection of six interests with unchanged saved data | Directly covers the client/server boundary |
+| Java `PrototypeFlowTests.profileValidationAndOwnership` | Valid profile update, authenticated ownership, invalid nickname/goal/interest | Included in the 79-test W5 build; does not by itself claim the six-interest browser scenario |
+
+See [B_W3_profile_results.json](logs/B_W3_profile_results.json) and [B_W3_profile_console.log](logs/B_W3_profile_console.log). The profile runner is unchanged. W5 separately checks final English mode and full keyboard routes. **Not rerun/covered:** actual BFCache restoration, measured announcement timing, real phone/IME, real screen reader, participant observation.
+
+### Three presentation facts for A
+
+1. **“Editing the profile updates a local preview; the saved profile changes only after a valid explicit save.”** Evidence: B-01 and the state table.
+2. **“The interface preserves the first five selected interests and explains why a sixth is not added; the server also rejects an oversized submitted list.”** Evidence: B-02, B-FALLBACK and `ProfileForm`.
+3. **“The preview inserts user text as text nodes, and the tested HTML-like draft remained inert.”** Evidence: B-03 and `profile-preview.js`.
+
+**One limitation to say aloud:** “These are automated browser checks. Real users' understanding, physical phone keyboards and screen-reader output still need testing.”
+
+**Suggested visual:** the four-row state table above, showing browser state separately from persistence. It can be reused as a table; if redrawn as a new figure, the task pack requests Comic Sans MS for ordinary figure text. No slide deck is presented as final or modified here.
+
+**Status:** technical supplement and new automated evidence prepared. Personal review/interpretation and C/A review remain **PENDING**; W5 and W6 are separate submissions.
