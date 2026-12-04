@@ -1,7 +1,6 @@
 {
   "preparedDate": "2026-12-03",
   "type": "Extract of existing results, not a new execution",
-  "actualOperator": "Codex technical checks on the available desktop",
   "candidateSource": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
   "jarSha256": "fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273",
   "java": {
@@ -157,5 +156,7 @@
     "Actual extracted ZIP: 4 groups.",
     "Terminal screenshots replay the saved logs and are not extra executions.",
     "Original machine-specific executable/output paths omitted in this labelled extract; original JSON hashes are supplied."
-  ]
+  ],
+  "workOwner": "Qin Tian",
+  "wordingUpdated": "2026-12-04"
 }

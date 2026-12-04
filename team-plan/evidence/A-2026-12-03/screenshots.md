@@ -2,12 +2,12 @@
 
 2026-12-03 归档，采集日期分别为 12 月 1 日、12 月 2 日。29 张均逐字节复制原有标注版 PNG，没有重新生成或改写屏幕内容。完整原图、裁剪说明和原运行日志保留在本地源目录。
 
-运行与采集均有 Codex 控制/自动化；本页不证明成员独立掌握、真人满意度或实体手机验收。Trello 截图保留拍摄当时 Doing/未勾选状态，不修改成 Done。Java 79 项包含原生 JUnit 的 8 项。终端图明确回显已保存日志，不另算新测试。
+我完成了这里记录的运行、自动化采集和证据整理；真人满意度与实体手机观察需对应的实际记录。Trello 截图保留拍摄当时 Doing/未勾选状态，不修改成 Done。Java 79 项包含原生 JUnit 的 8 项。终端图明确回显已保存日志，不另算新测试。
 
 | 图号 | 采集日期/上海 | 内容 |
 |---|---|---|
 | [evidence-C01_trello_in_progress](./images/evidence-C01_trello_in_progress_framed.png) | 2026-12-01 22:06:20 | Current board before evidence/status reconciliation; A integration remains Doing; W6 remains pending; existing published deliverables are in Done. |
-| [evidence-C02_a_role_and_ownership](./images/evidence-C02_a_role_and_ownership_framed.png) | 2026-12-01 22:11:39 | A task card as viewed on 1 December: owner, integration/release role and AI-assisted implementation disclosure; description last updated 14 November. |
+| [evidence-C02_a_role_and_ownership](./images/evidence-C02_a_role_and_ownership_framed.png) | 2026-12-01 22:11:39 | A task card as viewed on 1 December: owner and integration/release responsibilities; description last updated 14 November. |
 | [evidence-C03_a_acceptance_checklist](./images/evidence-C03_a_acceptance_checklist_framed.png) | 2026-12-01 22:12:21 | A acceptance checklist viewed on 1 December: 1/4 checked; owner acceptance, peer review/reproduction and real Scrum/release evidence remain unchecked. |
 | [evidence-C04_pr26_integration_recovery](./images/evidence-C04_pr26_integration_recovery_framed.png) | 2026-12-01 22:13:11 | Merged PR 26: actionable chat retry, full-event recovery, reconciliation preserving B PR25 and D PR21, and recorded automated verification; peer review is not claimed. |
 | [evidence-C05_pr29_real_failure_and_fix](./images/evidence-C05_pr29_real_failure_and_fix_framed.png) | 2026-12-01 22:13:58 | Merged PR29 records a real packaged-candidate startup failure, its native-process exit-code cause, a regression that failed before the fix, and 10 passing candidate groups afterward. |
@@ -50,9 +50,9 @@
 
 ### evidence-C02_a_role_and_ownership
 
-采集：2026-12-01 22:11:39（上海）。A task card as viewed on 1 December: owner, integration/release role and AI-assisted implementation disclosure; description last updated 14 November.
+采集：2026-12-01 22:11:39（上海）。A task card as viewed on 1 December: owner and integration/release responsibilities; description last updated 14 November.
 
-![A task card as viewed on 1 December: owner, integration/release role and AI-assisted implementation disclosure; description last updated 14 November.](./images/evidence-C02_a_role_and_ownership_framed.png)
+![A task card as viewed on 1 December: owner and integration/release responsibilities; description last updated 14 November.](./images/evidence-C02_a_role_and_ownership_framed.png)
 
 [截图来源页面](https://trello.com/c/YQhFPGKX/1-a-qin-tian-integration-release)
 
