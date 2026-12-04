@@ -1,0 +1,83 @@
+{
+  "outcome": "PASS",
+  "draft": "D-W5 2026-12-04 D5-02 retained draft 20261204012205",
+  "draftStillPresentAfterKeyboardRetry": true,
+  "sticker": {
+    "id": "night",
+    "label": "Sweet dreams"
+  },
+  "focusInfo": {
+    "retryIndex": 23,
+    "previousTag": "BUTTON",
+    "previousText": "Block person",
+    "activeBeforeTab": "<body class=\"mingle-app conversation-page\"><header class=\"site-header\">\n <a class=\"site-wordmark\" href=\"/\" aria-label=\"Mingle home\"><span class=\"site-mark\" aria"
+  },
+  "focusedRetry": {
+    "tag": "BUTTON",
+    "className": "message-retry",
+    "text": "Retry",
+    "isRetry": true
+  },
+  "sameClientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+  "sameServerMessageId": 12,
+  "stickerCounts": {
+    "before": {
+      "zhou": 0,
+      "lin": 0
+    },
+    "afterRefresh": {
+      "zhou": 1,
+      "lin": 1
+    }
+  },
+  "probe": {
+    "localTestOnly": true,
+    "endpointPath": "/api/conversations/1/messages",
+    "records": [
+      {
+        "time": "2026-12-04T01:22:10.911Z",
+        "event": "armed",
+        "mode": "drop"
+      },
+      {
+        "time": "2026-12-04T01:22:14.913Z",
+        "event": "ready",
+        "mode": "drop"
+      },
+      {
+        "time": "2026-12-04T01:22:15.026Z",
+        "event": "post_started",
+        "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+        "selectedForFault": true
+      },
+      {
+        "time": "2026-12-04T01:22:15.041Z",
+        "event": "post_response",
+        "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+        "status": 200,
+        "serverMessageId": 12,
+        "returnedClientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136"
+      },
+      {
+        "time": "2026-12-04T01:22:15.041Z",
+        "event": "successful_response_hidden",
+        "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+        "mode": "drop"
+      },
+      {
+        "time": "2026-12-04T01:22:15.103Z",
+        "event": "post_started",
+        "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+        "selectedForFault": false
+      },
+      {
+        "time": "2026-12-04T01:22:15.110Z",
+        "event": "post_response",
+        "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+        "status": 200,
+        "serverMessageId": 12,
+        "returnedClientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136"
+      }
+    ]
+  }
+}

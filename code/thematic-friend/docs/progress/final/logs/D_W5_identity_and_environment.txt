@@ -1,0 +1,27 @@
+W5 candidate identity and environment
+Recorded: 2026-12-04 09:23:09 CST
+
+$ git rev-parse HEAD
+85a03f96e7c13937663762473070c5bcc7b0c6a9
+
+$ git rev-parse HEAD:code/thematic-friend
+72fd3fcef18b27dffe599b228f5f6e6a471364cc
+
+$ shasum -a 256 target/thematic-friend-0.0.1-SNAPSHOT.jar
+fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273  target/thematic-friend-0.0.1-SNAPSHOT.jar
+
+$ java -version
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+
+$ uname -srm
+Darwin 25.3.0 arm64
+
+$ sw_vers
+ProductName:		macOS
+ProductVersion:		26.3.1
+ProductVersionExtra:	(a)
+BuildVersion:		25D771280a
+
+A published JAR SHA-256: fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273

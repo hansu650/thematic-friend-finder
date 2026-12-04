@@ -1,0 +1,6 @@
+Browser 158.0.8127.37
+PASS T1 registration, form login and explicit profile save on a fresh H2 database.
+PASS T3 wrong password preserves credential; valid change signs out only the submitting session; old login fails and new login succeeds.
+PASS T1 profile name, bio, selected interest and replacement credential survive a seed-disabled Java process restart.
+PASS T5 lang=zh and a zh-CN browser preference render English controls and rejection text, hide the language switch and preserve user-entered Chinese.
+Evidence directory: /tmp/d-w5-c-review-output/account-run-bHo5mR

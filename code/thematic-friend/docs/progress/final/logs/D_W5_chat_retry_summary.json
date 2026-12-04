@@ -1,0 +1,220 @@
+{
+  "localTestOnly": true,
+  "startedAt": "2026-12-04T01:22:05.027Z",
+  "baseUrl": "http://127.0.0.1:18080",
+  "browser": "158.0.8127.37",
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "node": "v24.20.0"
+  },
+  "cases": {
+    "D5-01": {
+      "outcome": "PASS",
+      "body": "D-W5 2026-12-04 D5-01 mouse retry 20261204012205",
+      "pending": {
+        "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+        "text": "D-W5 2026-12-04 D5-01 mouse retry 20261204012205",
+        "retryText": "Retry",
+        "retryVisible": true
+      },
+      "sameClientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+      "sameServerMessageId": 11,
+      "responseStatuses": [
+        200,
+        200
+      ],
+      "zhouCountAfterRefresh": 1,
+      "linCountAfterRefresh": 1,
+      "probe": {
+        "localTestOnly": true,
+        "endpointPath": "/api/conversations/1/messages",
+        "records": [
+          {
+            "time": "2026-12-04T01:22:06.428Z",
+            "event": "armed",
+            "mode": "drop"
+          },
+          {
+            "time": "2026-12-04T01:22:10.431Z",
+            "event": "ready",
+            "mode": "drop"
+          },
+          {
+            "time": "2026-12-04T01:22:10.479Z",
+            "event": "post_started",
+            "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+            "selectedForFault": true
+          },
+          {
+            "time": "2026-12-04T01:22:10.493Z",
+            "event": "post_response",
+            "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+            "status": 200,
+            "serverMessageId": 11,
+            "returnedClientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3"
+          },
+          {
+            "time": "2026-12-04T01:22:10.493Z",
+            "event": "successful_response_hidden",
+            "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+            "mode": "drop"
+          },
+          {
+            "time": "2026-12-04T01:22:10.574Z",
+            "event": "post_started",
+            "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+            "selectedForFault": false
+          },
+          {
+            "time": "2026-12-04T01:22:10.589Z",
+            "event": "post_response",
+            "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+            "status": 200,
+            "serverMessageId": 11,
+            "returnedClientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3"
+          }
+        ]
+      }
+    },
+    "D5-02": {
+      "outcome": "PASS",
+      "draft": "D-W5 2026-12-04 D5-02 retained draft 20261204012205",
+      "draftStillPresentAfterKeyboardRetry": true,
+      "sticker": {
+        "id": "night",
+        "label": "Sweet dreams"
+      },
+      "focusInfo": {
+        "retryIndex": 23,
+        "previousTag": "BUTTON",
+        "previousText": "Block person",
+        "activeBeforeTab": "<body class=\"mingle-app conversation-page\"><header class=\"site-header\">\n <a class=\"site-wordmark\" href=\"/\" aria-label=\"Mingle home\"><span class=\"site-mark\" aria"
+      },
+      "focusedRetry": {
+        "tag": "BUTTON",
+        "className": "message-retry",
+        "text": "Retry",
+        "isRetry": true
+      },
+      "sameClientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+      "sameServerMessageId": 12,
+      "stickerCounts": {
+        "before": {
+          "zhou": 0,
+          "lin": 0
+        },
+        "afterRefresh": {
+          "zhou": 1,
+          "lin": 1
+        }
+      },
+      "probe": {
+        "localTestOnly": true,
+        "endpointPath": "/api/conversations/1/messages",
+        "records": [
+          {
+            "time": "2026-12-04T01:22:10.911Z",
+            "event": "armed",
+            "mode": "drop"
+          },
+          {
+            "time": "2026-12-04T01:22:14.913Z",
+            "event": "ready",
+            "mode": "drop"
+          },
+          {
+            "time": "2026-12-04T01:22:15.026Z",
+            "event": "post_started",
+            "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+            "selectedForFault": true
+          },
+          {
+            "time": "2026-12-04T01:22:15.041Z",
+            "event": "post_response",
+            "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+            "status": 200,
+            "serverMessageId": 12,
+            "returnedClientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136"
+          },
+          {
+            "time": "2026-12-04T01:22:15.041Z",
+            "event": "successful_response_hidden",
+            "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+            "mode": "drop"
+          },
+          {
+            "time": "2026-12-04T01:22:15.103Z",
+            "event": "post_started",
+            "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+            "selectedForFault": false
+          },
+          {
+            "time": "2026-12-04T01:22:15.110Z",
+            "event": "post_response",
+            "clientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136",
+            "status": 200,
+            "serverMessageId": 12,
+            "returnedClientMessageId": "cfa12f40-caf0-483c-9c88-b2915e7b4136"
+          }
+        ]
+      }
+    },
+    "D5-03": {
+      "outcome": "PASS",
+      "body": "D-W5 2026-12-04 D5-03 poll before failure 20261204012205",
+      "observedOrder": [
+        "poll_confirmed_before_failure",
+        "successful_response_hidden"
+      ],
+      "sameClientMessageId": "f6184642-3a10-46bd-a550-aa9d615fac37",
+      "sameServerMessageId": 13,
+      "pendingCountAfterFailure": 0,
+      "confirmedBubbleDidNotRegress": true,
+      "zhouCountAfterRefresh": 1,
+      "linCountAfterRefresh": 1,
+      "probe": {
+        "localTestOnly": true,
+        "endpointPath": "/api/conversations/1/messages",
+        "records": [
+          {
+            "time": "2026-12-04T01:22:15.408Z",
+            "event": "armed",
+            "mode": "late"
+          },
+          {
+            "time": "2026-12-04T01:22:19.410Z",
+            "event": "ready",
+            "mode": "late"
+          },
+          {
+            "time": "2026-12-04T01:22:19.460Z",
+            "event": "post_started",
+            "clientMessageId": "f6184642-3a10-46bd-a550-aa9d615fac37",
+            "selectedForFault": true
+          },
+          {
+            "time": "2026-12-04T01:22:19.474Z",
+            "event": "post_response",
+            "clientMessageId": "f6184642-3a10-46bd-a550-aa9d615fac37",
+            "status": 200,
+            "serverMessageId": 13,
+            "returnedClientMessageId": "f6184642-3a10-46bd-a550-aa9d615fac37"
+          },
+          {
+            "time": "2026-12-04T01:22:21.388Z",
+            "event": "poll_confirmed_before_failure",
+            "clientMessageId": "f6184642-3a10-46bd-a550-aa9d615fac37"
+          },
+          {
+            "time": "2026-12-04T01:22:21.388Z",
+            "event": "successful_response_hidden",
+            "clientMessageId": "f6184642-3a10-46bd-a550-aa9d615fac37",
+            "mode": "late"
+          }
+        ]
+      }
+    }
+  },
+  "finishedAt": "2026-12-04T01:22:21.545Z"
+}
