@@ -1,6 +1,6 @@
 # D Zhou Ziyue - W2 and W3 Evidence Review
 
-**Status: historical W2/W3/W4 evidence indexed and the W3 supplement submitted for review on 4 December 2026. Historical personal execution is not claimed where the public record cannot establish it.**
+**Status: historical W2/W3/W4 evidence indexed. D confirms that the historical W3 implementation and verification were independently completed; W2 personal execution remains unclaimed where the public record cannot establish it. The W3 supplement, D-07 test and refreshed evidence were submitted in PR #40 on 4 December 2026.**
 
 - Author: Zhou Ziyue (D), GitHub `TryitAga1n`. The local Git identity `TryitAga1n <1186646219@qq.com>` matches PRs #10 and #21. Zhou Ziyue has confirmed that the `Milkwort-father` account used for PRs #4 and #7 is not their account. Zhou Ziyue confirmed on 4 December 2026 that the historical W3 implementation and verification were completed independently by D. The new 4 December W3 supplementary review, D-07 test and this merged record were operated by Codex at D's request.
 - Record prepared on / timezone: 2026-12-04 / Asia/Shanghai.
