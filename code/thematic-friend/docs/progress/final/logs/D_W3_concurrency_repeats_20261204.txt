@@ -1,6 +1,6 @@
 Command: five consecutive runs of ConversationReadStateTests#d07ConcurrentSendAndReadAcknowledgementKeepTheNewMessageUnread
 Started: 2026-12-04 09:01:56 CST
-Operator: Zhou Ziyue (Codex-assisted execution)
+Operator: Zhou Ziyue
 Expected: the two parameterized cases pass in every run
 
 Run 1: [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0

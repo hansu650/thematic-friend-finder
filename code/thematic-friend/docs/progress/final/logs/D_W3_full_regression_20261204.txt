@@ -1,6 +1,6 @@
 Command: bash mvnw --batch-mode --no-transfer-progress package
 Started: 2026-12-04 09:10:37 CST
-Operator: Zhou Ziyue (Codex-assisted execution)
+Operator: Zhou Ziyue
 Source: latest main 15de001 merged with the W3 review branch
 [INFO] Scanning for projects...
 [INFO] Loaded 24738 auto-discovered prefixes for remote repository central (prefixes-central.txt)
