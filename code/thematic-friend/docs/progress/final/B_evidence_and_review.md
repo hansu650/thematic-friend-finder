@@ -173,3 +173,68 @@ After the unaided attempt, ask what the person expected and what indicated the o
 ![Reverse Tab from Send returns to the visible message input](images/B_W5_reverse_focus_390.png)
 
 These are native automated captures from the retest, inspected on 4 December. Their viewport is simulated; they do not depict participant sessions.
+
+## W6 — presentation facts, personal reflection preparation and status
+
+Prepared 4 December 2026, Asia/Shanghai, by Codex. Wang Yikai supplied **no personal motivation, personal-action account, collaboration incident, learning account or video URL** and asked that missing material stay pending. This section is a source-backed handoff and preparation record, **not an authored personal reflection**.
+
+### Five official sections — evidence candidates and missing personal input
+
+| Official section | Verified material available to consult | Required personal fact / evaluation | Status |
+|---|---|---|---|
+| Your Project | Existing profile/interest workflow, PR #16, W3 state table; defined MVP behavior | Actual selection preferences, feelings about allocation, why this project, enjoyment, one real critical incident and personal evaluation of MVP limits | PENDING |
+| Your Team | PR roles distinguish B's prior CSS fix, D's send identity and A's integration | A specific interaction: who did what, Wang Yikai's decision/response, result and a different perspective; only then apply an appropriate Tuckman stage | PENDING; no team phase invented |
+| Project Management | Dated PR history and separate weekly evidence packages | How Wang Yikai actually used Trello/GitHub/communication, a milestone that helped or failed, and a concrete next-time change | PENDING; account/PR activity alone is not a full personal contribution log |
+| Ethical / Legal / Sustainability | Fictional test data, text-node preview rendering, narrow disclosure of evidence; existing E/A asset records may be consulted | Sources personally read and a specific design/use decision; privacy, permissions, accessibility limits and measured or qualified environmental/social implications | PENDING; no legal compliance or measured carbon saving claimed |
+| Professional Development | W3 contracts; W5 distinguishes outer overflow from inner clipping and automated coverage from human evidence | Actual starting ability, personal contribution/problem-solving action, what was learned, proof of learning, remaining gap and dated PDP action | PENDING |
+
+The private folder contains an unchanged copy of the official Word template and a separate five-part preparation guide. No completed private report, student ID or Moodle receipt is stored here.
+
+### Proposed PDP — to be selected and owned by Wang Yikai
+
+These are **suggested future actions**, not past learning achievements or commitments already made.
+
+| Proposed development goal | Actual starting point / learning evidence | Next action and measurable completion | Proposed date |
+|---|---|---|---|
+| Explain UI state and persistence independently | PENDING: Wang Yikai explains the current distinction before preparation | Demonstrate unsaved edit → refresh, invalid submission → fresh GET, and successful save → refresh; explain all three in own words and keep a dated personal note with code references | 11 Dec 2026, subject to personal confirmation |
+| Design a realistic cross-device check | PENDING: no physical-phone session available | Test the two neutral W5 tasks on one actual named phone/browser with IME open; record Send visibility, scroll behavior, any assistance and actual outcomes | 11 Dec 2026, subject to availability |
+| Separate review evidence from test evidence | PENDING: personal review baseline unknown | Read one scoped A UI diff and write a reasoned personal opinion; ask C to record an actual independent review when available, then address one real comment or record no comment received | 18 Dec 2026, proposed only |
+
+These are PDP suggestions, **not school deadlines**. If the original PDP is unavailable, label any reconstructed starting point with the actual preparation date and supporting memory/evidence.
+
+### Video contribution for A — five verifiable facts
+
+| English fact | What to show / exact evidence | Attribution and limit |
+|---|---|---|
+| “The profile card changes locally as you edit, while a valid explicit save changes stored data.” | Candidate `85a03f9`, profile page; W3 state table and B-01 | Feature history: PR #16; current verification: Codex. Personal authorship still needs confirmation |
+| “Selecting a sixth interest preserves the first five, and an oversized submitted list is also rejected by the server.” | Fifth/sixth choice, B-02, B-FALLBACK, ProfileForm | Client guidance and server validation are different responsibilities |
+| “At a simulated width of 390 pixels, the tested inbox search, unread filter, message input and reverse keyboard path stayed usable after fixtures were ready.” | W5 retest JSON and the two W5 captures | Codex automation, not a participant or physical-phone result; initial setup failure is retained |
+| “A lost message acknowledgement can be retried without creating another logical message in the tested scenario.” | PR #26 native Retry and B_W5_retry_results.json | A integrated Retry UI; D supplied send identity/idempotency; Codex reran the checks |
+| “The tested candidate was rebuilt with 79 passing Java tests and the same JAR hash as A's recorded candidate.” | B_W5_build_summary.log and candidate record | Technical verification does not establish final group acceptance or human comprehension |
+
+**Required limitation:** “We still need consented participant observation, physical-phone/IME checks and independent human review. Automated tests cannot establish those outcomes.”
+
+**Optional 60–90 second speaking outline (for A to adapt, not a required individual speech):**
+
+- 0–20s: show an unsaved profile edit; explain that preview and persistence are separate.
+- 20–35s: show the fifth/sixth interest boundary; explain the server's independent validation.
+- 35–55s: show the 390px inbox and reverse Tab focus capture; identify the simulated viewport and initial fixture correction.
+- 55–75s: show native Retry and explain one logical send after a deliberately lost acknowledgement; credit A/D appropriately.
+- 75–90s: state the real-user, physical-device and human-review limitations. Avoid claiming that team members or participants performed Codex's checks.
+
+Facts are **prepared for A in this uploaded material**. A's receipt, selection, integration, rehearsal and actual recording are **not confirmed**. No slide deck or video has been declared final.
+
+### Private assessment and submission status
+
+The supplied official assessment allocates **25% to the group demonstration and 75% to the individual reflective account**, using the official five-part template; the group video is at most 15 minutes. The private guide identifies these supplied sources. The pack also contains inconsistent/legacy dates, so the current Moodle deadline and timezone must be verified in the actual course. **4 December is a team target, not a verified school deadline.**
+
+| Required item | Actual status |
+|---|---|
+| Five-part personal reflection in the official template | PENDING: personal facts/analysis unavailable |
+| Confirmed personal name, MMU ID and `Surname_Initials_MMUStudentID.docx` or `.pdf` filename | PENDING; kept private |
+| Public evidence / video facts offered for A's integration | PREPARED in this W6 material; A's review/receipt PENDING |
+| A's final video, shared MMUTube URL and playback with course access | PENDING |
+| Own course's official deadline and timezone | PENDING |
+| Own Moodle upload, download/open check and retained receipt | NOT SUBMITTED / PENDING |
+
+Private assessment work must be completed by the actual student from their experiences. This package does not submit to Moodle, impersonate a student reflection, invent a video link or sign off human review.
