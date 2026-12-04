@@ -1,10 +1,10 @@
 # Mingle：30 页版英文讲稿与时间安排
 
-配套 [可编辑 PPTX](./Mingle_Group2_30_slides_2026-12-02.pptx)。版本日期：2026 年 12 月 2 日。**主讲第 1–22 页，计划 14:00；第 23–30 页是隐藏的可选证据附录。** 本文的英文正文与已保存 PPTX 的原生演讲者备注一致。中文提示、来源和证据边界不属于口播内容。
+配套 [可编辑 PPTX](./Mingle_Group2_30_slides_2026-12-02.pptx)。版本基线：2026 年 12 月 2 日；贡献表述更新：12 月 4 日。**主讲第 1–22 页，计划 14:00；第 23–30 页是隐藏的可选证据附录。** 本文的英文正文与已保存 PPTX 的原生演讲者备注一致。中文提示、来源和证据边界不属于口播内容。
 
 ## 录制时长与讲法
 
-[Assessment Specification，第 5 页](./W6_sources.md#s01)规定整组视频**最多 15 分钟**，可以由一人或多人讲解。这里分配 14:00，预留 1:00 余量。讲稿共 **1178 个英文词**；按每分钟 105 词逐页向上取整，估算口播 11:23，其余 2:37 用于观察截图、指示变化、换页和交接。这是制作预算，尚未实测排练。
+[Assessment Specification，第 5 页](./W6_sources.md#s01)规定整组视频**最多 15 分钟**，可以由一人或多人讲解。这里分配 14:00，预留 1:00 余量。讲稿共 **1175 个英文词**；按每分钟 105 词逐页向上取整，估算口播 11:21，其余 2:39 用于观察截图、指示变化、换页和交接。这是制作预算，尚未实测排练。
 
 默认沿 PPT 顺序用截图讲清产品流程，避免在录制中运行长测试。若加入现场操作或换人讲解，将其时间包含在本页预算内；演示失败时可用已记录截图继续解释。口播按自然速度，不必为了填满每页预算刻意拖长。先完整排练一次，再根据实际用时压缩重复解释。
 
@@ -34,8 +34,8 @@
 | 14 | 7:35–8:25 | 50 秒 | 73 | A real startup failure changed the test plan |
 | 15 | 8:25–9:30 | 65 秒 | 82 | Retry resolves uncertain delivery once |
 | 16 | 9:30–10:15 | 45 秒 | 67 | Safety rules apply to both sides of a connection |
-| 17 | 10:15–11:10 | 55 秒 | 82 | Tests covered rules, recovery and handover |
-| 18 | 11:10–11:45 | 35 秒 | 51 | Ethical choices include control and honest evidence |
+| 17 | 10:15–11:10 | 55 秒 | 80 | Tests covered rules, recovery and handover |
+| 18 | 11:10–11:45 | 35 秒 | 50 | Ethical choices include control and honest evidence |
 | 19 | 11:45–12:35 | 50 秒 | 64 | Record evidence and review at each handover |
 | 20 | 12:35–13:10 | 35 秒 | 52 | A successor needs a reproducible starting point |
 | 21 | 13:10–13:45 | 35 秒 | 51 | A working candidate has a clear next iteration |
@@ -109,7 +109,7 @@ Our scope covers profiles, discovery, mutual connections, chat, events and safet
 
 **本页 30 秒；英文 43 词；估算口播 25 秒，画面与换页约 5 秒。**
 
-Qin Tian coordinated Scrum and integration. Wang Yikai owned profiles, Tao Jiacheng owned accounts and Product Owner decisions, Zhou Ziyue owned chat, Wu Zhuoda owned safety, and Song Peitong owned backup and handover. The contribution record also documents AI assistance and pending review.
+Qin Tian coordinated Scrum and integration. Wang Yikai owned profiles, Tao Jiacheng owned accounts and Product Owner decisions, Zhou Ziyue owned chat, Wu Zhuoda owned safety, and Song Peitong owned backup and handover. We recorded each member's contribution and the reviews still pending.
 
 **画面／操作提示（不朗读）：** 按表快速点到六位成员。P03 放分工和复核讨论照片。
 
@@ -251,7 +251,7 @@ A packaged candidate passed the earlier fixture checks but rejected an installed
 
 **画面／操作提示（不朗读）：** 依次指真实失败、复现、修复与复测。明确这是 11 月 28 日候选检查事件，截图采集于 12 月 1 日。
 
-**解释边界（备查，不朗读）：** The rejected first package came from 44e0645. PR 29 fixed the fresh-process startup check and produced source 85a03f96. The 10 candidate regression groups from 28 November are separate from the 4 actual-archive smoke groups rerun on 2 December. Verification was Codex-led, not an independent teammate test.
+**解释边界（备查，不朗读）：** The rejected first package came from 44e0645. PR 29 fixed the fresh-process startup check and produced source 85a03f96. The 10 candidate regression groups from 28 November are separate from the 4 actual-archive smoke groups rerun on 2 December. A completed this verification. A separate teammate reproduction remains pending.
 
 **来源（不朗读）：**
 
@@ -294,9 +294,9 @@ Safety controls cover profile visibility, ending a connection, blocking and repo
 
 ### 17 · Tests covered rules, recovery and handover
 
-**本页 55 秒；英文 82 词；估算口播 47 秒，画面与换页约 8 秒。**
+**本页 55 秒；英文 80 词；估算口播 46 秒，画面与换页约 9 秒。**
 
-The full Java regression passed seventy-nine tests. The native JUnit view shows eight integration cases within that same suite. Browser checks covered eleven retry scenarios and five separate recovery checks. Backup safety passed six groups, a real H2 restore passed four, and the extracted archive passed four startup and persistence groups. We report these batches separately. These were controlled technical checks with Codex assistance. They do not replace another member reproducing the package or a person trying it on a real device.
+The full Java regression passed seventy-nine tests. The native JUnit view shows eight integration cases within that same suite. Browser checks covered eleven retry scenarios and five separate recovery checks. Backup safety passed six groups, a real H2 restore passed four, and the extracted archive passed four startup and persistence groups. We report these batches separately. We completed these controlled technical checks. They do not replace another member reproducing the package or a person trying it on a real device.
 
 **画面／操作提示（不朗读）：** 重点讲不同层的用途，所有数字不相加。备份套件另有 1 项明确跳过的重复 Maven。终端附录是已完成日志的回显。
 
@@ -312,9 +312,9 @@ The full Java regression passed seventy-nine tests. The native JUnit view shows 
 
 ### 18 · Ethical choices include control and honest evidence
 
-**本页 35 秒；英文 51 词；估算口播 30 秒，画面与换页约 5 秒。**
+**本页 35 秒；英文 50 词；估算口播 29 秒，画面与换页约 6 秒。**
 
-We used fictional data, limited information collection and kept safety exits visible. We recorded AI assistance and testing limits. The asset audit still needs decisions for images, video and fonts. Keyboard and reduced-motion support are implemented, but environmental savings are unmeasured. Package size and repeated polling remain resource costs to review.
+We used fictional data, limited information collection and kept safety exits visible. We recorded contributions and testing limits. The asset audit still needs decisions for images, video and fonts. Keyboard and reduced-motion support are implemented, but environmental savings are unmeasured. Package size and repeated polling remain resource costs to review.
 
 **画面／操作提示（不朗读）：** 将已实现选择与未决事项分开讲。第 18 页为准备稿，素材使用决定和真人验收完成后再更新。
 

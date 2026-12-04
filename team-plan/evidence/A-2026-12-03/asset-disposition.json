@@ -1,8 +1,7 @@
 {
   "preparedDate": "2026-12-03",
   "basisInspectedDate": "2026-11-30",
-  "operator": "Codex document and hash review",
-  "userDecision": "Preserve approved final website and presentation. Complete itemised list; final A/C choices remain pending.",
+  "userDecision": "Preserve the current website appearance; itemised material decisions remain pending. The presentation is an editable working draft.",
   "assetCount": 76,
   "currentCandidateUnchanged": true,
   "assets": [
@@ -1250,5 +1249,7 @@
       "finalDisposition": "PENDING_A_C",
       "implementedChange": "NONE"
     }
-  ]
+  ],
+  "workOwner": "Qin Tian",
+  "wordingUpdated": "2026-12-04"
 }

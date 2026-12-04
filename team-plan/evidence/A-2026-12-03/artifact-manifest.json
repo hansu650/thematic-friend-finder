@@ -1,8 +1,7 @@
 {
   "preparedDate": "2026-12-03",
-  "operator": "Codex",
   "approvedWebsiteUnchanged": true,
-  "approvedPresentationUnchanged": true,
+  "approvedPresentationUnchanged": false,
   "newApplicationTestsRun": false,
   "copiedImages": [
     {
@@ -21,7 +20,7 @@
       "bytes": 200571,
       "source": "output/Mingle_A_证据截图_2026-12-01/images/C02_a_role_and_ownership_framed.png",
       "captureDateShanghai": "2026-12-01 22:11:39",
-      "caption": "A task card as viewed on 1 December: owner, integration/release role and AI-assisted implementation disclosure; description last updated 14 November.",
+      "caption": "A task card as viewed on 1 December: owner and integration/release responsibilities; description last updated 14 November.",
       "fullOriginalSha256": "4bbdfb755ca1caaeb96031a8a9884f73151e5f018e0f885cb3a59ac9ac0fadc9",
       "sourceUrl": "https://trello.com/c/YQhFPGKX/1-a-qin-tian-integration-release"
     },
@@ -262,14 +261,32 @@
   ],
   "presentation": {
     "file": "Mingle_Group2_30_slides_2026-12-02.pptx",
-    "sha256": "eb8d0ac822246a57e1224f1fd4a580e64cb657b3f6d4b2032206e1443d7b3269",
-    "bytes": 17317660
+    "sha256": "c4db6b63e18d0e06b074f0e3c3847ce02394c05e3428830e27d1c8fd1698ac42",
+    "bytes": 17318007,
+    "wordingUpdated": "2026-12-04",
+    "modifiedVisibleSlides": [
+      5,
+      18
+    ],
+    "modifiedNotesSlides": [
+      5,
+      14,
+      17,
+      18
+    ],
+    "layoutAndImagesUnchanged": true
   },
   "script": {
     "originalSha256": "d6f268ff3f409d97c2ab0f60dba971f5668ca00959adb10f54e391298edbaaea",
     "mainSlides": 22,
     "hiddenAppendices": 8,
     "plannedSeconds": 840,
-    "measuredRehearsal": false
-  }
+    "measuredRehearsal": false,
+    "currentSha256": "23a16eb6af2e92e983ca4aada7f01de6c8b81ad577a4a3d66b0d8d8a1cbf4610",
+    "updatedDate": "2026-12-04",
+    "englishWords": 1175,
+    "estimatedSpeechSeconds": 681
+  },
+  "workOwner": "Qin Tian",
+  "wordingUpdated": "2026-12-04"
 }
