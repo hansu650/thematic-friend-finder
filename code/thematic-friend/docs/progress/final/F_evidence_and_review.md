@@ -95,3 +95,50 @@ All 6 PowerShell fixture checks were personally executed on 2026-12-04 (`.\scrip
 - **Suggested table/diagram**: Include Section **2.1 Backup–restore data flow & pre-write check order** (9-stage table) from this document.
 - **Cross-references**: W5 acceptance results in Part 3 below; W6 reflection & speaking outline in Part 4 below.
 
+---
+
+## Part 3 — W5 Independent Build, Cold Backup/Restore & Peer Review
+
+### 3.1 Candidate and execution environment
+
+| Field | Recorded value |
+|---|---|
+| A's release candidate commit | `85a03f96e7c13937663762473070c5bcc7b0c6a9` (application tree `72fd3fcef18b27dffe599b228f5f6e6a471364cc`) |
+| Local checkout revision built & tested | `d8609a3596eadb17a41a92fb0c47039d846a7a01` (diff vs `85a03f96` in `code/thematic-friend/{src,scripts,pom.xml}`: test-only `+95` lines in `ConversationReadStateTests.java`) |
+| Rebuilt JAR SHA-256 | `fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273` (**matches A's published candidate JAR SHA-256**) |
+| OS / Shell / Java | Windows 11 (`Microsoft Windows NT 10.0.26200.0`), Windows PowerShell `5.1.26100.9818`, Oracle JDK `21.0.4` LTS (`javac 21.0.4`) |
+| Ports & isolated data dirs | Source instance: `127.0.0.1:18080` (`demo` profile + `--app.demo-conversations=true` + `--app.chinese-enabled=false`); Restored instance: `127.0.0.1:18081` (`default` profile + `--app.chinese-enabled=false`, `TONGPIN_DEMO_PASSWORD` unset). Exercise root: `.local/final-f-20261204-115837` (outside Git). |
+| Date / time / operator | `2026-12-04` 11:31–12:00 (`Asia/Shanghai`); executed locally on the user's Windows 11 machine via Gemini Bridge with owner approval. |
+
+### 3.2 W5 checks (`F5-01` – `F5-05`)
+
+| ID | Scope | Actual outcome | Steps / command / exit code | Evidence link | Limit / follow-up |
+|---|---|---|---|---|---|
+| `F5-01` | Independent build & startup | **PASS** | `.\scripts\build.ps1` exited `0` (Total time `02:05 min`, **81/81** Maven tests passed, 0 failures/errors/skips). Rebuilt JAR SHA-256 `fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273`. Started on `127.0.0.1:18080`, `/login` returned HTTP 200. | [F_W5_build_and_recovery.txt](./logs/F_W5_build_and_recovery.txt) | Executed via automated PowerShell harness on owner's Windows 11 machine; manual interactive browser pass by Song Peitong can still be added if desired. |
+| `F5-02` | Persistence & stopped-DB backup | **PASS** | Signed in as `demo_zhou` and `demo_lin` in two isolated `HttpClient` cookie sessions, saved profile nickname `Zhou F-W5-1204`, sent unique message `F-W5-recovery-marker-20261204` in `/conversations/1`, saved & joined `/events/1`, confirmed English-only on `/profile?lang=zh`. Stopped JVM (`0` `.lock.db` files), ran `.\scripts\backup.ps1` (exit `0`), created `backup-20261204-115909122` (`manifest.json` SHA-256 `0967b546acada311d731890857309bd0f25c5fd1ee6712ba16e6b30d0455536c`, source `tongpin.mv.db` SHA-256 `8b5382f826f4ef1c10610fdbe862ea05dff28a02a7bc575e70afc77fdc4a2720`). | [F_W5_build_and_recovery.txt](./logs/F_W5_build_and_recovery.txt) | Uses fictional demo accounts; temporary password stayed in process memory only and is omitted from logs. |
+| `F5-03` | Seed-disabled restore to new directory | **PASS** | Ran `.\scripts\restore.ps1` to new non-existent `.local/final-f-20261204-115837/restored` (exit `0`). Pre-start `tongpin.mv.db` SHA-256 matched source (`8b5382f826f4ef1c10610fdbe862ea05dff28a02a7bc575e70afc77fdc4a2720`). Cleared `TONGPIN_DEMO_PASSWORD`, launched same JAR on `127.0.0.1:18081` with `--spring.profiles.active=default --app.chinese-enabled=false`. Verified all markers intact for both `demo_zhou` and `demo_lin`. | [F_W5_build_and_recovery.txt](./logs/F_W5_build_and_recovery.txt) | Automated HTTP verification of all markers; H2 file hash verified prior to JVM start as required. |
+| `F5-04` | Overwrite rejection | **PASS** | Stopped restored JVM on port `18081`, recorded `tongpin.mv.db` SHA-256 (`5a810bf7a071ee3f51f05648f01f20329e9920e11aced0c185d2c3cd6035a14b`). Re-ran `.\scripts\restore.ps1` targeting the existing `restored` directory: rejected (`Restore destination already exists; refusing to overwrite`), post-attempt SHA-256 unchanged (`Unchanged=True`). | [F_W5_build_and_recovery.txt](./logs/F_W5_build_and_recovery.txt) | Also confirms H2 legitimately mutates `tongpin.mv.db` once started (`8b5382f8...` → `5a810bf7...`), validating why pre-start hash checks are required. |
+| `F5-05` | Handover & peer review of E | **PARTIAL** | Completed scoped technical peer review of E's permission configuration & asset runtime docs (Section 3.4 below). **Live second-person teammate walkthrough of F's handover runbook remains `PENDING`**. | Section 3.4 below | Needs one teammate (e.g., A/B/C/D/E) to execute one step of `OPERATIONS_HANDOVER.md` on their own machine and record result/friction. |
+
+### 3.3 Recovery markers对照
+
+| Marker | Before stop / backup (`18080`, `demo`) | After seed-disabled restore (`18081`, `default`) | Evidence / difference |
+|---|---|---|---|
+| Profile nickname (`demo_zhou`) | `Zhou F-W5-1204` (`hasNickname=True`) | `Zhou F-W5-1204` (`hasNickname=True`) | Identical; preserved without seeding |
+| Unique message & count (`/conversations/1`) | `F-W5-recovery-marker-20261204` (`uniqueMarkerCount=1`, `zhouMsgs=7`, `linMsgs=7`) | `F-W5-recovery-marker-20261204` (`uniqueMarkerCount=1`, `zhouMsgs=7`, `linMsgs=7`) | Identical for both `demo_zhou` and `demo_lin` |
+| Saved event & attendance (`/events/1`) | `savedEvent=True`, `goingEvent=True` | `savedEvent=True`, `goingEvent=True` | Identical in `/events?view=saved` and `/events?view=going` |
+| English-only enforcement (`/profile?lang=zh`) | `langEn=True`, `hasZhLink=False` | `langEn=True`, `hasZhLink=False` | Identical; Chinese switch hidden |
+
+### 3.4 Actual peer review of E (Permission configuration & asset runtime documentation)
+
+- **Reviewed scope**: E's permission configuration and asset runtime documentation in [E_evidence_and_review.md](./E_evidence_and_review.md), [E_W5_handoff.md](./E_W5_handoff.md), `code/thematic-friend/src/main/java/com/example/thematicfriend/config/SecurityConfig.java`, `code/thematic-friend/docs/THIRD_PARTY.md`, and A's linked [W5_asset_disposition.md](../../../../../team-plan/evidence/A-2026-12-03/W5_asset_disposition.md).
+- **Date / revision**: `2026-12-04`, revision `d8609a3596eadb17a41a92fb0c47039d846a7a01` (same app tree as `85a03f96`).
+- **What was personally read / verified**:
+  1. Verified `SecurityConfig.java:19–39`: `app.review.staff-member-id` defaults to `0`, granting `ROLE_STAFF` to nobody unless explicitly configured for an existing member ID; `/staff/reports` and `/staff/reports/**` require `hasRole("STAFF")`; `ReportPermissionRegressionTests` (4 tests) passed in the 81-test Maven run on 2026-12-04.
+  2. Verified E's `E5-01`–`E5-03` evidence records accurately separate fictional test fixture configuration (`staff-member-id=1` only in E's disposable fixture) from final team demo configuration, and confirm that ordinary members see only `Recorded` without internal staff notes.
+  3. Verified E's 76-file asset inventory (20 reference-site assets/active fonts, 46 Unsplash stock portraits/activity photos, 10 duplicate fonts under `fonts/reference/`) against `THIRD_PARTY.md` and `W5_asset_disposition.md`: E clearly separated verified licences (`ComicNeue-OFL.txt`, `Tailwind-LICENSE.txt`, `Preline-LICENSE.txt`, original SVGs) from unresolved brand assets/fonts and kept all `PENDING` decisions explicit rather than claiming clearance.
+- **Reasoned findings & operational handover implications**:
+  - **Agreement**: E's permission model is fail-closed by default (`staff-member-id:0`), which is safe for local handover and restored databases—if an operator restores an H2 database without passing `--app.review.staff-member-id=<id>`, staff routes safely remain inaccessible rather than accidentally over-privileged.
+  - **Actionable operational note for A/E**: (1) If the final classroom demo requires demonstrating `/staff/reports`, the handover/launch command must explicitly document the chosen fictional `app.review.staff-member-id` value; (2) because `fonts/reference/` contains 10 byte-identical duplicate font files not requested at runtime, A/C's final asset disposition (`KEEP_WITH_BASIS / REPLACE / OMIT`) should also remove unused duplicates if pruned, and any asset replacement will require a focused candidate rebuild and checksum update.
+- **Review of F's work by A (Qin Tian)**: `PENDING` (submitted via this PR for A's review and integration).
+
