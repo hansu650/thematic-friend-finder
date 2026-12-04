@@ -1,35 +1,49 @@
-# D Zhou Ziyue — W3 design and integration supplement
+# D Zhou Ziyue - W2 and W3 Evidence Review
 
-**Status: SUBMITTED FOR REVIEW — 4 December 2026.**
+**Status: historical W2/W3/W4 evidence indexed and the W3 supplement submitted for review on 4 December 2026. Historical personal execution is not claimed where the public record cannot establish it.**
 
-- Task issued: 4 December 2026.
-- Author: Zhou Ziyue (D).
-- Actual operator for this supplement: Codex, working at Zhou Ziyue's request.
-- Record prepared: 4 December 2026, Asia/Shanghai.
-- Historical work date supported by the retained package: 9 November 2026.
-- New supplementary work date: 4 December 2026. New activity is not backdated.
-- Exact source revision: `921b4acb6fad14fdcf26445321dcb2544b62a888`.
-- AI/teammate assistance: On 4 December 2026, D explicitly confirmed that the historical W3 implementation and verification were completed independently by D. A Qin Tian's earlier contract proposal is referenced below. The older `D_progress.md` sentence that broadly mentions Codex assistance is retained and identified as superseded by D's later clarification. For the new 4 December supplementary review only, Codex read the source, ran the focused/full suites and drafted this record.
+- Author: Zhou Ziyue (D), GitHub `TryitAga1n`. The local Git identity `TryitAga1n <1186646219@qq.com>` matches PRs #10 and #21. Zhou Ziyue has confirmed that the `Milkwort-father` account used for PRs #4 and #7 is not their account. Zhou Ziyue confirmed on 4 December 2026 that the historical W3 implementation and verification were completed independently by D. The new 4 December W3 supplementary review, D-07 test and this merged record were operated by Codex at D's request.
+- Record prepared on / timezone: 2026-12-04 / Asia/Shanghai.
+- Record prepared at: Hubei University.
+- Actual work dates: recorded publication/commit dates are 2026-11-06 (#4/#7), 2026-11-09 (#10) and 2026-11-20 (#21). PR creation dates are not treated as proof of when work began.
+- AI / teammate assistance and my own checking: on 4 December 2026, D explicitly confirmed that the historical W3 implementation and verification were completed independently by D. The contemporaneous W3 record's broad sentence about Codex assistance is retained but superseded by that later clarification for personal attribution. A Qin Tian supplied the shared CONTRACT-D proposal. The W4 record says Codex assisted with implementation, tests and records, with A/C as shared-contract owners and E Wu Zhuoda named as reviewer. GitHub's review/comment endpoints show no recorded independent approval. For the new 4 December W3 supplement only, Codex inspected the source/tests, added D-07, ran the commands below and drafted the supplement.
 
-## Historical W3 source and my contribution
+## 1. Historical evidence index
 
-| Original PR / source | Historical date and basis | My actual contribution | Assistance / inherited work | Uncertainty |
+| Teaching week | Actual work date | Original PR / record | What I personally did | Result / limit | Record prepared on |
+|---|---|---|---|---|---|
+| W2 - Nov 2-8 | 2026-11-06 (published and merged; earlier start date unconfirmed) | [#4](https://github.com/hansu650/thematic-friend-finder/pull/4), [#7](https://github.com/hansu650/thematic-friend-finder/pull/7) and [D's research document](https://github.com/hansu650/thematic-friend-finder/blob/main/docs/research/week1/D_%E5%8C%B9%E9%85%8D%E4%B8%8E%E8%81%8A%E5%A4%A9%E8%B0%83%E7%A0%94.md) | **Personal execution/upload UNCONFIRMED.** The public commits identify `Ek.` / `Milkwort-father`, and Zhou Ziyue confirms this is not their account. The research is labelled as D's, but the records do not show whether D drafted or reviewed it or whether a teammate uploaded it for D. | #4 added the 31-line matching/chat research; #7 converted it to English (+27/-14). Both merged. The final document contains six official sources, a relationship state flow, two practices to adopt, one not to copy, a server-side permission proposal, one user story and three acceptance criteria. Limit: official-page review only; no account-based testing, paid features or contact with strangers. | 2026-12-04 |
+| W3 - Nov 9-15 (original branch name `w2/...`) | 2026-11-09; commits recorded 08:34-09:04 Asia/Shanghai | [#10](https://github.com/hansu650/thematic-friend-finder/pull/10), [D_progress](https://github.com/hansu650/thematic-friend-finder/blob/main/code/thematic-friend/docs/progress/week2/D_progress.md) | D independently completed the W3 implementation and verification, including per-participant read markers, CSRF-protected read acknowledgement, bounded older-history loading, recipient-only unread badges, and ID-based history/polling merge. D explicitly confirmed this attribution on 4 December 2026. | Merged. Historical evidence records 47 Java tests and 10 browser checks passing. The 4 December supplement adds D-07 and records 12 focused / 81 full Java tests passing. Limits: A/C contract confirmation and E's independent review are not evidenced; historical Trello captures were missing. | 2026-12-04 |
+| W4 - Nov 16-22 | 2026-11-20; commits recorded 09:28-09:32 Asia/Shanghai, merged 10:26 | [#21](https://github.com/hansu650/thematic-friend-finder/pull/21), [W4 progress record](https://github.com/hansu650/thematic-friend-finder/blob/main/code/thematic-friend/docs/progress/week4/D_progress.md) | The PR names Zhou Ziyue as owner and its commits match the local identity. Supported contribution: persistent logical-send identity, safe replay, `409` on changed content, pending/failed/confirmed UI states, same-identity retry and stale-failure protection. | Merged. The PR records 77 Maven tests passing, browser retry checks passing and a single persisted row after retry/restart. Limits: A/C agreement, E's independent review, integration and product acceptance were still listed as pending in the PR; merge date is not evidence of those approvals. | 2026-12-04 |
+
+## 2. Verified PR references
+
+Created and merged times below were converted from GitHub UTC metadata to Asia/Shanghai and checked on 4 December 2026.
+
+| PR | Original branch | Created / Shanghai | Merged / Shanghai | Merge status and recorded check |
 |---|---|---|---|---|
-| [PR #10](https://github.com/hansu650/thematic-friend-finder/pull/10), branch `w2/d-connections`; retained audit records creation at 2026-11-09 00:58 and merge at 01:16 Shanghai time. | The existing [D_progress.md](../week2/D_progress.md) records unread state, bounded history, read acknowledgement, client merge logic, Java checks and browser checks as D's W2-labelled implementation during the teaching W3 window. | D independently completed the historical W3 implementation and verification, including the per-participant read marker, the history/read APIs, client merge behavior and related checks. This attribution was explicitly confirmed by D on 4 December 2026. | A Qin Tian supplied the earlier `CONTRACT-D` proposal. The older record's broad sentence about Codex assistance with implementation/tests/browser automation is retained as historical text but superseded by D's direct clarification for personal contribution. C/A confirmation and peer review remained historical coordination items. | Exact personal hours were not recorded. The retained wording conflict is disclosed rather than silently rewritten. |
-| [PR #10 diff](https://github.com/hansu650/thematic-friend-finder/pull/10/files) and the retained [contract](../../CONTRACT_D.md). | The diff and contract establish the proposed behavior, but PR ownership and merge state alone do not prove individual completion. | D's direct 4 December clarification records the historical implementation and verification as independently completed; PR ownership alone is not used as the proof. | The historical record says D accepted A's proposal; the later code is checked against the pinned revision below. | Reviewer and final contract confirmation evidence are not present in this package. |
+| [#4](https://github.com/hansu650/thematic-friend-finder/pull/4) | w1/d-research | 2026-11-06 09:16 | 2026-11-06 09:49 | Merged by `hansu650`; no GitHub check run recorded. |
+| [#7](https://github.com/hansu650/thematic-friend-finder/pull/7) | w1/d-research | 2026-11-06 10:03 | 2026-11-06 12:15 | Merged by `hansu650`; no GitHub check run recorded. |
+| [#10](https://github.com/hansu650/thematic-friend-finder/pull/10) | w2/d-connections | 2026-11-09 08:58 | 2026-11-09 09:16 | Merged by `hansu650`; GitHub `verify` check completed successfully on JDK 21. |
+| [#21](https://github.com/hansu650/thematic-friend-finder/pull/21) | w4/d-chat-reliability | 2026-11-20 09:32 | 2026-11-20 10:26 | Merged by `hansu650`; the PR body records local build/browser checks, but independent review and product acceptance remained pending. |
 
-## Scope and verification performed on 4 December 2026
+## 3. My contribution and one decision I can explain
 
-The new review used the pinned commit, not the moving branch head. The pinned revision is a later source checkpoint; it is not evidence that every reviewed line existed during the historical W3 window. No application code was changed. One parameterized concurrency test was added in the review branch. The following checks were executed during this review under Codex-assisted operation:
+- Context and source: PR #10 extended the existing conversation polling API without changing its response shape; the shared contract is [CONTRACT_D.md](https://github.com/hansu650/thematic-friend-finder/blob/main/code/thematic-friend/docs/CONTRACT_D.md).
+- My actual action: D independently completed the historical W3 implementation and verification, including `ConversationReadState`, `ChatService`, `ChatController`, `chat.js` and `ConversationReadStateTests`. D explicitly confirmed this on 4 December 2026.
+- Inherited work / assistance: A proposed CONTRACT-D. The older W3 sentence broadly mentioning Codex assistance with implementation/tests/browser automation is retained as historical text but superseded by D's later clarification for personal contribution. C/A confirmation and E's independent review were not recorded. The new W3 supplement and D-07 test are Codex-operated work dated 4 December 2026.
+- Options and reason for the choice: I used one read marker per `(connectionId, participantId)` rather than one connection-wide marker. A connection-wide marker would let either participant's acknowledgement clear the other participant's unread badge. The marker is monotonic, so a delayed or stale acknowledgement cannot move it backwards and make already-read messages unread again.
+- Outcome and limitation: the historical JDK 21 evidence recorded 47 tests, 0 failures and 0 errors, and browser evidence covered unread, history, permissions and 390 px layout. The 4 December supplement adds D-07 and records 12 focused tests and 81 full-regression tests passing. The missing historical independent review and Trello capture remain evidence gaps.
+- What I would change next time: capture peer approval and board state before merging, and record exact drafting/review/upload responsibilities for W2 under the correct personal account rather than relying on a shared PR account label.
+- Contemporaneous record or retrospective analysis: [D_progress](https://github.com/hansu650/thematic-friend-finder/blob/main/code/thematic-friend/docs/progress/week2/D_progress.md) is dated 9 November 2026. This evidence table and review are retrospective work completed on 4 December 2026; earlier events are not backdated.
 
-| Check | Command | Actual result | Evidence |
-|---|---|---|---|
-| Focused read/history suite | `bash mvnw --batch-mode --no-transfer-progress -Dtest=ConversationReadStateTests test` | 12 tests, 0 failures, 0 errors, 0 skipped; exit code 0; 09:01:04–09:01:12 CST | [focused log](./logs/D_W3_focused_tests_20261204.txt) |
-| Full Maven regression | `bash mvnw --batch-mode --no-transfer-progress package` | 81 tests, 0 failures, 0 errors, 0 skipped; `BUILD SUCCESS`; exit code 0; 09:01:14–09:01:31 CST | [full log](./logs/D_W3_full_regression_20261204.txt) |
+### W3 behaviour that the evidence explains
 
-Local absolute paths in the logs were replaced with `<PROJECT_ROOT>`; log content was otherwise unchanged. Environment: macOS host, Temurin Java `21.0.13.1+2`, Maven Wrapper `3.10.0`, Spring Boot `4.1.2`, H2 `2.4.240`. The tests used disposable in-memory H2 databases and fictional accounts. This is a server-side/repository review; it is not W5 human acceptance, a browser accessibility audit or a load test.
+- **Who owns unread state:** only the recipient gets an unread increment. Messages sent by the current user are excluded from that user's count; the sender's own badge does not increment.
+- **When it is cleared:** the authenticated participant explicitly acknowledges visible messages through `POST /api/conversations/{id}/read` with `throughMessageId`. The stored marker advances but never moves backwards, and it affects only that participant.
+- **How history beyond 100 messages is retrieved:** the initial page shows at most 100 recent messages. `GET /api/conversations/{id}/history?before=<oldestMessageId>` returns the next page of at most 100 older messages; the next request uses `nextBefore` until `hasOlder` is false.
 
-## Three-interface contract table
+#### Three-interface contract
 
 The three routes use the authenticated session as the actor. None accepts an actor ID from the request.
 
@@ -41,7 +55,7 @@ The three routes use the authenticated session as the actor. None accepts an act
 
 Two cursor semantics are deliberately different. The initial page renderer calls `read(..., null)` and shows the latest 100 messages. The HTTP poll endpoint defaults to `after=0`; with more than 100 existing rows it deliberately walks forward from the oldest row by ID, and the browser requests the next batch quickly whenever a polling response contains 100 rows. In normal UI use, the page starts polling from the highest ID in the latest rendered page rather than from the endpoint's default.
 
-### Actual call order
+#### Actual call order
 
 1. **Poll:** `ChatController.poll` receives `Principal` and `id` → `ChatService.read` resolves the actor from `AccountService.current(username)` → `ConnectionService.require(id, actor)` checks membership, active state and both-direction block state → `MessageRepository` selects up to 100 rows scoped to `connectionId` → `view(message, actor)` derives `mine` and hides another participant's `clientMessageId`.
 2. **History:** `ChatController.history` receives `Principal`, `id` and `before` → `ChatService.history` performs the same actor/permission checks → the repository asks for at most 101 rows below `before` in descending order → the service removes the 101st probe row, reverses the remaining page into ascending order and derives `hasOlder`/`nextBefore`.
@@ -49,7 +63,7 @@ Two cursor semantics are deliberately different. The initial page renderer calls
 4. **Authentication and CSRF:** all routes require authentication through [SecurityConfig.java:28-39](../../../src/main/java/com/example/thematicfriend/config/SecurityConfig.java#L28-L39); anonymous `/api/**` requests receive `401`; Spring Security's enabled CSRF protection is exercised by the read tests that omit the token and receive `403`.
 5. **Race serialization:** send and read acknowledgement both call `PairGuard.lock(lowId, highId)` in the same order before re-checking the connection ([ChatService.java:37-42](../../../src/main/java/com/example/thematicfriend/chat/ChatService.java#L37-L42), [ChatService.java:84-89](../../../src/main/java/com/example/thematicfriend/chat/ChatService.java#L84-L89), [PairGuard.java:14-18](../../../src/main/java/com/example/thematicfriend/connection/PairGuard.java#L14-L18)). This serializes the relevant pair mutations in the current implementation; D-07 exercises both resulting commit orders.
 
-## Message-read sequence
+#### Message-read sequence
 
 | Step | Actor / component | Action | State effect |
 |---|---|---|---|
@@ -64,7 +78,7 @@ Two cursor semantics are deliberately different. The initial page renderer calls
 | 9 | `chat.js` | Raise its `acknowledged` floor and update the selected contact badge from the receipt. | Badge is synchronized with the server's current derived count. |
 | 10 | Polling / later message | A later incoming message has an ID above the saved marker, so it remains unread. If the visible page is at the bottom, the next acknowledgement uses the newer cursor; otherwise the marker remains unchanged. | Later messages become unread without a separate increment operation. |
 
-## Unread maintenance and isolation
+#### Unread maintenance and isolation
 
 - **There is no mutable `unread_count` field.** `ChatService.unreadCount` reads the participant's marker (default `0`) and counts messages in the same connection whose sender is not that participant and whose ID is greater than the marker ([ChatService.java:100-105](../../../src/main/java/com/example/thematicfriend/chat/ChatService.java#L100-L105)).
 - **Who maintains it:** the service derives it on demand. The read-state entity stores only the marker. The contact page calls `unreadCount` for the authenticated account ([ChatController.java:21-25](../../../src/main/java/com/example/thematicfriend/chat/ChatController.java#L21-L25)); sending a message does not increment a counter for the recipient.
@@ -75,7 +89,7 @@ Two cursor semantics are deliberately different. The initial page renderer calls
 - **Session scope:** the marker belongs to the account/participant, not to a browser session. Different sessions for the same account therefore share one marker; different accounts and different conversations have separate rows. The table declares `(connection_id, participant_id)` unique ([ConversationReadState.java:5-7](../../../src/main/java/com/example/thematicfriend/chat/ConversationReadState.java#L5-L7)).
 - **CSRF and anonymous scope:** read acknowledgement is a POST protected by the application's CSRF configuration. Tests confirm missing authentication returns `401` and a missing CSRF token returns `403` ([ConversationReadStateTests.java:217-246](../../../src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L225-L254)).
 
-## Boundary review
+#### Boundary review
 
 | Boundary | Concrete input / expected behavior | Code basis | Existing test support | Verdict |
 |---|---|---|---|---|
@@ -85,7 +99,7 @@ Two cursor semantics are deliberately different. The initial page renderer calls
 | New message arriving around acknowledgement | Marker at 100; incoming message 101 arrives concurrently with acknowledgement of 100. Expected marker to remain at 100 and message 101 to remain unread; acknowledging 101 later should clear it. | IDs are increasing. Send and acknowledgement both lock the same pair before mutation, so one transaction commits before the other; the acknowledgement counts after saving the marker. | D-02 covers the sequential ordering. D-07 runs two real threads/transactions in both lock orders: acknowledgement-first and send-first ([ConversationReadStateTests.java:313-384](../../../src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L313-L384)). | **Covered.** Both orders leave the marker at the old message, keep the arriving message unread, reject a repeated lower acknowledgement as a no-op and clear only after acknowledging the new ID. |
 | History page plus polling overlap | Older pages and polling results overlap with equal timestamps. Expected merge/dedupe by message ID without reordering. | Repository order is by ID, not timestamp; `chat.js` deduplicates by numeric message ID and sorts insertion position by ID ([chat.js:124-145](../../../src/main/resources/static/js/chat.js#L124-L145)). | D-04 constructs 250 equal-timestamp messages and merges latest, older and polling-overlap sets ([ConversationReadStateTests.java:180-214](../../../src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L188-L223)). Browser check sends a new message after history paging and asserts no duplicate/reorder ([conversation-check.mjs:176-181](../../../scripts/conversation-browser/conversation-check.mjs#L176-L181)). | Covered for history/poll overlap. D-07 separately covers acknowledgement/send interleaving. |
 
-### Implemented concurrency verification
+#### Implemented concurrency verification
 
 The earlier residual gap is now covered by D-07. The test is parameterized over both relevant commit orders and uses two worker threads plus two `TransactionTemplate` transactions:
 
@@ -95,16 +109,23 @@ The earlier residual gap is now covered by D-07. The test is parameterized over 
 - Expected and observed: the marker remains `100` in both orders; the acknowledgement receipt reports `0` unread when it commits before the send and `1` when it commits after the send; the final derived unread count is `1`; re-acknowledging `100` returns marker `100` and unread `1`; acknowledging the new ID returns unread `0`.
 - Verification evidence: D-07 source at [ConversationReadStateTests.java:313-384](../../../src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L313-L384), focused log, full regression and [consecutive-run log](./logs/D_W3_concurrency_repeats_20261204.txt). The two D-07 cases were also executed five consecutive times locally with 2/2 passing on every run.
 
-## One reasoned decision
+### W4: same logical send versus a new message
 
-- **Question:** should unread state be a mutable counter incremented on send/read, or a per-participant monotonic marker with unread count derived from message IDs?
-- **Options and evidence:** a counter can become inconsistent under duplicate or reordered requests and does not naturally express “read through message N”. A marker is naturally idempotent, matches the visible transcript cursor, and lets strict repository predicates exclude the actor's own messages. The current entity stores one unique marker per `(connectionId, participantId)`; the service derives unread and advances only upward.
-- **Judgement recorded in this draft, subject to D's confirmation:** I judge the marker design appropriate for this implementation. It makes repeated acknowledgements safe, keeps history loading separate from read state, and makes a later message naturally unread because its ID is above the marker. `PairGuard` also serializes the relevant send and acknowledgement mutations in the current code.
-- **What the tests support:** D-01, D-02, D-03, D-04 and D-05 support recipient-only counting, monotonic acknowledgement, bounded history, ID-based merge and access rejection. D-07 now executes the concurrent send/acknowledgement interleaving in both lock orders and verifies the marker/unread invariants.
-- **Justified change or agreement and scope:** agree with the existing marker-based contract and make no application change. Add only the focused D-07 test; do not add a second unread counter merely to create a testable field.
-- **Follow-up owner and status:** no further product change is required by this evidence. Zhou Ziyue must review and confirm the added test and this draft before it is pushed or submitted.
+If the first request stored a message with `clientMessageId=X` but its response was lost, retrying with the same `X` and unchanged body returns the stored message and does not create another row or unread increment. If the user edits the draft or intentionally sends again, the browser uses a new identity `Y`; even if the text is identical, that is a deliberately new message.
 
-## Facts offered for the working presentation
+## 4. Current review
+
+- Actual date / revision / scope: 2026-12-04, Asia/Shanghai. W3 source was reviewed at `921b4acb6fad14fdcf26445321dcb2544b62a888`; current `main` was merged at `15de001` before final submission. W4 was reviewed at `5b61cbb` (`w4/d-chat-reliability`).
+- What was read or run: Codex inspected `ConversationReadState.java`, `ChatService.java`, `ChatController.java`, `ConversationReadStateTests.java`, `chat.js`, `ChatSendIdempotencyTests.java`, `CONTRACT_D.md`, `D_send_contract.md` and the PR metadata. It ran:
+  - `bash mvnw --batch-mode --no-transfer-progress -Dtest=ConversationReadStateTests test` with D-07: **12 tests passed, 0 failures, 0 errors; BUILD SUCCESS** on OpenJDK 21.0.13.1.
+  - `bash mvnw --batch-mode --no-transfer-progress package`: **81 tests passed, 0 failures, 0 errors; BUILD SUCCESS**.
+  - `ConversationReadStateTests#d07...` in five consecutive runs: **2/2 parameterized cases passed on every run**.
+  - `bash mvnw --batch-mode --no-transfer-progress -Dtest=ChatSendIdempotencyTests test` at `5b61cbb`: **7 tests passed, 0 failures, 0 errors; BUILD SUCCESS**.
+- Finding or reasoned agreement: the code matches the stated W3 semantics: unread counts exclude the participant's own messages, read markers only increase, history pages use a `before` cursor and a maximum of 100 rows, and the frontend merges by numeric message ID. D-07 now exercises acknowledgement-first and send-first transactions and verifies that the arriving message remains unread in both orders. The W4 tests confirm replay returns one stored message, changed content is rejected, and every replay still requires authentication, CSRF and connection membership.
+- Evidence / response / follow-up: PR #10 and PR #21 are merged. The new W3 supplement and D-07 test were submitted in PR #40. Historical peer-review/Trello facts remain missing where no source records them.
+- Items I cannot yet confirm: D's exact content contribution to PRs #4/#7 and who operated the `Milkwort-father` account; the exact start times of all three work periods; A/C W3 contract approval; E's independent W3 review; W3 Trello capture; W4 integration/product acceptance.
+
+## 5. Facts offered for the working presentation
 
 1. **Unread is derived, not stored as a counter.** Mingle stores one monotonic `lastReadMessageId` per `(connection, participant)` and counts only messages from the other participant above that marker; the focused test suite passes 12/12 on the pinned revision plus D-07. Source: [ChatService.java:100-105](../../../src/main/java/com/example/thematicfriend/chat/ChatService.java#L100-L105), [ConversationReadState.java:5-30](../../../src/main/java/com/example/thematicfriend/chat/ConversationReadState.java#L5-L30); test: [ConversationReadStateTests.java:76-95](../../../src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L84-L103).
 2. **History is bounded and cursor-based.** The server returns at most 100 older messages using a strict `id < before`, detects another page with a 101-row probe, and reports `hasOlder` plus `nextBefore`; D-03 checks 0, 1, 100 and 250 messages with no missing or duplicate older IDs. Source: [ChatService.java:70-80](../../../src/main/java/com/example/thematicfriend/chat/ChatService.java#L70-L80); test: [ConversationReadStateTests.java:97-132](../../../src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L105-L140).
@@ -113,18 +134,9 @@ The earlier residual gap is now covered by D-07. The test is parameterized over 
 - **Suggested table / diagram:** use the three-row interface contract table and the ten-step message-read sequence above. A compact diagram can show three lanes: polling (`after`), older history (`before`), and acknowledgement (`throughMessageId`), with the read marker shown as a separate persistent line.
 - **Existing W5 / W6 records to reference without duplication:** use D's existing [W2/W3 progress record](../week2/D_progress.md) for historical detail; W5 human acceptance and W6 personal reflection/recording remain separate. This document is not acceptance evidence and does not claim either activity was completed.
 
-## Status and items requiring Zhou Ziyue's confirmation
+## 6. Hand-in status
 
-| Item | Status |
-|---|---|
-| Three-interface contract and controller/service order | COMPLETE for pinned revision `921b4ac`. |
-| Empty history, cross-page, duplicate acknowledgement and history/poll overlap | COMPLETE with cited tests. |
-| True send/read concurrent interleaving | PASS in both forced lock orders (D-07). |
-| Focused tests | PASS, 12/12, exit code 0. |
-| Full regression | PASS, 81/81, `BUILD SUCCESS`, exit code 0. |
-| Application code changes | NONE. One test was added: D-07. |
-| Historical personal attribution | CONFIRMED by D on 4 December 2026: independently completed. |
-| Exact historical hours | NOT RECORDED. |
-| Public submission / PR | Submitted on 4 December 2026 via branch `codex/d-w3-supplement-20261204`; PR status recorded after opening. |
-
-This supplement does not replace W5 human acceptance or W6 personal reflection, recording and submission.
+- Historical dates checked: PASS - public PR creation/merge dates and local commit dates checked.
+- Own role and assistance clarified: W3 PASS - D explicitly confirmed independent completion of the historical implementation and verification; the new supplement and D-07 are separately marked Codex-operated. W2 PARTIAL - #10/#21 are correctly attributed to `TryitAga1n`; #4/#7 are excluded from D's personal Git operations because `Milkwort-father` is not D's account, while content contribution remains unconfirmed.
+- Evidence links checked: PASS - PRs, progress records, source, tests and contract links checked on 2026-12-04.
+- Sent to Qin Tian / actual PR links: W2 evidence was handed over in merged PR [#36](https://github.com/hansu650/thematic-friend-finder/pull/36). The W3 supplement and D-07 test were submitted in PR [#40](https://github.com/hansu650/thematic-friend-finder/pull/40) on 4 December 2026.
