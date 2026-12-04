@@ -1,0 +1,80 @@
+# Mingle repository guide and evidence map
+
+Updated **4 December 2026, Asia/Shanghai**. Prepared by Qin Tian (A) to make the public project easy to inspect and cite. This index brings together the existing source, merged work, tests and dated evidence. Each linked record retains its own execution date, version and scope.
+
+Repository: [hansu650/thematic-friend-finder](https://github.com/hansu650/thematic-friend-finder). Start with the [project README](../README.md), then use the sections below for a specific claim. For a fixed version in a reflection, use the commit permalink attached to that evidence or GitHub's file permalink.
+
+## Public deliverables
+
+| Deliverable | Available evidence |
+|---|---|
+| Working application source | [Spring Boot project](../code/thematic-friend/), [Java](../code/thematic-friend/src/main/java/com/example/thematicfriend/), [templates and static assets](../code/thematic-friend/src/main/resources/) |
+| Build, setup and demonstration | [Application README](../code/thematic-friend/README.md), [local demo](../code/thematic-friend/docs/LOCAL_DEMO.md), [versioned candidate guide](../code/thematic-friend/docs/CANDIDATE_README.md) |
+| Requirements and scope | [Product backlog](./04_product_backlog.md), [implementation boundaries](../code/thematic-friend/docs/BASELINE.md), [acceptance framework](./14_final_acceptance_and_assessment.md) |
+| Design and contracts | [Editable design pack](../code/thematic-friend/docs/design/README.md), [shared contracts](../code/thematic-friend/docs/CONTRACTS.md), [4 December interface review](./evidence/A-2026-12-03/W3_interface_review_2026-12-04.md) |
+| Tests and reproducible evidence | [Java tests](../code/thematic-friend/src/test/java/com/example/thematicfriend/), [Windows tool tests](../code/thematic-friend/scripts/tests/), [CI workflow](../.github/workflows/mingle-java.yml), [candidate record](./evidence/2026-11-28-candidate/README.md) |
+| Operations handover | [Operations guide](../code/thematic-friend/docs/OPERATIONS_HANDOVER.md), [F recovery record](../code/thematic-friend/docs/progress/week4/F_recovery_record.md), [A's review of F's saved evidence](./evidence/A-2026-12-03/W5_acceptance_and_F_review.md) |
+| Public contribution history | [Team roster](./00_team_roster.md), [contribution map](./15_contribution_and_ownership.md), [merged PRs](https://github.com/hansu650/thematic-friend-finder/pulls?q=is%3Apr+is%3Amerged) and the member records below |
+| Group presentation preparation | [Working slide deck](./evidence/A-2026-12-03/Mingle_Group2_30_slides_2026-12-02.pptx), [script](./evidence/A-2026-12-03/W6_demo_script.md), [screenshots](./evidence/A-2026-12-03/screenshots.md) |
+
+The design pack records the 14 November system. Its chat diagram predates the later retry implementation. Use the current source, [D's send contract](../code/thematic-friend/docs/progress/week4/D_send_contract.md) and the 4 December interface review for logical-send deduplication and retry behaviour.
+
+## Member contributions and technical coverage
+
+| Member | Implemented work and reviewable evidence | Current record |
+|---|---|---|
+| A Qin Tian | Baseline, discovery, shared interface and activity flow; integration, design, candidate packaging and regression fixes. Main references: #8/#9, #12/#15, #17-#19, #22, #26-#30, #32/#39/#41. | [A W1-W6 archive](./evidence/A-2026-12-03/README.md), [dated PR chronology](./evidence/A-2026-12-03/PR_chronology.md) |
+| B Wang Yikai | Profile preview and interest selection (#16), responsive inbox/keyboard improvement (#25), and W2/W3/W5/W6 evidence (#43-#46). | [B evidence](../code/thematic-friend/docs/progress/final/B_evidence_and_review.md), [candidate reproduction](../code/thematic-friend/docs/progress/final/B_W5_reproduce.md) |
+| C Tao Jiacheng | Product Owner and account/session contribution (#11); product acceptance (#24), historical evidence (#37) and candidate checks (#38). | [C W2 record](../code/thematic-friend/docs/progress/week2/C_W2_evidence_review.md), [C candidate record](../code/thematic-friend/docs/progress/final/C_evidence_and_review.md) |
+| D Zhou Ziyue | Unread/history (#10), idempotent send/retry (#21), W2 history (#36), interface/concurrency evidence (#40/#47), and W5 chat acceptance (#48). | [Combined D record](../code/thematic-friend/docs/progress/final/D_evidence_and_review.md), [preserved W2 revision](./evidence/D-2026-12-04/W2_historical_evidence.md) |
+| E Wu Zhuoda | Restricted report review (#14), safety regression (#20), and W2/W5 permission/material evidence (#31). | [E evidence](../code/thematic-friend/docs/progress/final/E_evidence_and_review.md), [E handover](../code/thematic-friend/docs/progress/final/E_W5_handoff.md) |
+| F Song Peitong | Backup/restore tools (#13), and saved build/recovery/operations evidence (#23). | [F W2 progress](../code/thematic-friend/docs/progress/week2/F_progress.md), [F W4 progress](../code/thematic-friend/docs/progress/week4/F_progress.md), [recovery details](../code/thematic-friend/docs/progress/week4/F_recovery_record.md) |
+
+The C/E/F modules already have source and verification evidence. Their later individual W3 supplements and F's independent run of the final candidate have not been received in this index. Existing technical records remain usable within their recorded versions; those outstanding activities are not marked as newly performed.
+
+Historical research labels, upload accounts and personal participation are distinguished in the member records. A branch or PR label alone does not establish who personally drafted, ran or reviewed an item.
+
+## Weekly history
+
+The `w1/` to `w6/` prefixes are retained task identifiers. Some early `w2/` development PRs occurred during teaching week 3. The [six-week plan](./16_six_week_evidence_plan.md) explains the calendar; the following map follows the retained repository labels and records the later evidence supplements explicitly.
+
+| Task family | Public record |
+|---|---|
+| W1 - research | [Original team research](../docs/research/week1/README.md); all six `w1/<member>-research` branches are retained. |
+| W2 - initial implementation and historical evidence | A baseline/discovery, B profile, C accounts, D conversation, E safety and F runtime branches; later B/C/D/E historical records are linked in the member table. |
+| W3 - integration and design supplements | A verification/design and interface review; B design review; D conversation contracts/concurrency. C/E/F implementation sources remain accessible through their original task records. |
+| W4 - product and reliability improvements | A confirmation/stickers, B usability, C acceptance, D retry, E safety regression and F recovery/operations evidence. |
+| W5 - integrated candidate and scoped acceptance | [Candidate identity and actual checks](./evidence/2026-11-28-candidate/README.md); A integration and B/C/D/E candidate records. F's later independent candidate return remains outstanding. |
+| W6 - evidence and presentation preparation | A's public archive and working slides/script; B's public presentation facts. The final recording and personal reflections are completed through the course submission process. |
+
+**Branch retention:** keep every W1-W6 task branch after merging. New branches use `w<week>/<member-letter>-<task>` without `codex/` or a date suffix. Task completion is recorded through actual changes and evidence; empty branches are not needed for private coursework.
+
+### Historical references reconciled on 4 December
+
+- F's merged [#23](https://github.com/hansu650/thematic-friend-finder/pull/23) head is retained at [`w4/f-release-reproduction`](https://github.com/hansu650/thematic-friend-finder/tree/w4/f-release-reproduction), commit `18abbf1b836b97d5960de773666962505dc572c9`.
+- E's merged [#31](https://github.com/hansu650/thematic-friend-finder/pull/31) head is retained at [`w5/e-evidence`](https://github.com/hansu650/thematic-friend-finder/tree/w5/e-evidence), commit `1fd22d5f77b76e80ab9ec98d302e6e3469a70df3`.
+- D's W2 revision at `5578433043f23fdf21b9bdf3802a8f3b6c07cded` is [archived byte-for-byte](./evidence/D-2026-12-04/W2_historical_evidence.md). Its [original file](https://github.com/hansu650/thematic-friend-finder/blob/5578433043f23fdf21b9bdf3802a8f3b6c07cded/code/thematic-friend/docs/progress/final/D_evidence_and_review.md) remains a dated historical record. The current combined D file from #48 is preserved, including its W3 contract tables and W5 evidence.
+- C's old combined archive at `w2/c-evidence-archive` is retained as history. The accepted records are the split merged [#37](https://github.com/hansu650/thematic-friend-finder/pull/37) and [#38](https://github.com/hansu650/thematic-friend-finder/pull/38); closed #33/#49 do not require another copy of the same work.
+
+## Verification and version scope
+
+| Evidence | Version and supported scope |
+|---|---|
+| Current application baseline | [`d8609a3596eadb17a41a92fb0c47039d846a7a01`](https://github.com/hansu650/thematic-friend-finder/commit/d8609a3596eadb17a41a92fb0c47039d846a7a01), after D's #48. [CI run 47254760040](https://github.com/hansu650/thematic-friend-finder/actions/runs/47254760040) passed `verify`, `backup-windows` and `candidate-windows`. |
+| Distributed candidate | Source `85a03f96e7c13937663762473070c5bcc7b0c6a9`; distributed JAR SHA-256 `fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273`. [Manifest, checks and limits](./evidence/2026-11-28-candidate/README.md). The binary ZIP was distributed locally; build instructions are public. |
+| Integration and recovery | [28 November regression/fix record](../code/thematic-friend/docs/releases/2026-11-28-a-recovery.md), plus the candidate's recorded startup, English and persistence checks. |
+| Member acceptance | B's candidate/UI checks, C's product/account checks, D's retry/boundary checks and E's permission checks are linked above. C rebuilt the candidate from the same source and records its own different JAR hash. |
+| Historical F recovery | [20 November recovery record](../code/thematic-friend/docs/progress/week4/F_recovery_record.md) identifies its own earlier source and environment. It is retained with that scope. |
+| Repository closeout | Preserves the application tree, current combined D evidence, tests, runtime data and existing PPT. Changes are navigation, public evidence organisation and retained branch/history references. |
+
+The distributed candidate and current main are separate evidence identities. Later main includes supplementary tests and evidence; test counts from different revisions are not added together. A documentation-only update does not create a new application test result.
+
+## Remaining assessment activities and product limits
+
+The public source and technical evidence can be referenced now. The records continue to identify real-user/physical-device observations, named independent reviews, final asset choices and F's independent final-candidate handover where these remain outstanding. C's response to D's account/session review and E's review of D are still pending in #48.
+
+The prototype runs as one local application with H2. Changing a password signs out the submitting session while other existing sessions remain active; current chat eligibility still depends on authentication and an active connection. Browser retry/concurrency evidence has a controlled scope, rather than establishing behaviour for every network condition or a multi-node deployment.
+
+[Third-party source notes](../code/thematic-friend/docs/THIRD_PARTY.md) and the [itemised asset decisions](./evidence/A-2026-12-03/W5_asset_disposition.md) retain the status of presentation and demonstration materials.
+
+The current slide deck is a working group artefact. Finish the presentation, rehearse and record the group video for MMUTube, then include its accessible URL in each member's individual reflection for Moodle. Private reflection answers, student IDs and submission receipts stay with the personal submissions; this public repository does not need copies of every graded assignment.
