@@ -1,0 +1,13 @@
+PASS D-W4-B1 The unchanged draft is retained while a send is pending.
+PASS D-W4-B2 A lost response is labelled unconfirmed; the draft and native Retry button remain available.
+PASS D-W4-B3 Retry reuses the logical identity and resolves to one confirmed message.
+PASS D-W4-B4 Editing a failed draft creates a new logical send instead of reusing the failed identity.
+PASS D-W4-B7 A poll-confirmed message is not changed back to failed when the original response later reports a network error.
+PASS D-W4-B5 The recipient has one unread increment per confirmed logical message and sees the final preview.
+PASS D-W4-B6 Both accounts retain one stored row per logical send, including the edited new message.
+PASS A-W5-STICKER Retry sends the original sticker once and preserves an unrelated edited draft.
+PASS A-W5-REJECTED An explicit validation rejection is distinguished from uncertain delivery and has no Retry action.
+PASS A-W5-ACCESS Access loss disables the composer and removes Retry.
+PASS RUNTIME No browser exceptions or HTTP 5xx responses during the checked retry flow.
+Browser output: <TASK_DIR>\retry-results\conversation-GXHtji
+BrowserExit=0

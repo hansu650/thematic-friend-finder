@@ -1,0 +1,68 @@
+C W5 · Sanitized verification excerpts · 2026-12-04 UTC+08:00
+
+Candidate source: 85a03f96e7c13937663762473070c5bcc7b0c6a9
+Locally rebuilt JAR SHA-256: 4c849386ccdbdfef668ba45c8715af48c343b53c6f30547097b3890be6b13428
+Build: mvn -B -ntp package (shared dependency cache)
+[INFO] Tests run: 79, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-04T08:28:49+08:00
+
+Account and profile (node scripts/profile-browser/run-account-acceptance.mjs)
+START 2026-12-04T08:28:49+0800
+Browser 158.0.8127.89
+PASS T1 registration, form login and explicit profile save on a fresh H2 database.
+PASS T3 wrong password preserves credential; valid change signs out only the submitting session; old login fails and new login succeeds.
+PASS T1 profile name, bio, selected interest and replacement credential survive a seed-disabled Java process restart.
+PASS T5 lang=zh and a zh-CN browser preference render English controls and rejection text, hide the language switch and preserve user-entered Chinese.
+END 2026-12-04T08:32:05+0800
+EXIT 0
+
+Product runner setup attempts, before the successful or final run
+START 2026-12-04T08:28:49+0800
+Warning: Detected unsettled top-level await
+END 2026-12-04T08:31:10+0800
+EXIT 13
+START 2026-12-04T08:31:09+0800
+locator.waitFor: Error: strict mode violation: getByText('Fictional W5 acceptance greeting', { exact: true }) resolved to 2 elements:
+END 2026-12-04T08:33:49+0800
+EXIT 1
+START 2026-12-04T08:34:03+0800
+locator.click: Error: strict mode violation: locator('form[action="/events"] button[type=submit]') resolved to 2 elements:
+END 2026-12-04T08:34:30+0800
+EXIT 1
+
+B technical evidence check (node scripts/usability-browser/run-usability-check.mjs)
+START 2026-12-04T08:28:49+0800
+PASS B-W4-INBOX Seeded conversation previews, search and contact rows remain inside the visible pane at 1440/390/320 px; inner clipping is checked as well as document overflow.
+PASS B-W4-KEYBOARD-390 Keyboard login, profile edit/reset/save, Meet control, event save and conversation send; 30/300-character profile; no document overflow; final English mode.
+PASS B-W4-KEYBOARD-320 Keyboard login, profile edit/reset/save, Meet control, event save and conversation send; 30/300-character profile; no document overflow; final English mode.
+PASS B-W4-HISTORY 109 ordered, unique messages after keyboard history load; no chat arrival effect on history or two subsequent polls.
+FAIL B-W4-REDUCED-PREFERENCES page.waitForNavigation: Timeout 12000ms exceeded.
+END 2026-12-04T08:33:37+0800
+EXIT 1
+
+B technical evidence check, reduced-motion group only
+START 2026-12-04T08:34:43+0800
+PASS B-W4-REDUCED-PREFERENCES Manual preference with OS no-preference, then independent OS reduce with manual unchecked; profile save and keyboard message send remain usable at 320 px; no JavaScript chat arrival animation and only at-most-0.01 ms CSS transitions.
+END 2026-12-04T08:35:29+0800
+EXIT 0
+
+Product runner, corrected selectors
+START 2026-12-04T08:34:43+0800
+PASS interest-based homepage: Find friends with shared interests.
+PASS unilateral Like created no conversation; reciprocal Like opened a conversation and recipient read the saved greeting.
+PASS Save persists on reload, appears in Saved, does not RSVP or appear in Going.
+Error: Please use browser.newContext()
+END 2026-12-04T08:35:20+0800
+EXIT 1
+
+Product runner, complete candidate verification
+START 2026-12-04T08:35:34+0800
+Chrome 158.0.8127.89
+PASS interest-based homepage: Find friends with shared interests.
+PASS unilateral Like created no conversation; reciprocal Like opened a conversation and recipient read the saved greeting.
+PASS Save persists on reload, appears in Saved, does not RSVP or appear in Going.
+PASS stale RSVP returned HTTP 409; both recovery links worked; cancellation opened a seat; third account took it.
+END 2026-12-04T08:36:02+0800
+EXIT 0
+Product runner SHA-256: 13b368b9e66b873f74e1004f03aa391a1fb7d788e5a58e54a4ea764251fcf11f

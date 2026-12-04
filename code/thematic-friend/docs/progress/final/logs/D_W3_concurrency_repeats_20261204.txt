@@ -1,0 +1,18 @@
+Command: five consecutive runs of ConversationReadStateTests#d07ConcurrentSendAndReadAcknowledgementKeepTheNewMessageUnread
+Started: 2026-12-04 09:01:56 CST
+Operator: Zhou Ziyue (Codex-assisted execution)
+Expected: the two parameterized cases pass in every run
+
+Run 1: [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+Run 1 result: [INFO] BUILD SUCCESS
+Run 2: [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+Run 2 result: [INFO] BUILD SUCCESS
+Run 3: [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+Run 3 result: [INFO] BUILD SUCCESS
+Run 4: [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+Run 4 result: [INFO] BUILD SUCCESS
+Run 5: [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+Run 5 result: [INFO] BUILD SUCCESS
+
+Finished: 2026-12-04 09:01:56 CST
+OVERALL_EXIT_CODE=0

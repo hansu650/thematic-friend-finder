@@ -1,0 +1,11 @@
+{
+  "week": "W6",
+  "preparedAt": "2026-12-04T01:21:17.854940+00:00",
+  "operator": "Codex automated technical work; personal and human-review items pending",
+  "sourceCommit": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "readingRevision": "921b4acb6fad14fdcf26445321dcb2544b62a888",
+  "fragment": "B_W6_EVIDENCE_FRAGMENT.md",
+  "fragmentSha256": "569f0ec70189635a6313b008ff5a7eec6ef4fe4d52005a868406d881cade900d",
+  "supportingFiles": [],
+  "packaging": "Separate weekly archive; GitHub appends to one canonical evidence record in a stacked branch. No database, passwords or private reflection included."
+}
