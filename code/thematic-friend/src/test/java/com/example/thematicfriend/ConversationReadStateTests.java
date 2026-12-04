@@ -21,6 +21,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.springframework.http.MediaType;
 import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.springframework.test.util.ReflectionTestUtils;
 import org.springframework.test.web.servlet.MockMvc;
 
@@ -29,6 +31,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
+import java.util.concurrent.TimeUnit;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.containsString;
@@ -57,6 +64,7 @@ class ConversationReadStateTests {
     @Autowired MessageRepository messages;
     @Autowired ConversationReadStateRepository readStates;
     @Autowired BlockRepository blocks;
+    @Autowired PlatformTransactionManager transactionManager;
 
     Member sender;
     Member recipient;
@@ -300,6 +308,93 @@ class ConversationReadStateTests {
         mvc.perform(post("/api/conversations/" + other.getId() + "/messages").with(user(recipient.getUsername())).with(csrf()).param("body", "Blocked"))
                 .andExpect(status().isForbidden());
         assertThat(messages.count()).isEqualTo(1);
+    }
+
+    @ParameterizedTest
+    @ValueSource(booleans = {true, false})
+    void d07ConcurrentSendAndReadAcknowledgementKeepTheNewMessageUnread(boolean acknowledgementHoldsLockFirst) throws Exception {
+        Connection link = match(sender, recipient);
+        chat.send(sender.getUsername(), link.getId(), "Already read message");
+        Long throughMessageId = latestMessageId(link);
+        ChatService.ReadReceipt initial = chat.acknowledgeRead(recipient.getUsername(), link.getId(), throughMessageId);
+        assertThat(initial.lastReadMessageId()).isEqualTo(throughMessageId);
+        assertThat(initial.unreadCount()).isZero();
+
+        TransactionTemplate transaction = new TransactionTemplate(transactionManager);
+        CountDownLatch firstLockHeld = new CountDownLatch(1);
+        CountDownLatch secondStarted = new CountDownLatch(1);
+        CountDownLatch releaseFirst = new CountDownLatch(1);
+
+        try (ExecutorService executor = Executors.newFixedThreadPool(2)) {
+            Future<ChatService.ReadReceipt> acknowledgement;
+            Future<ChatService.MessageView> send;
+            // Hold the production pair lock in one transaction so the other service call must wait.
+            if (acknowledgementHoldsLockFirst) {
+                acknowledgement = executor.submit(() -> transaction.execute(status -> {
+                    lockPair(link);
+                    firstLockHeld.countDown();
+                    awaitLatch(releaseFirst);
+                    return chat.acknowledgeRead(recipient.getUsername(), link.getId(), throughMessageId);
+                }));
+                awaitLatch(firstLockHeld);
+                send = executor.submit(() -> {
+                    secondStarted.countDown();
+                    return transaction.execute(status ->
+                            chat.send(sender.getUsername(), link.getId(), "Message arriving during acknowledgement"));
+                });
+            } else {
+                send = executor.submit(() -> transaction.execute(status -> {
+                    lockPair(link);
+                    firstLockHeld.countDown();
+                    awaitLatch(releaseFirst);
+                    return chat.send(sender.getUsername(), link.getId(), "Message arriving during acknowledgement");
+                }));
+                awaitLatch(firstLockHeld);
+                acknowledgement = executor.submit(() -> {
+                    secondStarted.countDown();
+                    return transaction.execute(status ->
+                            chat.acknowledgeRead(recipient.getUsername(), link.getId(), throughMessageId));
+                });
+            }
+
+            awaitLatch(secondStarted);
+            assertThat(send.isDone()).isFalse();
+            assertThat(acknowledgement.isDone()).isFalse();
+            releaseFirst.countDown();
+
+            ChatService.MessageView newMessage = send.get(15, TimeUnit.SECONDS);
+            ChatService.ReadReceipt receipt = acknowledgement.get(15, TimeUnit.SECONDS);
+
+            assertThat(receipt.lastReadMessageId()).isEqualTo(throughMessageId);
+            assertThat(receipt.unreadCount()).isEqualTo(acknowledgementHoldsLockFirst ? 0 : 1);
+            assertThat(readStates.findByConnectionIdAndParticipantId(link.getId(), recipient.getId()).orElseThrow()
+                    .getLastReadMessageId()).isEqualTo(throughMessageId);
+            assertThat(chat.unreadCount(recipient.getUsername(), link.getId())).isEqualTo(1);
+
+            ChatService.ReadReceipt repeated = chat.acknowledgeRead(
+                    recipient.getUsername(), link.getId(), throughMessageId);
+            assertThat(repeated.lastReadMessageId()).isEqualTo(throughMessageId);
+            assertThat(repeated.unreadCount()).isEqualTo(1);
+
+            ChatService.ReadReceipt afterVisibleNewMessage = chat.acknowledgeRead(
+                    recipient.getUsername(), link.getId(), newMessage.id());
+            assertThat(afterVisibleNewMessage.lastReadMessageId()).isEqualTo(newMessage.id());
+            assertThat(afterVisibleNewMessage.unreadCount()).isZero();
+        }
+    }
+
+    void lockPair(Connection link) {
+        members.lockById(link.getLowId()).orElseThrow();
+        members.lockById(link.getHighId()).orElseThrow();
+    }
+
+    void awaitLatch(CountDownLatch latch) {
+        try {
+            if (!latch.await(5, TimeUnit.SECONDS)) throw new AssertionError("Timed out waiting for concurrent test step");
+        } catch (InterruptedException error) {
+            Thread.currentThread().interrupt();
+            throw new AssertionError("Interrupted while waiting for concurrent test step", error);
+        }
     }
 
     Member create(String username, String nickname) {
