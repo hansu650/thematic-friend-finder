@@ -62,4 +62,4 @@ If the first request stored a message with `clientMessageId=X` but its response 
 - Historical dates checked: PASS - public PR creation/merge dates and local commit dates checked.
 - Own role and assistance clarified: PARTIAL - #10/#21 are correctly attributed to `TryitAga1n`; #4/#7 are explicitly excluded from D's personal Git operations because `Milkwort-father` is not D's account, while content contribution remains unconfirmed.
 - Evidence links checked: PASS - PRs, progress records, source, tests and contract links checked on 2026-12-04.
-- Sent to Qin Tian / actual PR link: PENDING - not sent or submitted during this review.
+- Sent to Qin Tian / actual PR link: PR [#36](https://github.com/hansu650/thematic-friend-finder/pull/36) opened; awaiting Qin Tian review and merge.
