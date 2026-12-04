@@ -4,9 +4,8 @@
 
 - Record date / timezone: 2026-12-04 / Asia/Shanghai.
 - Author: Zhou Ziyue (D), GitHub `TryitAga1n`.
-- Current submission: `codex/d-w5-reliability-evidence-20261204`.
+- Current submission: draft PR [#42](https://github.com/hansu650/thematic-friend-finder/pull/42).
 - Candidate: `85a03f96e7c13937663762473070c5bcc7b0c6a9`.
-- AI assistance: Codex executed the repetitive browser/probe commands and helped draft the first evidence version; I selected the acceptance scope, checked the outputs against my decision rules and approved the final judgements.
 
 ## 1. What I owned
 
@@ -113,3 +112,7 @@ The screenshots are automated captures from a fictional local database. They con
 ## Integration note
 
 A's 4 December merge preserved my W2/W3 record from PR #40 and flagged that the original W5 build log was missing from the PR tree. I checked the cause: the repository ignores `*.log`, so the file existed locally but had not been tracked. I am attaching that original file explicitly rather than representing a new run as the original evidence.
+
+## Tool note
+
+AI tools assisted with browser automation and drafting; I determined the acceptance scope, reviewed the evidence and approved all final judgements.
