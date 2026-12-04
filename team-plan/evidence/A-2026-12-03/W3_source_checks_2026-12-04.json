@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "operator": "Codex",
+  "sourceRevision": "921b4acb6fad14fdcf26445321dcb2544b62a888",
+  "applicationDirectoryTree": "9b5871c6ff4e4b0761fb88ccef99f41e887395dc",
+  "method": "Read implementation and existing assertions; match source markers to pinned line anchors; compare dated Draw.io labels. No application tests executed.",
+  "reviewFile": "W3_interface_review_2026-12-04.md",
+  "reviewSha256": "b2fb25cb08b7b8c2a281264eb9e0d69fc00af59f02339289e8e12a55ccfef045",
+  "sources": [
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/discovery/DiscoveryService.java",
+      "sha256": "6bee742cf647f6b4c935e9a739917d9fff72ba3cf5ae918b91b2ea3e15116f3c",
+      "anchors": [
+        {
+          "label": "DiscoveryService.candidates",
+          "line": 28,
+          "token": "private List<Candidate> candidates",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/discovery/DiscoveryService.java#L28"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/discovery/DiscoveryController.java",
+      "sha256": "0ebf9e94240cd2677aaabce76ba93576da3812a7859d3f8941ce656341fea7bf",
+      "anchors": [
+        {
+          "label": "DiscoveryController.decide",
+          "line": 36,
+          "token": "@PostMapping(\"/decisions/{target}\")",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/discovery/DiscoveryController.java#L36"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/resources/templates/discover.html",
+      "sha256": "7581887045da68044653a5b08db2426d2e8277dd2e5d03e1cd259d563ea7a1ab",
+      "anchors": [
+        {
+          "label": "Discover Like form",
+          "line": 53,
+          "token": "id=\"like-form\"",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/resources/templates/discover.html#L53"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/connection/ConnectionService.java",
+      "sha256": "d7ad5edb95c80ada0abb73e9297525f99b0b61ce9ef3c0d72ec6a41ca40b7ed0",
+      "anchors": [
+        {
+          "label": "ConnectionService.decide",
+          "line": 21,
+          "token": "public Optional<Connection> decide",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/connection/ConnectionService.java#L21"
+        },
+        {
+          "label": "ConnectionService.require",
+          "line": 39,
+          "token": "public Connection require",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/connection/ConnectionService.java#L39"
+        },
+        {
+          "label": "ConnectionService.end",
+          "line": 48,
+          "token": "public void end",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/connection/ConnectionService.java#L48"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/connection/PairGuard.java",
+      "sha256": "8d96dd78c5738459bd521e8a0cd20bd467210d844198949bf9d13a827398e544",
+      "anchors": [
+        {
+          "label": "PairGuard.lock",
+          "line": 14,
+          "token": "public void lock",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/connection/PairGuard.java#L14"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/account/MemberRepository.java",
+      "sha256": "f8338930ea7ac823671eb1d96c66ad9e5059f7ffeda89442c552b80c36690276",
+      "anchors": [
+        {
+          "label": "MemberRepository.lockById",
+          "line": 15,
+          "token": "lockById",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/MemberRepository.java#L15"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/connection/Connection.java",
+      "sha256": "d13582aebbe591a45b9fc5fc673351342e49b65b6df5dc5fde6beef4b320a871",
+      "anchors": [
+        {
+          "label": "Connection unique pair",
+          "line": 6,
+          "token": "@Table",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/connection/Connection.java#L6"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/connection/Decision.java",
+      "sha256": "bc3ed0b00a3756b2d0824cbc405863c7307bbe621746548efae848e58e22bf5b",
+      "anchors": [
+        {
+          "label": "Decision unique direction",
+          "line": 6,
+          "token": "@Table",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/connection/Decision.java#L6"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/discovery/MatchController.java",
+      "sha256": "a84b1289884aee95cc1ba016857a667e2f38c36f9f9bf5f21dc81cac4d4f11b0",
+      "anchors": [
+        {
+          "label": "MatchController.match",
+          "line": 24,
+          "token": "@GetMapping(\"/matches/{id}\")",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/discovery/MatchController.java#L24"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/resources/templates/match.html",
+      "sha256": "ebf990fbd5c5a421fe7d94708bbbe7c228dab658e32ecbbf5c4fe762de538718",
+      "anchors": [
+        {
+          "label": "Match-to-conversation link",
+          "line": 25,
+          "token": "id=\"open-conversation\"",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/resources/templates/match.html#L25"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatController.java",
+      "sha256": "31501a10e4ca81835c66f8d5878cb176a90998e921518b8059acb5a3aa0cd5b8",
+      "anchors": [
+        {
+          "label": "ChatController.conversation",
+          "line": 27,
+          "token": "@GetMapping(\"/conversations/{id}\")",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatController.java#L27"
+        },
+        {
+          "label": "Chat API routes",
+          "line": 50,
+          "token": "@GetMapping(\"/api/conversations/{id}/messages\")",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatController.java#L50"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatService.java",
+      "sha256": "a4c5570f8e884a17bf9faf60ce8b9bf6848053a2ee961681a030e956df44d1ec",
+      "anchors": [
+        {
+          "label": "ChatService.send",
+          "line": 37,
+          "token": "public MessageView send(String username,Long id,String body,String clientMessageId)",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatService.java#L37"
+        },
+        {
+          "label": "ChatService.read",
+          "line": 57,
+          "token": "public List<MessageView> read",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatService.java#L57"
+        },
+        {
+          "label": "ChatService.history",
+          "line": 70,
+          "token": "public HistoryPage history",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatService.java#L70"
+        },
+        {
+          "label": "ChatService.acknowledgeRead",
+          "line": 84,
+          "token": "public ReadReceipt acknowledgeRead",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatService.java#L84"
+        },
+        {
+          "label": "MessageView projection",
+          "line": 107,
+          "token": "private MessageView view",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/ChatService.java#L107"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/chat/Message.java",
+      "sha256": "1ebf2cbffcd66215f7cac5e7429312165a1a922d86e5998227f58f6644914890",
+      "anchors": [
+        {
+          "label": "Message identity constraint",
+          "line": 5,
+          "token": "@Table",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/chat/Message.java#L5"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/config/SecurityConfig.java",
+      "sha256": "816eb3fef09919294662caa22ee24c810974d50fb758d77759140a0a24f520f7",
+      "anchors": [
+        {
+          "label": "SecurityConfig.webSecurity",
+          "line": 28,
+          "token": "@Bean SecurityFilterChain",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/config/SecurityConfig.java#L28"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountController.java",
+      "sha256": "afc43218a13f7c9f52f114b7ac2096638f45bfa0ba18e599e821d9ddfaa579fe",
+      "anchors": [
+        {
+          "label": "Profile save controller",
+          "line": 39,
+          "token": "@PostMapping(\"/profile\")",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountController.java#L39"
+        },
+        {
+          "label": "Change-password controller",
+          "line": 53,
+          "token": "@PostMapping(\"/change-password\")",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountController.java#L53"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountService.java",
+      "sha256": "bfa70980c474d55147ac56c0da0cdd96f90df4a33e0796421a2eb77135e61f92",
+      "anchors": [
+        {
+          "label": "AccountService.update",
+          "line": 38,
+          "token": "public void update",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/account/AccountService.java#L38"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/main/java/com/example/thematicfriend/safety/SafetyService.java",
+      "sha256": "d3e65c9dc26cdf0a4054237b9dc8b5d4dbe67059cb6438da54545a3070efd9bf",
+      "anchors": [
+        {
+          "label": "SafetyService.block/unblock",
+          "line": 30,
+          "token": "public void block",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/main/java/com/example/thematicfriend/safety/SafetyService.java#L30"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/scripts/backup.ps1",
+      "sha256": "97b012152fc1ff69aa4355b2b04a5a52e0d5bc6008182c7684ca1728d77857bf",
+      "anchors": [
+        {
+          "label": "Backup script",
+          "line": 2,
+          "token": "param(",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/scripts/backup.ps1#L2"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/scripts/restore.ps1",
+      "sha256": "463de2678fd1521735d39c807f327092f8b88dadd7e26d644b448e87827f98ae",
+      "anchors": [
+        {
+          "label": "Restore script",
+          "line": 2,
+          "token": "param(",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/scripts/restore.ps1#L2"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/docs/design/README.md",
+      "sha256": "eb711de846f1b197ab4bfe8ab292f0e4512488f9c94aec4f53829c65e0d2bdcd",
+      "anchors": [
+        {
+          "label": "Original dated design pack",
+          "line": 3,
+          "token": "Prepared 14 November",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/docs/design/README.md#L3"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/docs/design/Mingle_Design_and_Plan.drawio",
+      "sha256": "65da4d7eb583e3f6615e2fdd6a4a5eaf01f1b297f0418e999688787a31ff18ee",
+      "anchors": [
+        {
+          "label": "Architecture exception cell",
+          "line": 1,
+          "token": "id=\"review-exception\"",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/docs/design/Mingle_Design_and_Plan.drawio#L1"
+        },
+        {
+          "label": "Old chat-diagram limitation",
+          "line": 1,
+          "token": "persistent logical-send deduplication is D's open task",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/docs/design/Mingle_Design_and_Plan.drawio#L1"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/test/java/com/example/thematicfriend/DiscoveryRegressionTests.java",
+      "sha256": "859538980796c4def460a6e8990e7c65bbeec1ab9b2e3025fa5825fd8d26e642",
+      "anchors": [
+        {
+          "label": "Repeated decision regression",
+          "line": 136,
+          "token": "void reciprocalAndRepeatedPostsUseTheSameMatch",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/DiscoveryRegressionTests.java#L136"
+        },
+        {
+          "label": "One-sided Like regression",
+          "line": 127,
+          "token": "void oneSidedLikeStaysInDiscovery",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/DiscoveryRegressionTests.java#L127"
+        },
+        {
+          "label": "Private match regression",
+          "line": 163,
+          "token": "void outsiderAndAnonymousRequestsCannotReadMatchFeedback",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/DiscoveryRegressionTests.java#L163"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/test/java/com/example/thematicfriend/PrototypeFlowTests.java",
+      "sha256": "6f944900745b7b69a6d45dbd7938e057f1904379b113395e1e3c7dabff08916b",
+      "anchors": [
+        {
+          "label": "Concurrent reciprocal Like test",
+          "line": 139,
+          "token": "void concurrentReciprocalLikesProduceOneConnection",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/PrototypeFlowTests.java#L139"
+        },
+        {
+          "label": "Outsider message test",
+          "line": 148,
+          "token": "void messagesPersistAndOutsiderCannotReadOrSend",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/PrototypeFlowTests.java#L148"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/test/java/com/example/thematicfriend/AIntegrationTests.java",
+      "sha256": "36e479a7c8052c19390cfe65ee00d7e2b9d56dba5240f04011c7a3944682b229",
+      "anchors": [
+        {
+          "label": "A-INT-04",
+          "line": 141,
+          "token": "void completeMatchChatEndFlowEnforcesTheBoundary",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/AIntegrationTests.java#L141"
+        },
+        {
+          "label": "Both-participant closure assertions",
+          "line": 68,
+          "token": "private void expectContactClosed",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/AIntegrationTests.java#L68"
+        },
+        {
+          "label": "A-INT-05",
+          "line": 162,
+          "token": "void blockReportAndUnblockRemainConsistentAcrossRoutes",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/AIntegrationTests.java#L162"
+        },
+        {
+          "label": "A-INT-06",
+          "line": 187,
+          "token": "void csrfFailureLeavesContactStateUntouched",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/AIntegrationTests.java#L187"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java",
+      "sha256": "2db8ac52b0e37b40c13af990c39d1b838ab5256f2455cc5c524519d2dcc06543",
+      "anchors": [
+        {
+          "label": "D-03 history boundaries",
+          "line": 99,
+          "token": "void d03OlderMessageBoundariesProduceBoundedOrderedPagesWithoutMissingItems",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L99"
+        },
+        {
+          "label": "D-02 read marker",
+          "line": 136,
+          "token": "void d02ReadAcknowledgementClearsOnlyCurrentParticipantAndLaterMessagesBecomeUnread",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L136"
+        },
+        {
+          "label": "D-05 access boundaries",
+          "line": 218,
+          "token": "void d05HistoryAndReadStateRejectUnrelatedClosedBlockedAndCsrfMissingRequests",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L218"
+        }
+      ]
+    },
+    {
+      "file": "code/thematic-friend/src/test/java/com/example/thematicfriend/ChatSendIdempotencyTests.java",
+      "sha256": "8dd74647c36bca354b36a8d53711fc9a4ee637324723787daef40fd380e959ed",
+      "anchors": [
+        {
+          "label": "Logical-send identity test",
+          "line": 83,
+          "token": "void sameIdentityReturnsOneMessageAndChangedContentIsRejected",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/ChatSendIdempotencyTests.java#L83"
+        },
+        {
+          "label": "Lost-response retry regression",
+          "line": 179,
+          "token": "void nativeFormAndLostResponseRetryStillProduceOneRow",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/ChatSendIdempotencyTests.java#L179"
+        },
+        {
+          "label": "Replay access regression",
+          "line": 201,
+          "token": "void everyReplayStillRequiresAuthenticationCsrfAndConversationMembership",
+          "url": "https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/code/thematic-friend/src/test/java/com/example/thematicfriend/ChatSendIdempotencyTests.java#L201"
+        }
+      ]
+    }
+  ],
+  "newApplicationTestsRun": false,
+  "personalExecutionConfirmed": false,
+  "teammateNewReturnsCompared": false,
+  "presentationModified": false
+}
