@@ -1,0 +1,68 @@
+{
+  "outcome": "PASS",
+  "body": "D-W5 2026-12-04 D5-01 mouse retry 20261204012205",
+  "pending": {
+    "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+    "text": "D-W5 2026-12-04 D5-01 mouse retry 20261204012205",
+    "retryText": "Retry",
+    "retryVisible": true
+  },
+  "sameClientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+  "sameServerMessageId": 11,
+  "responseStatuses": [
+    200,
+    200
+  ],
+  "zhouCountAfterRefresh": 1,
+  "linCountAfterRefresh": 1,
+  "probe": {
+    "localTestOnly": true,
+    "endpointPath": "/api/conversations/1/messages",
+    "records": [
+      {
+        "time": "2026-12-04T01:22:06.428Z",
+        "event": "armed",
+        "mode": "drop"
+      },
+      {
+        "time": "2026-12-04T01:22:10.431Z",
+        "event": "ready",
+        "mode": "drop"
+      },
+      {
+        "time": "2026-12-04T01:22:10.479Z",
+        "event": "post_started",
+        "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+        "selectedForFault": true
+      },
+      {
+        "time": "2026-12-04T01:22:10.493Z",
+        "event": "post_response",
+        "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+        "status": 200,
+        "serverMessageId": 11,
+        "returnedClientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3"
+      },
+      {
+        "time": "2026-12-04T01:22:10.493Z",
+        "event": "successful_response_hidden",
+        "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+        "mode": "drop"
+      },
+      {
+        "time": "2026-12-04T01:22:10.574Z",
+        "event": "post_started",
+        "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+        "selectedForFault": false
+      },
+      {
+        "time": "2026-12-04T01:22:10.589Z",
+        "event": "post_response",
+        "clientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3",
+        "status": 200,
+        "serverMessageId": 11,
+        "returnedClientMessageId": "56cc716e-dc86-469c-8104-3d1630289ed3"
+      }
+    ]
+  }
+}
