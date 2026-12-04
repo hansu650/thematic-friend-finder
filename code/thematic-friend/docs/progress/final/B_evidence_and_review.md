@@ -106,3 +106,70 @@ See [B_W3_profile_results.json](logs/B_W3_profile_results.json) and [B_W3_profil
 **Suggested visual:** the four-row state table above, showing browser state separately from persistence. It can be reused as a table; if redrawn as a new figure, the task pack requests Comic Sans MS for ordinary figure text. No slide deck is presented as final or modified here.
 
 **Status:** technical supplement and new automated evidence prepared. Personal review/interpretation and C/A review remain **PENDING**; W5 and W6 are separate submissions.
+
+## W5 — candidate UI and keyboard verification
+
+**Actual date/operator:** 4 December 2026, Asia/Shanghai; Codex automated technical checks. Wang Yikai confirmed that no new participant, physical-phone or C/A human-review records are available. Those requirements remain **PENDING / NOT COVERED**.
+
+### Candidate and environment
+
+- A's [candidate record](https://github.com/hansu650/thematic-friend-finder/blob/921b4acb6fad14fdcf26445321dcb2544b62a888/team-plan/evidence/2026-11-28-candidate/README.md) identifies source **`85a03f96e7c13937663762473070c5bcc7b0c6a9`** and application tree **`72fd3fcef18b27dffe599b228f5f6e6a471364cc`**. This is an acceptance candidate, not a claim of final freeze.
+- The application was independently exported to an isolated task directory; **529 files matched their Git blob SHA**. [B_W5_source_integrity.json](logs/B_W5_source_integrity.json) records each file. Product sources were not edited.
+- Local rebuilt JAR SHA-256: **`fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273`**. It is byte-identical to the JAR hash in A's published candidate record; it was rebuilt locally, not downloaded from A's private bundle.
+- Windows; Temurin Java 21.0.12.1+1; Node 24.21.0; Playwright 1.62.1; Edge/Chromium 158.0.4370.45. **390×844 is a desktop-emulated viewport**, not a physical phone.
+- Fresh fictional H2 data; `demo` profile; loopback address; dynamically reserved ports; randomly generated ephemeral passwords. W5 ran with `TONGPIN_CHINESE_ENABLED=false`. The independent W3 language regression deliberately enables development languages.
+- Servers and browsers created by the checks were closed. Passwords, private server logs, H2 data and private reflections are excluded from public packages.
+
+Build: existing `scripts/build.ps1` with `MAVEN_ARGS=--offline`, reusing local dependencies. **Exit 0; 79 tests, 0 failures, 0 errors, 0 skipped; BUILD SUCCESS at 09:08:25 +08:00.** The first online attempt was deliberately interrupted during slow execution (its log ends after progress into the test suite); it is not counted as a passing completed build. The original and successful attempt summaries are preserved in [B_W5_build_summary.log](logs/B_W5_build_summary.log). Raw logs remain local.
+
+### Cases and evidence
+
+| Case | Actual execution and result | Status / limitation |
+|---|---|---|
+| B5-01: narrow inbox | At 390px, list/search/contact rows/unread badges stay inside the 348px pane and 350px workspace. Search filters seeded contacts; Unread shows the two fictional unread counts (1 and 4). Tab/Shift+Tab returns from Unread to All, and from Send to the message input, with visible unobscured focus. Fictional message sends successfully. | **PASS after fixture-readiness correction**, 09:11:48–09:12:12 +08:00. Desktop emulation only |
+| B5-01: complete keyboard route | Keyboard login, profile edit/reset/save, Meet control, event save and conversation send; 30/300-character drafts; final English guard. | **PASS in initial run**. No product input changed; this unaffected group was not needlessly repeated |
+| B5-02: neutral participant tasks | Two task cards and an anonymous observation form are ready below. **0 participants; 0 sessions conducted**. | **PENDING**, no success rates or invented quotes |
+| B5-03: physical phone | No real device/OS/browser/IME session supplied or run. | **NOT COVERED**: virtual keyboard, IME composition, touch targets with a real finger, keyboard-induced scrolling/occlusion |
+| B5-04: finding and retest | Initial fresh-start page had no contact rows. The test expected fixtures too early. The revised harness explicitly waits for seeded contacts before measured actions, preserving the original failure. Retest required one reload / 1,375ms and found two contacts, then passed. | Test setup changed only. A startup-seeding race is the source-supported interpretation, not a proven general user defect. C's decision / A's product response remain **PENDING** |
+| B5-05: review A integration | Codex read PR #26's native Retry/button, feedback and send-state diff, and the retained inbox minimum width. The existing retry suite passed **11/11** on this candidate. | **Technical review prepared**. Wang Yikai's independent human review and C's review of B remain **PENDING** |
+
+Initial result: [B_W5_browser_initial.json](logs/B_W5_browser_initial.json), **exit 1**, one failed fixture-dependent inbox group and one passed keyboard group. Retest: [B_W5_browser_retest.json](logs/B_W5_browser_retest.json), **exit 0**, only the affected inbox group. Both [initial harness](logs/B_W5_browser_runner_initial.mjs) and [revised harness](logs/B_W5_browser_runner.mjs) are retained. This is not an “all green first run” claim.
+
+The readiness inference is supported by separate transactional [DemoData and DemoConversations startup runners](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/src/main/java/com/example/thematicfriend/bootstrap/DemoConversations.java), the empty initial response, the successful later route in the same run and the bounded setup reload on retest. If C/A want a stricter demo-ready signal, they should decide and track that separately. No product code fix has been merged or silently attributed to A.
+
+### Technical review of A's shared UI change
+
+Scope: [PR #26](https://github.com/hansu650/thematic-friend-finder/pull/26), especially [chat.js](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/src/main/resources/static/js/chat.js) and [reference-ui.css](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/src/main/resources/static/css/reference-ui.css).
+
+**Opinion (Codex, 4 December):** the native `button type=button` labelled Retry is preferable to a text-only retry instruction because it exposes an actual keyboard-operable action and a focus style. “Delivery unconfirmed” also distinguishes a lost acknowledgement from a definitive rejection. Retry uses the pending message's original body and client identity; the server-side idempotency work belongs to D. A integrated the retry UI/feedback behavior. B's earlier `min-width:0` fix from PR #25 is **retained**, not newly authored in PR #26.
+
+**Actual supporting run:** `MINGLE_CHECK_SCRIPT=retry-check.mjs`; `node scripts/conversation-browser/run-conversation-check.mjs`; final English; 11 checks passed, exit 0. The controlled lost-response scenario confirmed exactly one logical message after keyboard retry. The suite also covered changed drafts, late failure after poll confirmation, sticker/draft separation, explicit rejection and access loss. [B_W5_retry_results.json](logs/B_W5_retry_results.json) contains the real assertions. Network failure/rejection conditions were deliberately injected; they are not reports of a live outage.
+
+**Limits:** this does not establish that a participant understands “unconfirmed,” that a screen reader announces it correctly, or that the small Retry target is comfortable on a physical phone. Human opinion, date and name must be added by the actual reviewer. No peer approval is implied by the automated pass.
+
+### Neutral task cards and observation form
+
+Facilitator setup: use only the agreed candidate, isolated fictional accounts and an available fictional event/contact. Explain voluntary participation and the ability to stop; ask whether anonymous task notes may be kept. Do not record identifying information, real chats, passwords or a participant's face. Do not coach the path before the attempt; record any help actually given.
+
+**Card 1 — later plan:** “Find an activity that interests you and keep it somewhere you can find it later. Tell me whether you are now taking part in that activity, and what makes you think so.”
+
+**Card 2 — conversation:** “Find someone you can chat with and send this fictional sentence: ‘Hello, this is a practice message.’”
+
+After the unaided attempt, ask what the person expected and what indicated the outcome. Neither card gives button names or a route. An observer may compare the explanation with the application's separate saved/attendance states only after the participant has responded.
+
+| Anonymous ID | Consent for anonymous notes | Actual date/device/browser | Task | Outcome / evidence | Hints given | Participant interpretation | Follow-up |
+|---|---|---|---|---|---|---|---|
+| No participant recruited | PENDING | PENDING | 1 and 2 | NOT RUN | Not applicable | No quote/interpretation recorded | B to arrange when available |
+
+### Handoff and selected captures
+
+- C (Tao Jiacheng): human review of this evidence and product judgement **PENDING**.
+- A (Qin Tian): integration/freeze decision and any accepted product change **PENDING**.
+- B (Wang Yikai): personal technical interpretation, real observation and real-phone evidence **PENDING**.
+- Technical artifact: [B_W5_reproduce.md](B_W5_reproduce.md) gives the commands and scope. **No claim of final usability acceptance.**
+
+![390px unread filter, fictional fixtures and keyboard focus](images/B_W5_unread_390.png)
+
+![Reverse Tab from Send returns to the visible message input](images/B_W5_reverse_focus_390.png)
+
+These are native automated captures from the retest, inspected on 4 December. Their viewport is simulated; they do not depict participant sessions.

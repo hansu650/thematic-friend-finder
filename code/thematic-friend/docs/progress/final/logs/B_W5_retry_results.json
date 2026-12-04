@@ -1,0 +1,102 @@
+{
+  "capturedAt": "2026-12-04T01:10:44.941Z",
+  "browser": "158.0.4370.45",
+  "checks": [
+    {
+      "id": "D-W4-B1",
+      "assertion": "The unchanged draft is retained while a send is pending.",
+      "result": "PASS"
+    },
+    {
+      "id": "D-W4-B2",
+      "assertion": "A lost response is labelled unconfirmed; the draft and native Retry button remain available.",
+      "result": "PASS"
+    },
+    {
+      "id": "D-W4-B3",
+      "assertion": "Retry reuses the logical identity and resolves to one confirmed message.",
+      "result": "PASS"
+    },
+    {
+      "id": "D-W4-B4",
+      "assertion": "Editing a failed draft creates a new logical send instead of reusing the failed identity.",
+      "result": "PASS"
+    },
+    {
+      "id": "D-W4-B7",
+      "assertion": "A poll-confirmed message is not changed back to failed when the original response later reports a network error.",
+      "result": "PASS"
+    },
+    {
+      "id": "D-W4-B5",
+      "assertion": "The recipient has one unread increment per confirmed logical message and sees the final preview.",
+      "result": "PASS"
+    },
+    {
+      "id": "D-W4-B6",
+      "assertion": "Both accounts retain one stored row per logical send, including the edited new message.",
+      "result": "PASS"
+    },
+    {
+      "id": "A-W5-STICKER",
+      "assertion": "Retry sends the original sticker once and preserves an unrelated edited draft.",
+      "result": "PASS"
+    },
+    {
+      "id": "A-W5-REJECTED",
+      "assertion": "An explicit validation rejection is distinguished from uncertain delivery and has no Retry action.",
+      "result": "PASS"
+    },
+    {
+      "id": "A-W5-ACCESS",
+      "assertion": "Access loss disables the composer and removes Retry.",
+      "result": "PASS"
+    },
+    {
+      "id": "RUNTIME",
+      "assertion": "No browser exceptions or HTTP 5xx responses during the checked retry flow.",
+      "result": "PASS"
+    }
+  ],
+  "requests": [
+    {
+      "body": "Response was lost after commit",
+      "clientMessageId": "48450929-7c71-46de-ac84-5c4f5d065929"
+    },
+    {
+      "body": "Response was lost after commit",
+      "clientMessageId": "48450929-7c71-46de-ac84-5c4f5d065929"
+    },
+    {
+      "body": "Edit after failed response",
+      "clientMessageId": "e6d992a5-c9c1-489b-8ece-f6745bd82bb8"
+    },
+    {
+      "body": "Edit after failed response — changed",
+      "clientMessageId": "0766ab8a-f005-4ae6-80b9-6b38fcf019ae"
+    },
+    {
+      "body": "Poll confirmed before failed response",
+      "clientMessageId": "840e10d2-9dab-4de5-a930-b2f11be8eb5d"
+    },
+    {
+      "body": "[[sticker:hello]]",
+      "clientMessageId": "2f7a3ff2-410c-4ac1-a87f-551e279887fe"
+    },
+    {
+      "body": "[[sticker:hello]]",
+      "clientMessageId": "2f7a3ff2-410c-4ac1-a87f-551e279887fe"
+    },
+    {
+      "body": "Access loss while retry is available",
+      "clientMessageId": "ea14cc58-d67a-42c3-a8ee-e0bbee164f8e"
+    }
+  ],
+  "issues": [],
+  "screenshots": [
+    "D_retry_pending.png",
+    "D_retry_failed.png",
+    "D_retry_confirmed.png"
+  ],
+  "exitCode": 0
+}

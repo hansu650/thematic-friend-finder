@@ -1,0 +1,131 @@
+{
+  "week": "W5",
+  "preparedAt": "2026-12-04T01:21:17.818569+00:00",
+  "operator": "Codex automated technical work; personal and human-review items pending",
+  "sourceCommit": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "readingRevision": "921b4acb6fad14fdcf26445321dcb2544b62a888",
+  "fragment": "B_W5_EVIDENCE_FRAGMENT.md",
+  "fragmentSha256": "6e1976d29cfbb289683e0bfb045e5d8c7e2cdbb6f86c94c3a5583f9c6fe71e90",
+  "supportingFiles": [
+    {
+      "path": "logs/B_W5_source_integrity.json",
+      "sha256": "055ddbc41776dc3565aeb2602634e291405b02822cfbe02b80bbe246fb2e9c82",
+      "sourceFile": "SOURCE_INTEGRITY.json",
+      "sourceSha256": "055ddbc41776dc3565aeb2602634e291405b02822cfbe02b80bbe246fb2e9c82",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_browser_runner_initial.mjs",
+      "sha256": "928226b237675def7e3474c695775e97acf3cb785c6eb30274905765d9e44678",
+      "sourceFile": "B_W5_browser_runner_initial.mjs",
+      "sourceSha256": "928226b237675def7e3474c695775e97acf3cb785c6eb30274905765d9e44678",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_browser_runner.mjs",
+      "sha256": "91ffbfd98cdc4c88ec1c4dadac03956b98e3edeaff6be0502c0ac39ef8335aa7",
+      "sourceFile": "B_W5_browser_runner.mjs",
+      "sourceSha256": "91ffbfd98cdc4c88ec1c4dadac03956b98e3edeaff6be0502c0ac39ef8335aa7",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_browser_console.log",
+      "sha256": "c09686b1f3c0c9850b3ef2406a1eaab0f8d3e58ce038d32047fe4eaa34f92f43",
+      "sourceFile": "B_W5_browser_console.log",
+      "sourceSha256": "791cdeba974a177ce6c3582f0e213997e5e7f1b46e85f88f3d0d15226921dadb",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_browser_retest_console.log",
+      "sha256": "3651d5496d6e431efd0b33eb480d396387b085a08f3bd466874ff125cd858dcc",
+      "sourceFile": "B_W5_browser_retest_console.log",
+      "sourceSha256": "6824d4885309c2d849084ff72616b09549eea756a5ab5a59a8203427dd42273c",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_retry_console.log",
+      "sha256": "a69a4a1c52137be2dfb407f1aaad343a13a1f7a0ad5f2f96276a02fcab49369c",
+      "sourceFile": "B_W5_retry_console.log",
+      "sourceSha256": "da82ff85333a6107c5a61108b6b5767d03c45df7d2abc296b25b5478517aefb5",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_browser_initial.json",
+      "sha256": "1f22bea93ac27bcfc86f820fbbc47a2ee79017e3eb1d9e433fe0542aacf92664",
+      "sourceFile": "results.json",
+      "sourceSha256": "f1fabcd2712060ccb251125fab9c766af520781536f47ca6a6416ab558e8602b",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_browser_retest.json",
+      "sha256": "0ae0955509120bb987c70c3c514a950550528b73fa028dcc98b009caf5f5b7e2",
+      "sourceFile": "results.json",
+      "sourceSha256": "efd19e5d846838925576ef42f6aa025fc9e8a2f54b57e44eda2aae6ae890f468",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_retry_results.json",
+      "sha256": "83aa31a60807862e857b578208a5679948709417d7c05fae6d23e06efe4495a1",
+      "sourceFile": "retry-results.json",
+      "sourceSha256": "2f1b1079033de85b132829253e16755e6be453c8331057c86ede5db47458fcca",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "logs/B_W5_retry_run.json",
+      "sha256": "b0397923dec296772696bd3defc3ae173eb1c52d3beccfd61e6643057a454472",
+      "sourceFile": "run.json",
+      "sourceSha256": "6146f0c617658eac47757841002e19ba612cd8b3d7451e83913a98e1f27b7e9f",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "B_W5_reproduce.md",
+      "sha256": "ea2871ded2f584f045d55779d3dc1c9916460332b38d55d704010e9a97f1afd8",
+      "sourceFile": "B_W5_reproduce.md",
+      "sourceSha256": "363d07ae7b9c80f67c6d8c80e04d3eaf32249837d39a0f1c0f6ed95c5d078c16",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    },
+    {
+      "path": "images/B_W5_search_390.png",
+      "sha256": "1d9b07007312df66e8827f5c0efc64f52115acd0e706022cd50f9875277d5dcb",
+      "sourceFile": "B_W5_search_390.png",
+      "sourceSha256": "1d9b07007312df66e8827f5c0efc64f52115acd0e706022cd50f9875277d5dcb",
+      "note": "Unmodified native capture"
+    },
+    {
+      "path": "images/B_W5_unread_390.png",
+      "sha256": "7ff45020c66744e78d06f5f264effa97aadba2f185a075b2ce9eb5609efea84d",
+      "sourceFile": "B_W5_unread_390.png",
+      "sourceSha256": "7ff45020c66744e78d06f5f264effa97aadba2f185a075b2ce9eb5609efea84d",
+      "note": "Unmodified native capture"
+    },
+    {
+      "path": "images/B_W5_reverse_focus_390.png",
+      "sha256": "6b44a633abc975b4e729386518fe611c0d330d88843b76e943046f951767a2ca",
+      "sourceFile": "B_W5_reverse_focus_390.png",
+      "sourceSha256": "6b44a633abc975b4e729386518fe611c0d330d88843b76e943046f951767a2ca",
+      "note": "Unmodified native capture"
+    },
+    {
+      "path": "images/B_W5_sent_390.png",
+      "sha256": "0f6f87db3517eccc1b16534955e971ea05357a50d73d6296b2761d837f3145e9",
+      "sourceFile": "B_W5_sent_390.png",
+      "sourceSha256": "0f6f87db3517eccc1b16534955e971ea05357a50d73d6296b2761d837f3145e9",
+      "note": "Unmodified native capture"
+    },
+    {
+      "path": "images/B_W5_retry_unconfirmed.png",
+      "sha256": "2c21bb41e3fc25c8ccf0437685d67065016f0f30c0f0e29b31510c6897d24b97",
+      "sourceFile": "D_retry_failed.png",
+      "sourceSha256": "2c21bb41e3fc25c8ccf0437685d67065016f0f30c0f0e29b31510c6897d24b97",
+      "note": "Unmodified native capture"
+    },
+    {
+      "path": "logs/B_W5_build_summary.log",
+      "sha256": "e67a3fbe42b09378e4f1483de7df6f47c9a9f96dc0c168c1032842957950ab25",
+      "sourceFile": "B_W5_build_summary.log",
+      "sourceSha256": "e67a3fbe42b09378e4f1483de7df6f47c9a9f96dc0c168c1032842957950ab25",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    }
+  ],
+  "packaging": "Separate weekly archive; GitHub appends to one canonical evidence record in a stacked branch. No database, passwords or private reflection included."
+}

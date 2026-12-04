@@ -1,0 +1,6 @@
+FAIL B5-01-390-INBOX locator.getAttribute: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator('.contact-row').first()
+
+PASS B5-01-KEYBOARD-390 Keyboard login, profile edit/reset/save, Meet control, event save and conversation send; 30/300-character profile; no document overflow; final English mode.
+Usability inspection: <TASK_DIR>\w5-results\B-W5-Ytmqtl

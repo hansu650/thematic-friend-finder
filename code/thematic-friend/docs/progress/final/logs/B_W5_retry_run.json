@@ -1,0 +1,12 @@
+{
+  "startedAt": "2026-12-04T01:10:07.430Z",
+  "jar": "<TASK_DIR>\\candidate\\code\\thematic-friend\\target\\thematic-friend-0.0.1-SNAPSHOT.jar",
+  "java": "D:\\Codex\\Tools\\Java\\jdk-21.0.12.1+1\\bin\\java.exe",
+  "node": "v24.21.0",
+  "base": "http://127.0.0.1:52825",
+  "output": "<TASK_DIR>\\retry-results\\conversation-GXHtji",
+  "browserPath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "command": "node scripts/conversation-browser/run-conversation-check.mjs (retry-check.mjs)",
+  "finishedAt": "2026-12-04T01:10:45.747Z",
+  "exitCode": 0
+}
