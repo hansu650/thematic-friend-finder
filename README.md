@@ -1,46 +1,64 @@
 # Mingle: An Interest-Based Friendship Website
 
-Mingle is a six-person Thematic Project built with **Java 21, Spring Boot and Thymeleaf**. Discover people and local activities, connect through shared interests, and keep conversations in the same browser application. Events, attendance, saved activities and messages persist in H2.
+Mingle is a six-person Thematic Project built with **Java 21, Spring Boot, Thymeleaf and H2**. It brings profiles, shared-interest discovery, mutual connections, conversations and local activities into one browser application.
 
-**Qin Tian (A) is Scrum Master and Lead Developer, and the primary technical contributor. Tao Jiacheng (C) is Product Owner.** Both participated in topic selection. A owns the AI-assisted baseline, core discovery, shared UI, activity flow, integration and release verification. The [contribution record](team-plan/15_contribution_and_ownership.md) preserves each member's actual work and separates completed increments from future assignments.
+**Start with the [repository guide and evidence map](team-plan/20_repository_guide.md)** for the project lifecycle, member contributions, test records and retained W1-W6 history. This is the public project reference to cite in coursework.
 
-![Mingle Explore page](code/thematic-friend/docs/releases/images/2026-11-13-explore.png)
+![Mingle Explore page, captured on 13 November 2026](code/thematic-friend/docs/releases/images/2026-11-13-explore.png)
 
-## Run the website
+## What the product does
 
-Open [code/thematic-friend](code/thematic-friend/) as a Maven project, select JDK 21 and run `ThematicFriendApplication`. Open **http://127.0.0.1:8080/**. Java, HTML, CSS and JavaScript are in one project; no Node.js build is required for the website.
+- Create an account, edit a profile, preview unsaved changes and discover people through shared interests.
+- Create a connection through mutual likes; exchange persisted messages with participant-specific unread state, older-history paging and retry of the same logical send.
+- Browse, save and join activities, with capacity checks and recovery from a full event.
+- Change a password, end or block contact, submit a report and restrict report review to configured staff.
+- Build locally, restart with the same H2 data, and back up or restore a stopped database using the supplied tools.
 
-For the optional fictional profiles, activities and conversation fixtures, run from the Java project:
+## Review the project
+
+| Looking for | Entry point |
+|---|---|
+| Source code and full setup | [Application README](code/thematic-friend/README.md) and [Java sources](code/thematic-friend/src/main/java/com/example/thematicfriend/) |
+| Requirements, design and member evidence | [Repository guide](team-plan/20_repository_guide.md) |
+| Architecture and interface decisions | [Design pack](code/thematic-friend/docs/design/README.md) and [current interface review](team-plan/evidence/A-2026-12-03/W3_interface_review_2026-12-04.md) |
+| Verification | [Automated tests](code/thematic-friend/src/test/java/com/example/thematicfriend/), [CI](https://github.com/hansu650/thematic-friend-finder/actions/workflows/mingle-java.yml) and [dated verification map](team-plan/20_repository_guide.md#verification-and-version-scope) |
+| Reproducible candidate and recovery | [Candidate record](team-plan/evidence/2026-11-28-candidate/README.md), [candidate guide](code/thematic-friend/docs/CANDIDATE_README.md) and [operations handover](code/thematic-friend/docs/OPERATIONS_HANDOVER.md) |
+| Working presentation material | [Slide deck](team-plan/evidence/A-2026-12-03/Mingle_Group2_30_slides_2026-12-02.pptx), [script](team-plan/evidence/A-2026-12-03/W6_demo_script.md) and [screenshots](team-plan/evidence/A-2026-12-03/screenshots.md) |
+
+## Run locally
+
+Install or select **JDK 21**, open `code/thematic-friend` as a Maven project, and run `ThematicFriendApplication`. Open **http://127.0.0.1:8080/**. The default run starts without demo accounts. Maven Wrapper is included; the website needs no Node.js build.
+
+For the fictional demonstration on Windows, run from `code/thematic-friend`:
 
 ```powershell
+$env:TONGPIN_CHINESE_ENABLED = 'false'
 .\scripts\run-demo.ps1 -SeedConversations
 ```
 
-The helper requests a local demo password and preserves the selected database. Sign in as `demo_zhou` and `demo_lin` in separate normal/private browser windows to exchange real persisted messages. Existing accounts retain their original passwords. The opt-in library contains 28 profiles, 18 activities and three starter connections; prior decisions, blocks and ended connections are preserved. Each teammate's localhost database is separate.
+The helper requests a local demo password. Sign in as `demo_zhou` and `demo_lin` in separate browser sessions to try mutual connections and chat. It preserves the selected database and existing passwords. After a source update, stop that application instance and use `-Rebuild` to build and test the new source. See the [full run guide](code/thematic-friend/README.md) for other operating systems, configuration and data paths.
 
-After pulling source changes, stop the previous application and add `-Rebuild`. See the [full run instructions](code/thematic-friend/README.md), [local demo guide](code/thematic-friend/docs/LOCAL_DEMO.md) and [backup/restore instructions](code/thematic-friend/README.md#stopped-database-backup-and-restore).
+Each person's `127.0.0.1` is their own computer; sharing this repository does not create a shared hosted service. Demonstration accounts and fixtures are fictional. Runtime databases, passwords and local caches are excluded from the repository.
 
-## Team and current work
+## Team and retained history
 
-| Member | Role | Contribution and next work |
+| Member | Responsibility | Evidence |
 |---|---|---|
-| A Qin Tian | Scrum Master and Lead Developer | Primary development, shared UI/events, discovery, architecture/contracts, integration and verification |
-| B Wang Yikai | Developer | Profile interactions, accessibility and usability; retain actual implementation and test evidence |
-| C Tao Jiacheng | Product Owner | Product goal, backlog order, acceptance and scope; password/account increment merged in PR #11 |
-| D Zhou Ziyue | Developer | Unread/history merged in PR #10; assigned [send/retry reliability and two-account verification](team-plan/tasks/week3/D_chat_reliability.md) |
-| E Wu Zhuoda | Developer | Staff report review merged in PR #14; permission regression and test coordination |
-| F Song Peitong | Developer | Backup/restore and runtime tools merged in PR #13; reproduction support |
+| A Qin Tian | Scrum Master and Lead Developer; baseline, discovery, shared UI, integration and delivery | [A archive](team-plan/evidence/A-2026-12-03/README.md) |
+| B Wang Yikai | Profile preview, accessible interaction and usability checks | [B record](code/thematic-friend/docs/progress/final/B_evidence_and_review.md) |
+| C Tao Jiacheng | Product Owner; account/session behaviour and product acceptance | [C record](code/thematic-friend/docs/progress/final/C_evidence_and_review.md) |
+| D Zhou Ziyue | Conversation history, unread state, logical-send retry and chat acceptance | [D record](code/thematic-friend/docs/progress/final/D_evidence_and_review.md) |
+| E Wu Zhuoda | Report permissions, safety regression and material-source review | [E record](code/thematic-friend/docs/progress/final/E_evidence_and_review.md) |
+| F Song Peitong | Backup/restore tooling, recovery verification and operations handover | [F record](code/thematic-friend/docs/progress/week4/F_progress.md) |
 
-[Six-person plan](team-plan/README.md) · [Ownership and roles](team-plan/02_roles_and_collaboration.md) · [Acceptance and evidence](team-plan/14_final_acceptance_and_assessment.md) · [Trello board](https://trello.com/b/j4LiifAK)
+Qin Tian is the primary technical contributor; Qin Tian and Tao Jiacheng both participated in project selection. The [contribution map](team-plan/15_contribution_and_ownership.md) and each dated record identify scope and remaining confirmations.
 
-Use `w<week>/<member-letter>-<task>` branches from current main. Keep actual commits, tests and review records. The current verified UI/role revision is authorized for integration by the project lead; this does not imply that a named peer independently reviewed it.
+**Keep every W1-W6 task branch after its PR is merged.** New work uses `w<week>/<member-letter>-<task>` without a `codex/` prefix or date suffix. Branch labels preserve the original delivery organisation; actual commit, PR and evidence dates establish the chronology. The [weekly map](team-plan/20_repository_guide.md#weekly-history) connects these records without changing their dates.
 
-The revised plan allocates **A 42, B 28, C 28, D 34, E 28 and F 28 hours**. A has the largest individual allocation; D's six additional hours are assigned work. These are estimates, not logged hours. D's allocation exceeds the earlier provisional capacity by two hours and needs planning adjustment. The internal finish remains 4 December, with 5-6 December as buffer; the official deadline must be checked in Moodle. See the [Excel Gantt](team-plan/project-management/six-person-gantt.xlsx), [schedule verification](team-plan/project-management/VERIFICATION.md) and [editable critical paths](team-plan/project-management/critical-paths.drawio).
+## Verification and assessment materials
 
-## Verification and project records
+The latest application baseline checked for this handover is [`d8609a3`](https://github.com/hansu650/thematic-friend-finder/commit/d8609a3596eadb17a41a92fb0c47039d846a7a01). Its [CI run](https://github.com/hansu650/thematic-friend-finder/actions/runs/47254760040) passed the Java build/tests, Windows backup/restore checks and Windows candidate checks. The repository guide distinguishes this baseline from the earlier distributed candidate and its saved browser evidence.
 
-The integrated 13 November application passed **66 Java tests, 7 reference-browser groups and 10 conversation-browser groups**. The stopped-file backup/restore checks also passed. The [release record](code/thematic-friend/docs/releases/2026-11-13-reference-ui.md) documents the exact scope, skipped runtime build step and evidence. Automated checks do not establish independent teammate review.
+Current limits include a local single-instance deployment, controlled test environments, and the outstanding human or peer confirmations identified in the dated records. See [implementation boundaries](code/thematic-friend/docs/BASELINE.md), [third-party sources](code/thematic-friend/docs/THIRD_PARTY.md) and [material decisions](team-plan/evidence/A-2026-12-03/W5_asset_disposition.md).
 
-English is the default interface and documentation language. The temporary Chinese interface switch remains during development. This is a local course prototype; see [implemented capabilities and limits](code/thematic-friend/docs/BASELINE.md), [routes and data contracts](code/thematic-friend/docs/CONTRACTS.md) and [asset sources](code/thematic-friend/docs/THIRD_PARTY.md).
-
-The [6 November named handoff ZIPs](handoff/2026-11-06/README.md), [W1 research submissions](docs/research/week1/README.md) and [historical planning](docs/team-plan/README.md) are retained as dated records. Current implementation belongs in `code/thematic-friend/`, and current responsibilities are in `team-plan/`.
+This repository supplies source, public technical evidence and working group presentation material. The final group video is submitted through MMUTube; each member submits their own reflection through Moodle. Private reflection answers, student IDs and submission receipts remain in the personal submission files.
