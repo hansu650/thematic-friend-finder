@@ -1,0 +1,19 @@
+{
+  "week": "W2",
+  "preparedAt": "2026-12-04T01:21:17.635721+00:00",
+  "operator": "Codex automated technical work; personal and human-review items pending",
+  "sourceCommit": "85a03f96e7c13937663762473070c5bcc7b0c6a9",
+  "readingRevision": "921b4acb6fad14fdcf26445321dcb2544b62a888",
+  "fragment": "B_W2_EVIDENCE_FRAGMENT.md",
+  "fragmentSha256": "06adbdad73156a12191e1f8ab71495fc4ecb30a90f0d542f7ecdc4ed9a9ab6b7",
+  "supportingFiles": [
+    {
+      "path": "logs/B_W2_history_sources.json",
+      "sha256": "cbf8d77228beea50a077c47fc3959c8290ec69d8455778a43be97742cec5020b",
+      "sourceFile": "B_W2_history_sources.json",
+      "sourceSha256": "a689984593c28bddc502538324f20b2fc49fd04c561aef916a59b05dcdc1a1e3",
+      "note": "Local paths redacted in text; source hash refers to original bytes"
+    }
+  ],
+  "packaging": "Separate weekly archive; GitHub appends to one canonical evidence record in a stacked branch. No database, passwords or private reflection included."
+}
