@@ -16,6 +16,25 @@
 
 可解释的一项决定是将已处理举报的会员回执改成 Recorded／已记录。工作人员详情记录处理结果和内部备注，会员回执确认已保存。W4 的失败与复测记录支持这个取舍。这个解释在本次整理时回顾形成，当时由本人提出该方案的记录尚未发现。
 
+## W3 补充 · 举报审核与会员回执设计复核
+
+2026 年 12 月 5 日（Asia/Shanghai），Codex 在 `85e4144c92667c1e9e43caf5176f39c2f849fc20` 进行静态复核。11 月 13 日 E 的历史参与和原分支与教学周的对应见上表及 [PR #14](https://github.com/hansu650/thematic-friend-finder/pull/14)。本轮源码复核与当时的工作日期分别记录。
+
+| 设计问题 | 本轮检查与观察 | 已有验证与范围 |
+| --- | --- | --- |
+| 谁可以查看回执 | [SafetyService](../../../src/main/java/com/example/thematicfriend/safety/SafetyService.java) 按当前成员 ID 查询本人举报。[会员模板](../../../src/main/resources/templates/safety.html) 显示举报原因、本人填写的详情和 Recorded。 | [现有回归测试](../../../src/test/java/com/example/thematicfriend/ReportPermissionRegressionTests.java) 检查登录、不同账号可见范围及处理前后回执。[W5 实测](./logs/E_W5_browser_retest.json) 使用虚构账号。 |
+| 谁可以处理举报 | [审核控制器](../../../src/main/java/com/example/thematicfriend/safety/ReportReviewController.java) 拒绝 PENDING 和过长备注，只允许仍处于 PENDING 的举报完成状态转换。[工作人员模板](../../../src/main/resources/templates/report-review.html) 显示内部备注。 | 现有回归测试覆盖普通用户访问、无效审核请求及并发处理。W5 记录中的工作人员角色来自测试夹具。 |
+
+设计复核结论是保留固定的 Recorded 回执。将工作人员处置状态公开能提供更多进度，但会扩大内部工作流的可见范围。固定回执足以确认举报已保存；处理状态和内部备注留在工作人员界面。[PR #20](https://github.com/hansu650/thematic-friend-finder/pull/20) 及下文 W5 复测提供对照。Codex 本轮核对源码和现有断言后保留设计，未重跑应用。E 回顾确认当时亲自查看了会员回执。具体显示内容、操作步骤和版本未记录。
+
+可供演示的事实源自下文 W5 权限矩阵及其截图和日志。
+
+- A member sees their own report receipt as Recorded before and after staff review.
+- The staff detail page shows the internal note. The member receipt omits it.
+- In the W5 fixture, an unrelated ordinary member could see neither that receipt nor the staff review page.
+
+上述验证覆盖课程原型和所用夹具，实际运营审核流程尚未覆盖。
+
 ## W5 候选与执行环境
 
 | 项目 | 实际记录 |
