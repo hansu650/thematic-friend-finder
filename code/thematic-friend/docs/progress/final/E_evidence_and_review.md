@@ -4,11 +4,22 @@
 
 本轮操作者为 Codex，依据邬卓达的任务要求、旧聊天、已提交源码和实际运行结果整理。历史中的用户参与与自动执行在下文分别说明。个人投入小时数尚无记录。F 的独立复核、A/C 的素材决定与产品验收均待实际完成。
 
+## W2 本人补充与界面证据
+
+邬卓达于 2026 年 12 月 5 日（Asia/Shanghai）回顾确认，早期调研参考了 Blued、Soul 和 the L 的举报机制，并说明部分代码由 Codex 协助。具体代码分工未逐项确认。
+
+- [聊天内选择举报原因](./images/E_W2_report_reason.jpg) 显示举报分类，并提供勾选拉黑和折叠对话的选项。画面可见 Soul 标识。
+- [详细举报表单](./images/E_W2_report_details.jpg) 显示举报分类、最多 200 字的补充说明和最多 4 张取证图片的上传入口。该画面未显示可单独识别应用的标识。
+
+- [列表式举报原因](./images/E_W2_report_categories.jpg) 显示欺诈、肖像侵权、人身攻击、广告骚扰、网络暴力和其他原因等可选项。画面未显示可确认的应用标识。
+
+三张图由 E 补充提供，记录的是举报界面和可见选项。截图未标注拍摄日期，也未记录实际提交或处理结果。Blued 和 the L 的参考情况来自本人陈述，目前没有可分别确认归属的截图。
+
 ## W2 和教学 W3 历史核对
 
 | 教学周与实际日期 | 原始证据 | 已找回的参与和结果 | 范围与限制 |
 |---|---|---|---|
-| 教学 W2，11 月 6 日 | [PR #2](https://github.com/hansu650/thematic-friend-finder/pull/2)，原分支 w1/e-research | 已有屏蔽与举报调研，注明 Codex 辅助、读取官方帮助页面。 | 没有找到 E 当时独立操作的聊天记录。保留待确认。旧聊天中 C 的注册资料调研不归入 E。 |
+| 教学 W2，11 月 6 日 | [PR #2](https://github.com/hansu650/thematic-friend-finder/pull/2)，原分支 w1/e-research | 已有屏蔽与举报调研，注明 Codex 辅助、读取官方帮助页面。 | E 于 12 月 5 日回顾确认，调研参考了 Blued、Soul 和 the L 的举报机制，部分代码由 Codex 协助。截图范围及来源见下文。旧聊天中 C 的注册资料调研不归入 E。 |
 | 教学 W3，11 月 13 日，原分支名仍为 W2 | [PR #14](https://github.com/hansu650/thematic-friend-finder/pull/14)，w2/e-safety；[当周记录](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/docs/progress/week2/E_progress.md) | 11:37 提出 E 任务；13:18 询问交付内容；13:19 询问 PR 操作；13:26 回传推送结果；13:28 回传 PR 信息；14:01 提供五张功能图片；14:14 询问窄屏截图；14:18 提供窄屏图片和采集说明。 | 用户参与了范围核对、提交过程反馈和证据补充。代码实现、54 项自动测试和提交有 Codex 执行记录。窄屏材料采用 DevTools 自动化模拟，390 × 844 CSS px、DPR 2；真实手机检查未记录。 |
 | 教学 W4，11 月 17 日 | [PR #20](https://github.com/hansu650/thematic-friend-finder/pull/20)，[W4 测试记录](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/docs/progress/week4/E_test_record.md) | 用户要求完成任务并继续推送、创建 PR 和更新 Trello；浏览器窗口受阻时配合恢复窗口。Codex 完成修复、测试、提交和卡片更新。 | 47 项继承检查通过，旧回执断言失败得到复现，修复后 70 项通过。320 px 键盘检查为自动化。PR #20 已于 11 月 20 日合并。 |
 
