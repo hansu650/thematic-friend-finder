@@ -4,17 +4,47 @@
 
 本轮操作者为 Codex，依据邬卓达的任务要求、旧聊天、已提交源码和实际运行结果整理。历史中的用户参与与自动执行在下文分别说明。个人投入小时数尚无记录。F 的独立复核、A/C 的素材决定与产品验收均待实际完成。
 
+## W2 本人补充与界面证据
+
+邬卓达于 2026 年 12 月 5 日（Asia/Shanghai）回顾确认，早期调研参考了 Blued、Soul 和 the L 的举报机制，并说明部分代码由 Codex 协助。具体代码分工未逐项确认。
+
+- [聊天内选择举报原因](./images/E_W2_report_reason.jpg) 显示举报分类，并提供勾选拉黑和折叠对话的选项。画面可见 Soul 标识。
+- [详细举报表单](./images/E_W2_report_details.jpg) 显示举报分类、最多 200 字的补充说明和最多 4 张取证图片的上传入口。该画面未显示可单独识别应用的标识。
+
+- [列表式举报原因](./images/E_W2_report_categories.jpg) 显示欺诈、肖像侵权、人身攻击、广告骚扰、网络暴力和其他原因等可选项。画面未显示可确认的应用标识。
+
+三张图由 E 补充提供，记录的是举报界面和可见选项。截图未标注拍摄日期，也未记录实际提交或处理结果。Blued 和 the L 的参考情况来自本人陈述，目前没有可分别确认归属的截图。
+
 ## W2 和教学 W3 历史核对
 
 | 教学周与实际日期 | 原始证据 | 已找回的参与和结果 | 范围与限制 |
 |---|---|---|---|
-| 教学 W2，11 月 6 日 | [PR #2](https://github.com/hansu650/thematic-friend-finder/pull/2)，原分支 w1/e-research | 已有屏蔽与举报调研，注明 Codex 辅助、读取官方帮助页面。 | 没有找到 E 当时独立操作的聊天记录。保留待确认。旧聊天中 C 的注册资料调研不归入 E。 |
+| 教学 W2，11 月 6 日 | [PR #2](https://github.com/hansu650/thematic-friend-finder/pull/2)，原分支 w1/e-research | 已有屏蔽与举报调研，注明 Codex 辅助、读取官方帮助页面。 | E 于 12 月 5 日回顾确认，调研参考了 Blued、Soul 和 the L 的举报机制，部分代码由 Codex 协助。截图范围及来源见下文。旧聊天中 C 的注册资料调研不归入 E。 |
 | 教学 W3，11 月 13 日，原分支名仍为 W2 | [PR #14](https://github.com/hansu650/thematic-friend-finder/pull/14)，w2/e-safety；[当周记录](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/docs/progress/week2/E_progress.md) | 11:37 提出 E 任务；13:18 询问交付内容；13:19 询问 PR 操作；13:26 回传推送结果；13:28 回传 PR 信息；14:01 提供五张功能图片；14:14 询问窄屏截图；14:18 提供窄屏图片和采集说明。 | 用户参与了范围核对、提交过程反馈和证据补充。代码实现、54 项自动测试和提交有 Codex 执行记录。窄屏材料采用 DevTools 自动化模拟，390 × 844 CSS px、DPR 2；真实手机检查未记录。 |
 | 教学 W4，11 月 17 日 | [PR #20](https://github.com/hansu650/thematic-friend-finder/pull/20)，[W4 测试记录](https://github.com/hansu650/thematic-friend-finder/blob/85a03f96e7c13937663762473070c5bcc7b0c6a9/code/thematic-friend/docs/progress/week4/E_test_record.md) | 用户要求完成任务并继续推送、创建 PR 和更新 Trello；浏览器窗口受阻时配合恢复窗口。Codex 完成修复、测试、提交和卡片更新。 | 47 项继承检查通过，旧回执断言失败得到复现，修复后 70 项通过。320 px 键盘检查为自动化。PR #20 已于 11 月 20 日合并。 |
 
 历史核对依据来自同工作区旧聊天和本聊天。旧聊天在 11 月 13 日转入 E 的任务。上述消息时间均为上海时间。完整聊天包含其他课程与成员内容，本记录只摘录与 E 相关的事实。
 
 可解释的一项决定是将已处理举报的会员回执改成 Recorded／已记录。工作人员详情记录处理结果和内部备注，会员回执确认已保存。W4 的失败与复测记录支持这个取舍。这个解释在本次整理时回顾形成，当时由本人提出该方案的记录尚未发现。
+
+## W3 补充 · 举报审核与会员回执设计复核
+
+2026 年 12 月 5 日（Asia/Shanghai），Codex 在 `85e4144c92667c1e9e43caf5176f39c2f849fc20` 进行静态复核。11 月 13 日 E 的历史参与和原分支与教学周的对应见上表及 [PR #14](https://github.com/hansu650/thematic-friend-finder/pull/14)。本轮源码复核与当时的工作日期分别记录。
+
+| 设计问题 | 本轮检查与观察 | 已有验证与范围 |
+| --- | --- | --- |
+| 谁可以查看回执 | [SafetyService](../../../src/main/java/com/example/thematicfriend/safety/SafetyService.java) 按当前成员 ID 查询本人举报。[会员模板](../../../src/main/resources/templates/safety.html) 显示举报原因、本人填写的详情和 Recorded。 | [现有回归测试](../../../src/test/java/com/example/thematicfriend/ReportPermissionRegressionTests.java) 检查登录、不同账号可见范围及处理前后回执。[W5 实测](./logs/E_W5_browser_retest.json) 使用虚构账号。 |
+| 谁可以处理举报 | [审核控制器](../../../src/main/java/com/example/thematicfriend/safety/ReportReviewController.java) 拒绝 PENDING 和过长备注，只允许仍处于 PENDING 的举报完成状态转换。[工作人员模板](../../../src/main/resources/templates/report-review.html) 显示内部备注。 | 现有回归测试覆盖普通用户访问、无效审核请求及并发处理。W5 记录中的工作人员角色来自测试夹具。 |
+
+设计复核结论是保留固定的 Recorded 回执。将工作人员处置状态公开能提供更多进度，但会扩大内部工作流的可见范围。固定回执足以确认举报已保存；处理状态和内部备注留在工作人员界面。[PR #20](https://github.com/hansu650/thematic-friend-finder/pull/20) 及下文 W5 复测提供对照。Codex 本轮核对源码和现有断言后保留设计，未重跑应用。E 回顾确认当时亲自查看了会员回执。具体显示内容、操作步骤和版本未记录。
+
+可供演示的事实源自下文 W5 权限矩阵及其截图和日志。
+
+- A member sees their own report receipt as Recorded before and after staff review.
+- The staff detail page shows the internal note. The member receipt omits it.
+- In the W5 fixture, an unrelated ordinary member could see neither that receipt nor the staff review page.
+
+上述验证覆盖课程原型和所用夹具，实际运营审核流程尚未覆盖。
 
 ## W5 候选与执行环境
 
@@ -66,7 +96,7 @@
 
 11 月 30 日，E 在本聊天对该场景给出自己的判断，原话为“拒绝，因为会做出标记。避免进行无意义的申请”。可将其理解为屏蔽后应拒绝继续操作。结合代码和本轮结果，技术说明是当前联系权限已经失效，旧发送标识不能恢复权限，拒绝重试时原消息仍保留。
 
-运行操作者为 Codex。上述场景判断来自 E 本人的回答；亲自阅读代码或运行流程的具体范围仍待实际记录。候选中的 F_review_E.md 明确记载 Codex 检查和独立人工复核尚待完成，不能据其文件名认定 F 已经评审。
+运行操作者为 Codex。上述场景判断来自 E 本人的回答。E 于 2026 年 12 月 5 日（Asia/Shanghai）确认，亲自看过屏蔽、解除屏蔽或旧会话重试的相关流程。具体查看了哪些环节、是否亲自操作、使用版本和实际观察结果尚未记录。候选中的 F_review_E.md 明确记载 Codex 检查和独立人工复核尚待完成，不能据其文件名认定 F 已经评审。
 
 ## 素材与来源处置
 
@@ -181,10 +211,26 @@
 |---|---|---|
 | W2／W3 历史日期、本人消息和辅助来源 | 已依据旧聊天补齐可核对部分。未找到的早期行动及小时数保留待确认。 | E 仅补记录外的事实 |
 | W5 技术检查和证据链接 | COMPLETE WITH STATED LIMITS。源码校验、构建、运行、图片和结果已整理。 | E 查看交付记录 |
-| 个人独立体验及 D 复核 | PARTIAL。E 已给出屏蔽后重试应被拒绝的场景判断；独立阅读／运行范围仍待记录。 | E |
+| 个人独立体验及 D 复核 | PARTIAL。E 已给出屏蔽后重试应被拒绝的判断，并确认亲自看过相关流程。具体查看环节、操作和观察结果待记录。 | E |
 | 逐项素材决定、落实和改动后的复查 | PENDING。建议在表内逐项填写决定、日期和新版本。 | A/C，必要时 E 复测 |
 | F 对 E 的独立复核 | PENDING。需要真实日期、范围、意见和回应。 | F |
 | 回交秦天／新的 PR | 本轮通过 [PR #31](https://github.com/hansu650/thematic-friend-finder/pull/31) 回交，分支为 codex/e-w5-evidence-20261130。独立复核与 A 整合待完成。 | E / A |
 | W6 正式个人报告 | 用户要求暂缓，已有个人素材另存私人目录。 | E 后续继续 |
 
 候选源码、数据库和私人材料保留在本地。回交目录包含证据记录、适合共享的结果和虚构截图。需要作出个人判断的事项留给实际参与者，技术检查结果已经逐项记录。
+
+## W6 补充 · 公开演示材料
+
+2026 年 12 月 5 日（Asia/Shanghai），Codex 从 [W2/W5 回交 PR](https://github.com/hansu650/thematic-friend-finder/pull/31)、上文历史核对及 W5 日志整理。下表的运行结果均来自 11 月 30 日候选 `85a03f96e7c13937663762473070c5bcc7b0c6a9` 的虚构夹具检查。E 提供的历史证据和场景判断见上文；运行与本轮材料整理均由 Codex 执行。
+
+| Presentation fact | Evidence and scope |
+| --- | --- |
+| A member can see their own report receipt. The receipt stays “Recorded” after staff review and does not expose the internal note. | [Member receipt](./images/E_W5_receipt.png) and [W5 browser results](./logs/E_W5_browser_retest.json). |
+| Ordinary members were denied access to staff review, while the fictional staff account could view and process a test report. | [Staff view](./images/E_W5_staff.png) and the W5 permission matrix above. |
+| Unblocking did not reopen the old conversation. A retry with the original message identifier remained denied. | [Unblock capture](./images/E_W5_unblock.png) and W5 browser results. The browser test covered one blocking direction. |
+
+建议演示先从虚构举报人的安全页展示 Recorded，再用虚构工作人员账号打开审核详情，最后返回会员回执对照两个视角。可直接使用已存截图；现场演示使用团队确认的候选和角色，切换前先排练。该顺序截至本次整理尚无彩排记录。课程原型没有实时运营审核服务。素材最终处置仍以 A/C 的实际决定及执行记录为准。
+
+**English speaking notes.** “Here is the member's receipt and the corresponding staff view. We kept the member status as ‘Recorded’ and left the internal note with staff. On the tested candidate, other ordinary accounts could not view this receipt or open the staff review pages. We also checked that unblocking did not reopen the old conversation. These checks used fictional accounts in the course prototype.”
+
+公开演示要点已整理，待 A 整合和实际彩排。私人反思、MMUTube 链接验证及 Moodle 提交状态仍待本人确认。
