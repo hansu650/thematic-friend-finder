@@ -218,3 +218,19 @@
 | W6 正式个人报告 | 用户要求暂缓，已有个人素材另存私人目录。 | E 后续继续 |
 
 候选源码、数据库和私人材料保留在本地。回交目录包含证据记录、适合共享的结果和虚构截图。需要作出个人判断的事项留给实际参与者，技术检查结果已经逐项记录。
+
+## W6 补充 · 公开演示材料
+
+2026 年 12 月 5 日（Asia/Shanghai），Codex 从 [W2/W5 回交 PR](https://github.com/hansu650/thematic-friend-finder/pull/31)、上文历史核对及 W5 日志整理。下表的运行结果均来自 11 月 30 日候选 `85a03f96e7c13937663762473070c5bcc7b0c6a9` 的虚构夹具检查。E 提供的历史证据和场景判断见上文；运行与本轮材料整理均由 Codex 执行。
+
+| Presentation fact | Evidence and scope |
+| --- | --- |
+| A member can see their own report receipt. The receipt stays “Recorded” after staff review and does not expose the internal note. | [Member receipt](./images/E_W5_receipt.png) and [W5 browser results](./logs/E_W5_browser_retest.json). |
+| Ordinary members were denied access to staff review, while the fictional staff account could view and process a test report. | [Staff view](./images/E_W5_staff.png) and the W5 permission matrix above. |
+| Unblocking did not reopen the old conversation. A retry with the original message identifier remained denied. | [Unblock capture](./images/E_W5_unblock.png) and W5 browser results. The browser test covered one blocking direction. |
+
+建议演示先从虚构举报人的安全页展示 Recorded，再用虚构工作人员账号打开审核详情，最后返回会员回执对照两个视角。可直接使用已存截图；现场演示使用团队确认的候选和角色，切换前先排练。该顺序截至本次整理尚无彩排记录。课程原型没有实时运营审核服务。素材最终处置仍以 A/C 的实际决定及执行记录为准。
+
+**English speaking notes.** “Here is the member's receipt and the corresponding staff view. We kept the member status as ‘Recorded’ and left the internal note with staff. On the tested candidate, other ordinary accounts could not view this receipt or open the staff review pages. We also checked that unblocking did not reopen the old conversation. These checks used fictional accounts in the course prototype.”
+
+公开演示要点已整理，待 A 整合和实际彩排。私人反思、MMUTube 链接验证及 Moodle 提交状态仍待本人确认。
