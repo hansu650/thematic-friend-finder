@@ -1,0 +1,100 @@
+# F Song Peitong — Sanitized W3/W5 Build, Fixture & Real H2 Recovery Log
+# Date: 2026-12-04 (Asia/Shanghai, UTC+08:00)
+# Operator: Local Windows 11 execution via Gemini Bridge (owner-approved)
+# Note: OS username and temporary in-memory demo password redacted.
+
+=== 1. GIT & SOURCE REVISION ===
+HEAD: d8609a3596eadb17a41a92fb0c47039d846a7a01
+Candidate baseline: 85a03f96e7c13937663762473070c5bcc7b0c6a9
+W3 pinned reading baseline: 921b4acb6fad14fdcf26445321dcb2544b62a888
+
+git diff --stat 85a03f96e7c13937663762473070c5bcc7b0c6a9..HEAD -- code/thematic-friend/src code/thematic-friend/scripts code/thematic-friend/pom.xml
+ .../thematicfriend/ConversationReadStateTests.java | 95 ++++++++++++++++++++++
+ 1 file changed, 95 insertions(+)
+EXIT_CODE=0
+
+git log --oneline -n 10 -- code/thematic-friend/scripts/backup.ps1 code/thematic-friend/scripts/restore.ps1 code/thematic-friend/scripts/tests/BackupRestore.Tests.ps1
+9059097 Fix Windows recovery and publish verified six-week design plan
+9b0cfa4 [W2][A] Publish reference UI and update Scrum ownership
+7c7a102 [W2][F] Add runtime backup restore to current main
+EXIT_CODE=0
+
+=== 2. ENVIRONMENT ===
+OS: Microsoft Windows NT 10.0.26200.0
+PowerShell: 5.1.26100.9818
+Timestamp: 2026-12-04 11:31:10 +08:00
+java version "21.0.4" 2024-07-16 LTS
+Java(TM) SE Runtime Environment (build 21.0.4+8-LTS-274)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.4+8-LTS-274, mixed mode, sharing)
+javac 21.0.4
+
+=== 3. F5-01 INDEPENDENT BUILD (.\scripts\build.ps1) ===
+[INFO] Building thematic-friend 0.0.1-SNAPSHOT
+[INFO] Compiling 48 source files with javac [debug parameters release 21] to target\classes
+[INFO] Compiling 12 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.AIntegrationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.ChangePasswordTests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.ChatSendIdempotencyTests
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.ConversationReadStateTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.DemoConversationTests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.DiscoveryRegressionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.EnglishDeliveryTests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.EventFlowTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.LanguageTests
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.PrototypeFlowTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.ReportPermissionRegressionTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0 -- in com.example.thematicfriend.ThematicFriendApplicationTests
+[INFO] Results:
+[INFO] Tests run: 81, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  02:05 min
+[INFO] Finished at: 2026-12-04T11:33:20+08:00
+EXIT_CODE=0
+JAR_SHA256=fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273
+(Matches A's published candidate JAR SHA-256: fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273)
+
+=== 4. W3 BACKUP/RESTORE FIXTURE SUITE (.\scripts\tests\BackupRestore.Tests.ps1 -SkipBuild) ===
+Timestamp: 2026-12-04 11:37:56 +08:00
+Restore completed: <TEMP>\mingle-f-runtime-27aed63365f6419cbb8a5fa402c4ea4d\restored
+Files restored: 2; source backup: <TEMP>\mingle-f-runtime-27aed63365f6419cbb8a5fa402c4ea4d\backups\backup-20261204-113800389
+Restore completed: <TEMP>\mingle-f-runtime-27aed63365f6419cbb8a5fa402c4ea4d\restored-windows-powershell
+Files restored: 2; source backup: <TEMP>\mingle-f-runtime-27aed63365f6419cbb8a5fa402c4ea4d\backups\backup-20261204-113800389
+
+id   name                                                                      result seconds
+--   ----                                                                      ------ -------
+F-01 Clean-copy startup and script syntax                                      PASS      1.86
+F-02 Stopped database backup has manifest and checksums                        PASS      0.08
+F-03 Restore reproduces the fixture bytes and checksums                        PASS      0.21
+F-04 Corrupt, missing, unsafe and occupied inputs are rejected                 PASS      0.17
+F-05 Maven suite (not run with -SkipBuild)                                     SKIP         0
+F-06 Reproduction commands are documented                                      PASS         0
+F-07 Windows PowerShell restores a UTF-8 manifest with a non-ASCII source path PASS      1.75
+
+F runtime checks: 6 passed, 1 skipped.
+FIXTURE_EXIT=0
+
+=== 5. F5-02 / F5-03 REAL H2 COLD BACKUP & SEED-DISABLED RESTORE ===
+Exercise root: .local\final-f-20261204-115837
+Source launch: java -jar target\thematic-friend-0.0.1-SNAPSHOT.jar --server.address=127.0.0.1 --server.port=18080 --spring.profiles.active=demo --app.demo-conversations=true --app.chinese-enabled=false
+Discovered shared conversationId=1, eventId=1
+PRE-BACKUP: hasNickname=True; langEn=True; hasZhLink=False; zhouMsgs=7; linMsgs=7; uniqueMarkerCount=1; savedEvent=True; goingEvent=True
+Lock files after stop: 0
+SRC_DB_SHA256=8b5382f826f4ef1c10610fdbe862ea05dff28a02a7bc575e70afc77fdc4a2720
+Backup created: .local\final-f-20261204-115837\backups\backup-20261204-115909122
+Files: 1; manifest SHA-256: 0967b546acada311d731890857309bd0f25c5fd1ee6712ba16e6b30d0455536c
+BACKUP_FOLDER=backup-20261204-115909122
+MANIFEST_SHA256=0967b546acada311d731890857309bd0f25c5fd1ee6712ba16e6b30d0455536c  manifest.json
+Restore completed: .local\final-f-20261204-115837\restored
+Files restored: 1; source backup: .local\final-f-20261204-115837\backups\backup-20261204-115909122
+RESTORE_PRE_START_SHA256=8b5382f826f4ef1c10610fdbe862ea05dff28a02a7bc575e70afc77fdc4a2720; MATCHES_SOURCE=True
+
+Restored launch (seed-disabled, TONGPIN_DEMO_PASSWORD unset):
+java -jar target\thematic-friend-0.0.1-SNAPSHOT.jar --server.address=127.0.0.1 --server.port=18081 --spring.profiles.active=default --app.chinese-enabled=false
+POST-RESTORE: hasNickname=True; langEn=True; hasZhLink=False; zhouMsgs=7; linMsgs=7; uniqueMarkerCount=1; savedEvent=True; goingEvent=True
+
+=== 6. F5-04 OVERWRITE REJECTION ===
+Rejected=True; Unchanged=True
+Before=5a810bf7a071ee3f51f05648f01f20329e9920e11aced0c185d2c3cd6035a14b
+After=5a810bf7a071ee3f51f05648f01f20329e9920e11aced0c185d2c3cd6035a14b
+Error=Restore destination already exists; refusing to overwrite: .local\final-f-20261204-115837\restored
+=== DONE ===
