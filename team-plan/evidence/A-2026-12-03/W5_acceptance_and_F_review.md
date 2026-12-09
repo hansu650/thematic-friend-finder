@@ -1,6 +1,6 @@
 # A 的 W5 验收整合与 F 文档复核
 
-记录日期：2026-12-03，Asia/Shanghai。我整理了自己的 W1—W6 证据并完成了 F 既有材料的文档复核。本页验收状态以 12 月 3 日记录为基线；12 月 4 日更新工作归属表述。没有在本轮重跑应用测试，也没有代替任何成员签署人工验收。
+记录日期：2026-12-03，Asia/Shanghai。我整理了自己的 W1—W6 证据并完成了 F 既有材料的文档复核。前面各表保留 12 月 3 日基线和 12 月 4 日贡献表述；当前回交结论以文末“12 月 9 日更新”为准。没有在本轮重跑应用测试，也没有代替任何成员签署人工验收。
 
 ## A5 逐项状态
 
@@ -46,3 +46,25 @@
 收到结果时补：成员 / 实际操作者；日期与设备；完整源提交和 JAR hash；操作范围；PASS/FAIL/PARTIAL；证据路径；问题处置及复测；本人复核理由。没有新输入的行继续 PENDING，不预填通过。
 
 来源：[候选与实际运行](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/team-plan/evidence/2026-11-28-candidate/README.md)、[#26](https://github.com/hansu650/thematic-friend-finder/pull/26)、[#29](https://github.com/hansu650/thematic-friend-finder/pull/29)、[#31](https://github.com/hansu650/thematic-friend-finder/pull/31)、[F 进度](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/code/thematic-friend/docs/progress/week4/F_progress.md)、[F 恢复记录](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/code/thematic-friend/docs/progress/week4/F_recovery_record.md)、[F 对 E 的记录](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/code/thematic-friend/docs/progress/week4/F_review_E.md)。
+
+## 12 月 9 日更新：当前回交与 F 复核
+
+我按当前远端分支、已合并 PR 和原始证据重新核对了交接。B #43–#46、C #37/#38、D #40/#47/#48 及 E #52–#55 的资料已收到，不能继续写成“尚未回交”。我完成 E #53 和 F 分周资料的整合；完整状态见[当前 GitHub 分工表](../../21_github_completion_scope.md)。
+
+| 输入 | 本次核对与处置 | 仍缺的事实 |
+|---|---|---|
+| B | 已有候选重建、资料合同、390/320 px 与 Retry 技术记录；公开 W6 要点已接收。 | B 的真实设备/参与者观察、历史归属细节及对 A 的独立复核。 |
+| C | #38 给出同源不同 JAR 的本机重建、产品流与改密/会话检查；我按该环境引用结果。 | C 的产品决定、对 D 复核的回应、W3/W6 本人补充和 A/C 素材最终选择。 |
+| D | #48 的聊天/Retry 原始证据、补交构建日志和两项后续并发测试均已接收。 | D 的 W6 公开要点、E 对 D 的复核，以及 C 对 D 意见的回应。 |
+| E | #53 的会员回执/工作人员视角/解除屏蔽边界要点已合入；F 的配置及素材文档复核已收到。 | E 本人观察的具体范围、对 D 的复核及仍未完成的素材决定。 |
+| F | W2 [#56](https://github.com/hansu650/thematic-friend-finder/pull/56)、W3 [#57](https://github.com/hansu650/thematic-friend-finder/pull/57)、W5 [#58](https://github.com/hansu650/thematic-friend-finder/pull/58)、W6 [#59](https://github.com/hansu650/thematic-friend-finder/pull/59) 已按周整合；原作者提交和日志均保留。 | 原始连续构建输出、实际取哈希的产物路径及真实第二人交接。 |
+
+### 我对 F 新回交的复核结论
+
+1. 我校正了历史研究链接、PR #13 的上海时间，并把“signed manifest”改为 SHA-256 校验和描述。现有脚本校验一致性，没有数字签名验证。
+2. 我比对候选 `85a03f96` 与 F 所列 `d8609a3`：在 src/scripts/pom.xml 范围仅聊天读状态测试增加 95 行，生产源码、脚本和构建配置相同；不称完整应用目录相同。
+3. 我核对提交摘录中的 12 类测试合计为 81，fixture 表为六项 PASS、一项 SKIP。原日志逐字节保留，记录日期仍是 12 月 4 日；这不是 12 月 9 日重新执行。
+4. 同一个 JAR 哈希被再次写入摘录，不足以说明它来自哪次干净构建。我把该结论限制为“提交记录报告”，保留原始输出及产物路径待补，整组口播不使用“已经验证字节完全相同的独立重建”。
+5. 我的文档、源码和提交记录复核已完成；F 的真实第二人交接没有因此完成。素材最终决定、真实使用观察和独立复核仍按各自实际输入记录。
+
+A5-01–A5-03 的既有技术结果保持原版本范围。A5-04 的技术回交已接收，但 F 的构建来源仍有限制；A5-05 最终验收/冻结仍为 PARTIAL。最终 PPT、视频和私人报告不作为 GitHub 公开材料上传要求，课程提交仍单独完成。

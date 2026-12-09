@@ -234,3 +234,9 @@
 **English speaking notes.** “Here is the member's receipt and the corresponding staff view. We kept the member status as ‘Recorded’ and left the internal note with staff. On the tested candidate, other ordinary accounts could not view this receipt or open the staff review pages. We also checked that unblocking did not reopen the old conversation. These checks used fictional accounts in the course prototype.”
 
 公开演示要点已整理，待 A 整合和实际彩排。私人反思、MMUTube 链接验证及 Moodle 提交状态仍待本人确认。
+
+## 9 December integration update by A
+
+The public W6 facts were reviewed and merged in [#53](https://github.com/hansu650/thematic-friend-finder/pull/53). A final PPT upload, live rehearsal and private course submission are separate activities; the merge records sourced public preparation only.
+
+F's 4 December permission-configuration and asset-document review is now received in [the reviewed F record](./F_evidence_and_review.md), Section 3.4. It supports that limited source/document review and does not establish a new E browser run, final material clearance or a second-person handover. E's own review scope for D and personal observations remain pending where stated above.

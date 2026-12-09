@@ -2,7 +2,7 @@
 
 Mingle is a six-person Thematic Project built with **Java 21, Spring Boot, Thymeleaf and H2**. It brings profiles, shared-interest discovery, mutual connections, conversations and local activities into one browser application.
 
-**Start with the [repository guide and evidence map](team-plan/20_repository_guide.md)** for the project lifecycle, member contributions, test records and retained W1-W6 history. This is the public project reference to cite in coursework.
+**Start with the [repository guide and evidence map](team-plan/20_repository_guide.md)** for the project lifecycle, member contributions, test records and retained W1-W6 history. This is the public project reference to cite in coursework. The [current public completion map](team-plan/21_github_completion_scope.md) separates GitHub returns from private course submission.
 
 ![Mingle Explore page, captured on 13 November 2026](code/thematic-friend/docs/releases/images/2026-11-13-explore.png)
 
@@ -23,7 +23,7 @@ Mingle is a six-person Thematic Project built with **Java 21, Spring Boot, Thyme
 | Architecture and interface decisions | [Design pack](code/thematic-friend/docs/design/README.md) and [current interface review](team-plan/evidence/A-2026-12-03/W3_interface_review_2026-12-04.md) |
 | Verification | [Automated tests](code/thematic-friend/src/test/java/com/example/thematicfriend/), [CI](https://github.com/hansu650/thematic-friend-finder/actions/workflows/mingle-java.yml) and [dated verification map](team-plan/20_repository_guide.md#verification-and-version-scope) |
 | Reproducible candidate and recovery | [Candidate record](team-plan/evidence/2026-11-28-candidate/README.md), [candidate guide](code/thematic-friend/docs/CANDIDATE_README.md) and [operations handover](code/thematic-friend/docs/OPERATIONS_HANDOVER.md) |
-| Working presentation material | [Slide deck](team-plan/evidence/A-2026-12-03/Mingle_Group2_30_slides_2026-12-02.pptx), [script](team-plan/evidence/A-2026-12-03/W6_demo_script.md) and [screenshots](team-plan/evidence/A-2026-12-03/screenshots.md) |
+| Dated presentation archive | [Archived working slide deck](team-plan/evidence/A-2026-12-03/Mingle_Group2_30_slides_2026-12-02.pptx), [script](team-plan/evidence/A-2026-12-03/W6_demo_script.md) and [screenshots](team-plan/evidence/A-2026-12-03/screenshots.md) |
 
 ## Run locally
 
@@ -49,7 +49,7 @@ Each person's `127.0.0.1` is their own computer; sharing this repository does no
 | C Tao Jiacheng | Product Owner; account/session behaviour and product acceptance | [C record](code/thematic-friend/docs/progress/final/C_evidence_and_review.md) |
 | D Zhou Ziyue | Conversation history, unread state, logical-send retry and chat acceptance | [D record](code/thematic-friend/docs/progress/final/D_evidence_and_review.md) |
 | E Wu Zhuoda | Report permissions, safety regression and material-source review | [E record](code/thematic-friend/docs/progress/final/E_evidence_and_review.md) |
-| F Song Peitong | Backup/restore tooling, recovery verification and operations handover | [F record](code/thematic-friend/docs/progress/week4/F_progress.md) |
+| F Song Peitong | Backup/restore tooling, recovery verification and operations handover | [F reviewed record](code/thematic-friend/docs/progress/final/F_evidence_and_review.md) |
 
 Qin Tian is the primary technical contributor; Qin Tian and Tao Jiacheng both participated in project selection. The [contribution map](team-plan/15_contribution_and_ownership.md) and each dated record identify scope and remaining confirmations.
 
@@ -61,4 +61,4 @@ The latest application baseline checked for this handover is [`d8609a3`](https:/
 
 Current limits include a local single-instance deployment, controlled test environments, and the outstanding human or peer confirmations identified in the dated records. See [implementation boundaries](code/thematic-friend/docs/BASELINE.md), [third-party sources](code/thematic-friend/docs/THIRD_PARTY.md) and [material decisions](team-plan/evidence/A-2026-12-03/W5_asset_disposition.md).
 
-This repository supplies source, public technical evidence and working group presentation material. The final group video is submitted through MMUTube; each member submits their own reflection through Moodle. Private reflection answers, student IDs and submission receipts remain in the personal submission files.
+This repository supplies source, public technical evidence and sourced presentation facts. Uploading a final PPT or video is not required to close a public W6 task; existing slides and scripts remain dated working archives. The final group video is submitted through MMUTube; each member submits their own reflection through Moodle. Private reflection answers, student IDs and submission receipts remain in the personal submission files.
