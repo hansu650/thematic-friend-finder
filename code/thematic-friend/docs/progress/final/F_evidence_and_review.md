@@ -1,10 +1,10 @@
-# F Song Peitong — submitted build/recovery evidence and scoped review
+# F Song Peitong — public presentation facts and preparation
 
-This revision contains Parts 1–3 and preserves the submitted log byte-for-byte. It records reported execution outcomes with their evidence limits.
+This revision includes public presentation facts and factual reflection prompts. Final PPT files, private reflections, MMUTube access and Moodle receipts are separate course deliverables, not required uploads for this public record.
 
 - **Member / role:** F · Song Peitong, runtime, stopped-database recovery and operations handover.
 - **Original record date:** 4 December 2026, Asia/Shanghai. Historical work keeps its actual November dates.
-- **Original supplied revision:** [w5/f-recovery-evidence at 8be255e](https://github.com/hansu650/thematic-friend-finder/blob/8be255e47b377eb520cdb1378898e3d4b0445d07/code/thematic-friend/docs/progress/final/F_evidence_and_review.md).
+- **Original supplied revision:** [w6/f-presentation at d42194a](https://github.com/hansu650/thematic-friend-finder/blob/d42194a1c7055aefba69684eb3a26718e7c8b842/code/thematic-friend/docs/progress/final/F_evidence_and_review.md).
 - **Integration review:** Qin Tian (A), 9 December 2026. I corrected source links, UTC-to-Shanghai labels and technical wording, and checked the submitted evidence against the pinned source. This is a document/source review; it is not a new application run or a witness statement for F's earlier execution.
 - **Source identities:** W3 reading baseline `921b4acb6fad14fdcf26445321dcb2544b62a888`; distributed candidate `85a03f96e7c13937663762473070c5bcc7b0c6a9`; reported 4 December checkout `d8609a3596eadb17a41a92fb0c47039d846a7a01`. Within `src/scripts/pom.xml`, the latter differs from the candidate only by 95 added test lines; production source, scripts and pom.xml are unchanged.
 - **Evidence boundary:** The supplied 4 December record attributes local execution to Gemini Bridge. Its test-class counts total 81 and its fixture extract reports six passes and one skip. The extract does not establish which clean-build output produced the repeated candidate JAR hash; original continuous build output and the actual hashed artifact path remain required. A real second-person handover and private course submission also remain pending.
@@ -141,3 +141,52 @@ The outcomes below retain F's supplied 4 December observations. I checked their 
   - **Agreement**: E's permission model is fail-closed by default (`staff-member-id:0`), which is safe for local handover and restored databases—if an operator restores an H2 database without passing `--app.review.staff-member-id=<id>`, staff routes safely remain inaccessible rather than accidentally over-privileged.
   - **Actionable operational note for A/E**: (1) If the final classroom demo requires demonstrating `/staff/reports`, the handover/launch command must explicitly document the chosen fictional `app.review.staff-member-id` value; (2) because `fonts/reference/` contains 10 byte-identical duplicate font files not requested at runtime, A/C's final asset disposition (`KEEP_WITH_BASIS / REPLACE / OMIT`) should also remove unused duplicates if pruned, and any asset replacement will require a focused candidate rebuild and checksum update.
 - **Review of F's work by A (Qin Tian)**: completed on 9 December for document/source consistency, links, source versions and the supplied log's internal counts. Exact rebuilt-JAR provenance and the live second-person handover remain open; this review is not a new execution certificate.
+
+---
+
+## Part 4 — W6 Personal Reflection Notes, PDP & Video Contribution (Public Summary)
+
+Formal five-part reflection (`Reflection_Template.docx`), MMU Student ID, and Moodle submission receipt remain strictly **private** and are not committed to this repository.
+
+### 4.1 Reflection notes outline (factual prompts grounded in F's evidence)
+
+| Official section | Concrete event / evidence | Evaluation / different perspective | What I would change next time |
+|---|---|---|---|
+| **1. Your Project** | Contributed runtime handover research (`#5`), stopped-database H2 backup/restore scripts & fixture suite (`#13`), and the submitted Windows 11 / Java 21 build and recovery exercise (`F5-01`–`F5-04`, with the stated provenance gap). | The prototype implemented the core friendship, event and local persistence flows. The submitted extract reports 81 passing tests; provenance for the repeated candidate JAR hash still needs the original build output. Limitation: local single-instance cold backup only; live multi-user hosting and hot backups are out of scope. | Agree on a single canonical demo-seeding readiness signal and candidate commit freeze earlier so verification scripts do not race `@Order(20)` seeding. |
+| **2. Your Team** | Worked as Developer for runtime/recovery; collaborated with A (who integrated `#13` and added Windows PowerShell 5.1 UTF-8 fix `#17`) and reviewed E's permission/asset handover docs. | **Norming → Performing** around W3–W5: A's `#17` fix showed constructive cross-checking where an automated test gap on non-ASCII Windows paths was turned into a permanent regression (`F-07`) rather than blame. | Schedule the second-person human handover walkthrough (`F5-05`) during W4/early W5 instead of leaving it to the final week. |
+| **3. Project Management** | GitHub PRs (`#5`, `#13`, `#23`, final evidence PR), dated release candidates (`85a03f96`), and Trello tracking (`ZwaQh6f0`). | Version-pinned candidate commits and SHA-256 manifests prevented "works on my machine" ambiguity. Weakness: branch naming (`w2/f-runtime`) drifted from teaching weeks (`W3`), requiring retrospective reconciliation. | Enforce teaching-week-aligned branch prefixes and log actual work dates and hours contemporaneously in each PR. |
+| **4. Ethical / Legal / Sustainability** | Kept credentials, runtime H2 files (`*.mv.db`), and private reflections out of Git; verified fictional-only test data (`demo_zhou`/`demo_lin`); reviewed E's `THIRD_PARTY.md` and 76-file asset audit. | Data minimisation and fail-closed `staff-member-id=0` reduce privacy risk in demos. However, bundled reference-site media/fonts remain `PENDING` licence disposition by A/C, and local H2 keeps this prototype on one machine and limits remote accessibility; no comparative energy saving was measured. | Complete third-party asset licence checks *before* integrating visual reference files into `static/`, rather than auditing them at W5. |
+| **5. Professional Development** | Learned defensive PowerShell scripting (pre-write validation, atomic sibling staging, UTF-8 encoding pitfalls on Windows PS 5.1) and Spring Boot / H2 profile isolation (`demo` vs `default`). | Moving from "automated fixture test passes" (`#13`) to "reproducible real-H2 seed-disabled recovery on a clean checkout" (`F5-03`/`F5-04`) showed why fixture tests alone are insufficient for operational confidence. | Build a clean-room checklist early and validate handover instructions with an independent teammate on a second machine. |
+
+### 4.2 Personal Development Plan (PDP — retrospective baseline dated 2026-12-04)
+
+| Actual starting ability / basis | Action taken | Evidence of learning | Remaining gap | Next action / target date / measurable check |
+|---|---|---|---|---|
+| Familiar with basic IDE run, limited experience with reproducible CLI packaging and Windows PowerShell 5.1 encoding edge cases (baseline documented 2026-12-04). | Authored `backup.ps1` / `restore.ps1` (`#13`), traced A's UTF-8 fix (`#17`), and supplied the recorded build, real H2 cold recovery and overwrite-refusal exercise on Windows 11 / JDK 21.0.4 (`2026-12-04`). | The submitted extract reports 81/81 Maven tests, six fixture passes and one skip, plus matching pre-start/post-restore H2 hashes. The JAR hash is retained as a reported value pending stronger artifact provenance. | Live second-person handover walkthrough (`F5-05`) and cross-OS (macOS/Linux) bash equivalent of backup/restore scripts not yet executed. | Complete a timed (<10 min) handover walkthrough with one teammate on a clean directory before final freeze (original target: 2026-12-06, still unconfirmed as of 2026-12-09); measurable check: teammate builds JAR, restores backup to a fresh folder, and logs exit code `0` with zero unscripted fixes. |
+
+### 4.3 Video contribution for A (60–90s operational handover segment)
+
+- **Facts to explain (4)**:
+  1. **Java 21 single-JAR packaging**: The build script compiles and tests the Spring Boot application. The supplied 4 December extract reports 81 passing tests; the public talk should not claim a verified byte-identical candidate rebuild while its artifact provenance is still incomplete.
+  2. **Isolated local H2 storage**: Runtime data lives outside Git under `APP_DATA_DIR`; demo mode (`run-demo.ps1`) seeds fictional accounts only when opted in, while restored instances launch with `--spring.profiles.active=default` so existing data is verified without re-seeding.
+  3. **Integrity-verified cold backup & atomic restore**: `backup.ps1` blocks running databases (`*.lock.db`) and writes per-file SHA-256 checksums into `manifest.json` + `manifest.sha256`; `restore.ps1` validates every checksum and path *before* writing and refuses to overwrite any existing directory.
+  4. **Clear next-team handover**: `OPERATIONS_HANDOVER.md` documents exact build, backup, restore, rollback, and fail-closed `app.review.staff-member-id` configuration.
+- **Evidence / pages to show**: `scripts/backup.ps1` & `scripts/restore.ps1` (at `921b4acb`), `docs/progress/final/logs/F_W5_build_and_recovery.txt` (reported 81 tests, six fixture passes / one skip, pre/post H2 hashes and overwrite refusal; exact JAR provenance pending).
+- **Ownership**: F authored the original backup/restore scripts & fixture suite (`#13`) and supplied the W5 build/H2 recovery extract; A authored the base app, candidate packaging, and the `#17` Windows PowerShell UTF-8 fix (`F-07`); E authored staff permission checks and asset provenance audit.
+- **One limitation**: Backup and restore require stopping the local H2 application first (cold backup only) and target Windows PowerShell; live hot backup and production multi-user deployment are outside this prototype's scope.
+- **Optional 60–75s speaking outline**: *"For operations and handover, Mingle builds into a single Spring Boot JAR on Java 21 using Maven Wrapper—the submitted Windows build record reports 81 passing tests. We are retaining the original build-artifact provenance as a follow-up rather than claiming a verified byte-identical rebuild. Because Mingle uses a local file-backed H2 database kept outside Git, we added cold backup and restore scripts. Before copying, `backup.ps1` checks for H2 lock files and writes per-file SHA-256 checksums into a checksum-verified manifest. Before writing anything back, `restore.ps1` verifies the manifest hash, blocks path traversal, checks every file's size and SHA-256, and refuses to overwrite an existing directory—protecting live data from accidental loss. The submitted recovery extract records edited profile, message and event markers before backup and after a seed-disabled restart, and reports that a second restore to the occupied directory was rejected without changing its hash. The main limitation is that this is a cold-backup workflow for a single local H2 instance rather than a live production cluster."*
+
+---
+
+## Part 5 — Hand-in & Completion Status
+
+| Checklist item | Status |
+|---|---|
+| W2/W3 historical dates & PR links (`#5`, `#13`, `#17`) checked without backdating | **COMPLETE** (unrecorded personal hours explicitly marked `UNCONFIRMED`) |
+| W3 design check (data flow, failure protection, F `#13` vs A `#17`, test mapping, 3 PPT facts) | **COMPLETE** |
+| W5 build (`F5-01`), cold backup (`F5-02`), seed-disabled restore (`F5-03`), overwrite refusal (`F5-04`) | **PARTIAL** — submitted results retained; original build-artifact provenance remains open (see `./logs/F_W5_build_and_recovery.txt`) |
+| W5 peer review of E's permission config & asset runtime docs | **COMPLETE** (Section 3.4) |
+| W5 live second-person teammate handover walkthrough (`F5-05`) | **PENDING** |
+| Review of F's work by A (Qin Tian) | **COMPLETE WITH LIMITS**, 9 December: document/source/log review; artifact provenance and second-person activity remain open |
+| W6 public reflection notes, PDP outline & video facts for A | **COMPLETE** |
+| W6 private `Reflection_Template.docx` (with own name, MMU ID, shared MMUTube URL) & Moodle upload | **PENDING** (kept strictly private outside GitHub) |
