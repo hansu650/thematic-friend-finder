@@ -1,6 +1,6 @@
 # Mingle repository guide and evidence map
 
-Updated **4 December 2026, Asia/Shanghai**. Prepared by Qin Tian (A) to make the public project easy to inspect and cite. This index brings together the existing source, merged work, tests and dated evidence. Each linked record retains its own execution date, version and scope.
+Updated **9 December 2026, Asia/Shanghai**. Prepared by Qin Tian (A) to make the public project easy to inspect and cite. This index brings together the existing source, merged work, tests and dated evidence. See the [current public hand-in map](./21_github_completion_scope.md) for completed returns and remaining member actions. Each linked record retains its own execution date, version and scope.
 
 Repository: [hansu650/thematic-friend-finder](https://github.com/hansu650/thematic-friend-finder). Start with the [project README](../README.md), then use the sections below for a specific claim. For a fixed version in a reflection, use the commit permalink attached to that evidence or GitHub's file permalink.
 
@@ -15,7 +15,7 @@ Repository: [hansu650/thematic-friend-finder](https://github.com/hansu650/themat
 | Tests and reproducible evidence | [Java tests](../code/thematic-friend/src/test/java/com/example/thematicfriend/), [Windows tool tests](../code/thematic-friend/scripts/tests/), [CI workflow](../.github/workflows/mingle-java.yml), [candidate record](./evidence/2026-11-28-candidate/README.md) |
 | Operations handover | [Operations guide](../code/thematic-friend/docs/OPERATIONS_HANDOVER.md), [F recovery record](../code/thematic-friend/docs/progress/week4/F_recovery_record.md), [A's review of F's saved evidence](./evidence/A-2026-12-03/W5_acceptance_and_F_review.md) |
 | Public contribution history | [Team roster](./00_team_roster.md), [contribution map](./15_contribution_and_ownership.md), [merged PRs](https://github.com/hansu650/thematic-friend-finder/pulls?q=is%3Apr+is%3Amerged) and the member records below |
-| Group presentation preparation | [Working slide deck](./evidence/A-2026-12-03/Mingle_Group2_30_slides_2026-12-02.pptx), [script](./evidence/A-2026-12-03/W6_demo_script.md), [screenshots](./evidence/A-2026-12-03/screenshots.md) |
+| Dated presentation archive | [Archived working slide deck](./evidence/A-2026-12-03/Mingle_Group2_30_slides_2026-12-02.pptx), [script](./evidence/A-2026-12-03/W6_demo_script.md), [screenshots](./evidence/A-2026-12-03/screenshots.md) |
 
 The design pack records the 14 November system. Its chat diagram predates the later retry implementation. Use the current source, [D's send contract](../code/thematic-friend/docs/progress/week4/D_send_contract.md) and the 4 December interface review for logical-send deduplication and retry behaviour.
 
@@ -27,10 +27,10 @@ The design pack records the 14 November system. Its chat diagram predates the la
 | B Wang Yikai | Profile preview and interest selection (#16), responsive inbox/keyboard improvement (#25), and W2/W3/W5/W6 evidence (#43-#46). | [B evidence](../code/thematic-friend/docs/progress/final/B_evidence_and_review.md), [candidate reproduction](../code/thematic-friend/docs/progress/final/B_W5_reproduce.md) |
 | C Tao Jiacheng | Product Owner and account/session contribution (#11); product acceptance (#24), historical evidence (#37) and candidate checks (#38). | [C W2 record](../code/thematic-friend/docs/progress/week2/C_W2_evidence_review.md), [C candidate record](../code/thematic-friend/docs/progress/final/C_evidence_and_review.md) |
 | D Zhou Ziyue | Unread/history (#10), idempotent send/retry (#21), W2 history (#36), interface/concurrency evidence (#40/#47), and W5 chat acceptance (#48). | [Combined D record](../code/thematic-friend/docs/progress/final/D_evidence_and_review.md), [preserved W2 revision](./evidence/D-2026-12-04/W2_historical_evidence.md) |
-| E Wu Zhuoda | Restricted report review (#14), safety regression (#20), and W2/W5 permission/material evidence (#31). | [E evidence](../code/thematic-friend/docs/progress/final/E_evidence_and_review.md), [E handover](../code/thematic-friend/docs/progress/final/E_W5_handoff.md) |
-| F Song Peitong | Backup/restore tools (#13), and saved build/recovery/operations evidence (#23). | [F W2 progress](../code/thematic-friend/docs/progress/week2/F_progress.md), [F W4 progress](../code/thematic-friend/docs/progress/week4/F_progress.md), [recovery details](../code/thematic-friend/docs/progress/week4/F_recovery_record.md) |
+| E Wu Zhuoda | Restricted report review (#14), safety regression (#20), W2/W5 permission/material evidence (#31), later research/design follow-ups (#52/#54/#55), and public W6 facts (#53). | [E evidence](../code/thematic-friend/docs/progress/final/E_evidence_and_review.md), [E handover](../code/thematic-friend/docs/progress/final/E_W5_handoff.md) |
+| F Song Peitong | Backup/restore tools (#13), saved build/recovery/operations evidence (#23), and reviewed W2/W3/W5/W6 returns (#56–#59). | [Reviewed W2/W3/W5/W6 return](../code/thematic-friend/docs/progress/final/F_evidence_and_review.md), [original W4 recovery](../code/thematic-friend/docs/progress/week4/F_recovery_record.md) |
 
-The C/E/F modules already have source and verification evidence. Their later individual W3 supplements and F's independent run of the final candidate have not been received in this index. Existing technical records remain usable within their recorded versions; those outstanding activities are not marked as newly performed.
+C/E/F already have implemented modules and saved verification evidence. E and F have now supplied their later W3/W6 material. C W3/W6 and D W6 individual supplements remain outstanding. F's submitted runtime extract is integrated with an explicit build-provenance follow-up; it does not establish a witnessed or byte-identical independent rebuild.
 
 Historical research labels, upload accounts and personal participation are distinguished in the member records. A branch or PR label alone does not establish who personally drafted, ran or reviewed an item.
 
@@ -41,11 +41,11 @@ The `w1/` to `w6/` prefixes are retained task identifiers. Some early `w2/` deve
 | Task family | Public record |
 |---|---|
 | W1 - research | [Original team research](../docs/research/week1/README.md); all six `w1/<member>-research` branches are retained. |
-| W2 - initial implementation and historical evidence | A baseline/discovery, B profile, C accounts, D conversation, E safety and F runtime branches; later B/C/D/E historical records are linked in the member table. |
-| W3 - integration and design supplements | A verification/design and interface review; B design review; D conversation contracts/concurrency. C/E/F implementation sources remain accessible through their original task records. |
+| W2 - initial implementation and historical evidence | A baseline/discovery, B profile, C accounts, D conversation, E safety and F runtime branches; later B/C/D/E/F historical records are linked in the member table. |
+| W3 - integration and design supplements | A verification/design and interface review; B design review; D conversation contracts/concurrency; E report/receipt design and F backup/restore contracts. C's individual design supplement remains open. |
 | W4 - product and reliability improvements | A confirmation/stickers, B usability, C acceptance, D retry, E safety regression and F recovery/operations evidence. |
-| W5 - integrated candidate and scoped acceptance | [Candidate identity and actual checks](./evidence/2026-11-28-candidate/README.md); A integration and B/C/D/E candidate records. F's later independent candidate return remains outstanding. |
-| W6 - evidence and presentation preparation | A's public archive and working slides/script; B's public presentation facts. The final recording and personal reflections are completed through the course submission process. |
+| W5 - integrated candidate and scoped acceptance | [Candidate identity and actual checks](./evidence/2026-11-28-candidate/README.md); A integration and B/C/D/E candidate records. F's submitted 4 December runtime extract is received; original build-artifact provenance and a real second-person handover remain open. |
+| W6 - evidence and presentation preparation | A's public archive; B/E/F sourced presentation facts. C/D supplements remain open. The final PPT need not be uploaded; recording and private reflections follow the course submission process. |
 
 **Branch retention:** keep every W1-W6 task branch after merging. New branches use `w<week>/<member-letter>-<task>` without `codex/` or a date suffix. Task completion is recorded through actual changes and evidence; empty branches are not needed for private coursework.
 
@@ -71,10 +71,10 @@ The distributed candidate and current main are separate evidence identities. Lat
 
 ## Remaining assessment activities and product limits
 
-The public source and technical evidence can be referenced now. The records continue to identify real-user/physical-device observations, named independent reviews, final asset choices and F's independent final-candidate handover where these remain outstanding. C's response to D's account/session review and E's review of D are still pending in #48.
+The public source and technical evidence can be referenced now. The records continue to identify real-user/physical-device observations, named independent reviews, final asset choices and F's actual second-person handover and exact build-artifact provenance where these remain outstanding. C's response to D's account/session review and E's review of D are still pending in #48.
 
 The prototype runs as one local application with H2. Changing a password signs out the submitting session while other existing sessions remain active; current chat eligibility still depends on authentication and an active connection. Browser retry/concurrency evidence has a controlled scope, rather than establishing behaviour for every network condition or a multi-node deployment.
 
 [Third-party source notes](../code/thematic-friend/docs/THIRD_PARTY.md) and the [itemised asset decisions](./evidence/A-2026-12-03/W5_asset_disposition.md) retain the status of presentation and demonstration materials.
 
-The current slide deck is a working group artefact. Finish the presentation, rehearse and record the group video for MMUTube, then include its accessible URL in each member's individual reflection for Moodle. Private reflection answers, student IDs and submission receipts stay with the personal submissions; this public repository does not need copies of every graded assignment.
+The repository's slides are a dated working archive. Final slides can remain local and are not a GitHub completion gate. Finish the presentation, rehearse and record the group video for MMUTube, then include its accessible URL in each member's individual reflection for Moodle. Private reflection answers, student IDs and submission receipts stay with the personal submissions; this public repository does not need copies of every graded assignment.
