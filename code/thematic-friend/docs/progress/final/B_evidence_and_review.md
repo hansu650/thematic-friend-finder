@@ -238,3 +238,9 @@ The supplied official assessment allocates **25% to the group demonstration and 
 | Own Moodle upload, download/open check and retained receipt | NOT SUBMITTED / PENDING |
 
 Private assessment work must be completed by the actual student from their experiences. This package does not submit to Moodle, impersonate a student reflection, invent a video link or sign off human review.
+
+## 10 December response from A: B5-04 integration decision
+
+I, Qin Tian (A), accept the bounded fixture-readiness wait/reload used in B's recorded retest and retain its initial failure as evidence. I defer a new application readiness endpoint or startup-code change because the available evidence establishes this controlled fixture setup, not a general product defect. The existing narrow-inbox min-width:0 fix is retained. My response is complete in [A's integration decision](../../../../../team-plan/evidence/A-2026-12-03/W5_integration_decision.md).
+
+This response changes no application input and records no new runtime test. C's own judgement, B's independent review and actual phone/participant observations retain their stated status.

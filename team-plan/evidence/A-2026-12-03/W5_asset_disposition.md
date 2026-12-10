@@ -1,6 +1,6 @@
 # A/C 素材逐项处置清单
 
-整理日期：2026-12-03。依据 E 于 11 月 30 日提交的清单及使用范围。本次复核候选中的文件 hash，不重新声称已检索当前许可。**秦天选择保留当前最终版外观，先完成清单，最终选择另行确认。** 所有“PENDING”都保留；保留外观不是取得许可，也没有实施替换。
+整理日期：2026-12-03；A 的变更范围决定补充于文末 2026-12-10。依据 E 于 11 月 30 日提交的清单及使用范围。本次复核候选中的文件 hash，不重新声称已检索当前许可。**秦天选择保留当前最终版外观，先完成清单，最终选择另行确认。** 所有“PENDING”都保留；保留外观不是取得许可，也没有实施替换。
 
 共 76 个文件：20 个参考站点素材/活动字体、46 张库存照片、10 个字体副本。其余已保留的依赖许可证继续留存。学校照片和 logo 出现在既定 PPT 中，也不能由本清单自动认定为获得额外授权。
 
@@ -88,3 +88,9 @@
 原始依据：[E W5 记录](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/code/thematic-friend/docs/progress/final/E_evidence_and_review.md)；[E 逐文件清单](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/code/thematic-friend/docs/progress/final/logs/E_W5_asset_inventory.json)；[项目来源及依赖说明](https://github.com/hansu650/thematic-friend-finder/blob/b51dd26c71573a2efd0e0e06a996b72df2f3a66d/code/thematic-friend/docs/THIRD_PARTY.md)。
 
 项目自己的 SVG 图标/贴纸与已附许可的依赖不应与待确认品牌素材混为一类。保留现有源说明及许可证；不把自动扫描或本清单当成完整法律评估。
+
+## 2026-12-10：A 的本轮处置决定
+
+我选择在本次 GitHub 文档收尾中保留现有外观和候选输入，不更换素材，也不删除历史重复字体。理由是本轮要接收并说明已经验证的实现；素材替换或删除会产生新的构建输入，需要另立版本并做对应复查。具体技术接收见 [W5 整合决定](./W5_integration_decision.md)。
+
+这是 A 的变更范围决定，已经完成；它不把上表 76 项最终 PENDING 改成 KEEP_WITH_BASIS，也不表示取得新许可。C 的回应、逐项最终依据和最终分发选择仍保留原状态。本轮实际素材改动为 NONE。
