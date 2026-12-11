@@ -1,6 +1,6 @@
 # A 的 W5 验收整合与 F 文档复核
 
-记录日期：2026-12-03，Asia/Shanghai。我整理了自己的 W1—W6 证据并完成了 F 既有材料的文档复核。前面各表保留 12 月 3 日基线和 12 月 4 日贡献表述；当前回交结论见文末 12 月 9 日更新；A 的技术接收与产品回应以 12 月 10 日决定为准。没有在本轮重跑应用测试，也没有代替任何成员签署人工验收。
+记录日期：2026-12-03，Asia/Shanghai。我整理了自己的 W1—W6 证据并完成了 F 既有材料的文档复核。前面各表保留 12 月 3 日基线和 12 月 4 日贡献表述；历史回交结论见文末各日期更新；最新接收情况见 12 月 11 日补充，A 的技术决定仍按对应日期与范围记录。没有在本轮重跑应用测试，也没有代替任何成员签署人工验收。
 
 ## A5 逐项状态
 
@@ -81,3 +81,13 @@ A5-01–A5-03 的既有技术结果保持原版本范围。A5-04 的技术回交
 | 独立复核、C 本人回应、真实设备观察、F 原始产物来源及第二人交接 | 按实际输入继续记录，不由 A 的决定代签。 |
 
 这份 GitHub 回交不需要新增照片、PPT 或视频。原有媒体和私人报告的课程准备继续单独完成。
+
+## 11 December update: accepted returns and new F build provenance
+
+I merged B #62/#63, D #64 and F #65 after reviewing their source-based records and passing PR checks. The combined main revision `f9da5f9db908ace0ead74c4278d3f25ee512096d` passed [all three CI jobs](https://github.com/hansu650/thematic-friend-finder/actions/runs/48741719262). The merge adds documentation and a build log only.
+
+F's [new build supplement](../../../code/thematic-friend/docs/progress/final/supplements/W5_F_build_handover.md) now provides the 11 December continuous output, source revision, exit status, actual JAR path and hash. I checked twelve test-class counts totalling 81, zero failures/errors/skips, BUILD SUCCESS and exit 0. I accept that submitted provenance chain for this new dated build. The old 4 December raw output remains NOT RECOVERABLE; its historical extract has not been rewritten.
+
+D's W6 facts are now received in [#64](https://github.com/hansu650/thematic-friend-finder/pull/64). B's two source-based supplements are received with their historical/personal and observation limits intact. My [public closeout](./W6_public_closeout.md) supplies the remaining account/product explanation, three sourced facts and my technical review of D. That work is attributed to me and does not sign C's or E's independent opinion.
+
+A5-04's new-date build-provenance follow-up is resolved. A5-05's technical decision is complete; actual team acceptance, real-device/participant observation and second-person handover remain separate activities. The [current public scope](../../21_github_completion_scope.md) distinguishes these statuses.

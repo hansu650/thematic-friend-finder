@@ -38,7 +38,8 @@ This return reviews existing W3 and W5 evidence only. It does not claim a new ru
 
 **Result and evidence:** Focused tests cover separate participant markers, repeated older acknowledgements and both acknowledgement/send transaction orders.
 
-- [Read-state tests](https://github.com/hansu650/thematic-friend-finder/blob/696c0456099086e9dfe6c8c502a7a273dac5e5e8/code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L84-L103)
+- [Participant-scoped and repeated acknowledgement tests](https://github.com/hansu650/thematic-friend-finder/blob/696c0456099086e9dfe6c8c502a7a273dac5e5e8/code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L143-L186)
+- [Both acknowledgement/send transaction orders](https://github.com/hansu650/thematic-friend-finder/blob/696c0456099086e9dfe6c8c502a7a273dac5e5e8/code/thematic-friend/src/test/java/com/example/thematicfriend/ConversationReadStateTests.java#L313-L384)
 - [Focused test log](https://github.com/hansu650/thematic-friend-finder/blob/696c0456099086e9dfe6c8c502a7a273dac5e5e8/code/thematic-friend/docs/progress/final/logs/D_W3_focused_tests_20261204.txt)
 
 ## English speaking script
@@ -68,3 +69,7 @@ The evidence is scoped to the cited revisions and a controlled local environment
 - [x] The speaking script is 80-120 words and makes no multi-node or all-network claim.
 - [x] All evidence links were opened successfully on 2026-12-11 / Asia/Shanghai.
 - [x] The file contains public presentation material only.
+
+## Integration note by A, 11 December 2026
+
+This return was merged in [#64](https://github.com/hansu650/thematic-friend-finder/pull/64). I corrected the read-state source locators to the participant acknowledgement and two transaction-order cases actually discussed above. The presentation wording, member attribution and historical results are unchanged; no new local runtime execution or E/C personal review is claimed by this citation correction.

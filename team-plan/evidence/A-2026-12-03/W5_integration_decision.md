@@ -28,3 +28,9 @@ My source/evidence review, B5-04 response, implementation choices and public Git
 B's independent review of A, C's own product/review responses, actual device/participant observations, F's missing provenance and second-person handover, and unresolved final asset decisions require their corresponding evidence. I have not signed those activities for someone else.
 
 No new photo, PPT or video is needed to submit this public decision. Final course media and private reflection stay in the separate course workflow. See [the current public return scope](../../21_github_completion_scope.md).
+
+## 11 December follow-up
+
+The decisions above retain their 10 December scope. I have now merged B #62/#63, D #64 and F #65. F's [new-date build record](../../../code/thematic-friend/docs/progress/final/supplements/W5_F_build_handover.md) supplies continuous output, the actual JAR path and hash for the 11 December 81-test build. I accept this new provenance chain; it does not reconstruct the unavailable 4 December raw output or complete a second-person handover.
+
+My [public technical closeout](./W6_public_closeout.md) supplies the outstanding source-based account/session explanation, current product judgement and presentation facts, and records my review of D's technical evidence. These additions are attributed to A. B/C/E personal or independent statements and unperformed human activities remain labelled rather than inferred from integration.
