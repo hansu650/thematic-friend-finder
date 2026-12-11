@@ -1,6 +1,6 @@
 # Mingle repository guide and evidence map
 
-Updated **9 December 2026, Asia/Shanghai**. Prepared by Qin Tian (A) to make the public project easy to inspect and cite. This index brings together the existing source, merged work, tests and dated evidence. See the [current public hand-in map](./21_github_completion_scope.md) for completed returns and remaining member actions. Each linked record retains its own execution date, version and scope.
+Updated **11 December 2026, Asia/Shanghai**. Prepared by Qin Tian (A) to make the public project easy to inspect and cite. This index brings together the existing source, merged work, tests and dated evidence. See the [current public hand-in map](./21_github_completion_scope.md) for the accepted closeout and the historical limits retained in individual records. Each linked record retains its own execution date, version and scope.
 
 Repository: [hansu650/thematic-friend-finder](https://github.com/hansu650/thematic-friend-finder). Start with the [project README](../README.md), then use the sections below for a specific claim. For a fixed version in a reflection, use the commit permalink attached to that evidence or GitHub's file permalink.
 
@@ -30,7 +30,7 @@ The design pack records the 14 November system. Its chat diagram predates the la
 | E Wu Zhuoda | Restricted report review (#14), safety regression (#20), W2/W5 permission/material evidence (#31), later research/design follow-ups (#52/#54/#55), and public W6 facts (#53). | [E evidence](../code/thematic-friend/docs/progress/final/E_evidence_and_review.md), [E handover](../code/thematic-friend/docs/progress/final/E_W5_handoff.md) |
 | F Song Peitong | Backup/restore tools (#13), saved build/recovery/operations evidence (#23), and reviewed W2/W3/W5/W6 returns (#56–#59). | [Reviewed W2/W3/W5/W6 return](../code/thematic-friend/docs/progress/final/F_evidence_and_review.md), [original W4 recovery](../code/thematic-friend/docs/progress/week4/F_recovery_record.md) |
 
-C/E/F already have implemented modules and saved verification evidence. E and F have now supplied their later W3/W6 material. C W3/W6 and D W6 individual supplements remain outstanding. F's submitted runtime extract is integrated with an explicit build-provenance follow-up; it does not establish a witnessed or byte-identical independent rebuild.
+All six members' public returns are now integrated within the accepted closeout scope. C supplied [W3 account design and the technical response to D](../code/thematic-friend/docs/progress/final/supplements/W3_C_account_design_review.md) in [#68](https://github.com/hansu650/thematic-friend-finder/pull/68) and [W6 presentation facts](../code/thematic-friend/docs/progress/final/supplements/W6_C_presentation_facts.md) in [#67](https://github.com/hansu650/thematic-friend-finder/pull/67). D supplied [W6 facts](../code/thematic-friend/docs/progress/final/supplements/W6_D_presentation_facts.md) in [#64](https://github.com/hansu650/thematic-friend-finder/pull/64). F's [11 December build-provenance supplement](../code/thematic-friend/docs/progress/final/supplements/W5_F_build_handover.md), merged in [#65](https://github.com/hansu650/thematic-friend-finder/pull/65), links the new continuous build output and actual JAR hash. The unavailable 4 December raw output and the historical handover limits remain separate; no additional public return is requested for this closeout.
 
 Historical research labels, upload accounts and personal participation are distinguished in the member records. A branch or PR label alone does not establish who personally drafted, ran or reviewed an item.
 
@@ -42,10 +42,10 @@ The `w1/` to `w6/` prefixes are retained task identifiers. Some early `w2/` deve
 |---|---|
 | W1 - research | [Original team research](../docs/research/week1/README.md); all six `w1/<member>-research` branches are retained. |
 | W2 - initial implementation and historical evidence | A baseline/discovery, B profile, C accounts, D conversation, E safety and F runtime branches; later B/C/D/E/F historical records are linked in the member table. |
-| W3 - integration and design supplements | A verification/design and interface review; B design review; D conversation contracts/concurrency; E report/receipt design and F backup/restore contracts. C's individual design supplement remains open. |
+| W3 - integration and design supplements | A verification/design and interface review; B design review; D conversation contracts/concurrency; E report/receipt design and F backup/restore contracts. C's account-design supplement and technical response to D are integrated in #68. |
 | W4 - product and reliability improvements | A confirmation/stickers, B usability, C acceptance, D retry, E safety regression and F recovery/operations evidence. |
-| W5 - integrated candidate and scoped acceptance | [Candidate identity and actual checks](./evidence/2026-11-28-candidate/README.md); A integration and B/C/D/E candidate records. F's submitted 4 December runtime extract is received; original build-artifact provenance and a real second-person handover remain open. |
-| W6 - evidence and presentation preparation | A's public archive; B/E/F sourced presentation facts. C/D supplements remain open. The final PPT need not be uploaded; recording and private reflections follow the course submission process. |
+| W5 - integrated candidate and scoped acceptance | [Candidate identity and actual checks](./evidence/2026-11-28-candidate/README.md); A integration and B/C/D/E candidate records. F's new 11 December continuous build provenance is integrated in #65. The original 4 December output remains NOT RECOVERABLE; historical recovery/handover records retain their stated scope. |
+| W6 - evidence and presentation preparation | A's public archive and B/C/D/E/F sourced presentation facts, including C #67 and D #64. The final PPT need not be uploaded; recording and private reflections follow the course submission process. |
 
 **Branch retention:** keep every W1-W6 task branch after merging. New branches use `w<week>/<member-letter>-<task>` without `codex/` or a date suffix. Task completion is recorded through actual changes and evidence; empty branches are not needed for private coursework.
 
@@ -60,7 +60,8 @@ The `w1/` to `w6/` prefixes are retained task identifiers. Some early `w2/` deve
 
 | Evidence | Version and supported scope |
 |---|---|
-| Current application baseline | [`d8609a3596eadb17a41a92fb0c47039d846a7a01`](https://github.com/hansu650/thematic-friend-finder/commit/d8609a3596eadb17a41a92fb0c47039d846a7a01), after D's #48. [CI run 47254760040](https://github.com/hansu650/thematic-friend-finder/actions/runs/47254760040) passed `verify`, `backup-windows` and `candidate-windows`. |
+| Latest tested integration | [`d342be17c04450795db9177954a49d547795e511`](https://github.com/hansu650/thematic-friend-finder/commit/d342be17c04450795db9177954a49d547795e511), after C #68/#67. [CI run 48757055372](https://github.com/hansu650/thematic-friend-finder/actions/runs/48757055372) passed `verify`, `backup-windows` and `candidate-windows`. Later navigation/status edits leave application, test, script and workflow inputs unchanged. |
+| 4 December integration baseline | [`d8609a3596eadb17a41a92fb0c47039d846a7a01`](https://github.com/hansu650/thematic-friend-finder/commit/d8609a3596eadb17a41a92fb0c47039d846a7a01), after D's #48, retains its own [passing CI](https://github.com/hansu650/thematic-friend-finder/actions/runs/47254760040) and dated evidence. |
 | Distributed candidate | Source `85a03f96e7c13937663762473070c5bcc7b0c6a9`; distributed JAR SHA-256 `fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273`. [Manifest, checks and limits](./evidence/2026-11-28-candidate/README.md). The binary ZIP was distributed locally; build instructions are public. |
 | Integration and recovery | [28 November regression/fix record](../code/thematic-friend/docs/releases/2026-11-28-a-recovery.md), plus the candidate's recorded startup, English and persistence checks. |
 | Member acceptance | B's candidate/UI checks, C's product/account checks, D's retry/boundary checks and E's permission checks are linked above. C rebuilt the candidate from the same source and records its own different JAR hash. |
@@ -69,9 +70,11 @@ The `w1/` to `w6/` prefixes are retained task identifiers. Some early `w2/` deve
 
 The distributed candidate and current main are separate evidence identities. Later main includes supplementary tests and evidence; test counts from different revisions are not added together. A documentation-only update does not create a new application test result.
 
-## Remaining assessment activities and product limits
+## Coursework follow-through and product limits
 
-The public source and technical evidence can be referenced now. The records continue to identify real-user/physical-device observations, named independent reviews, final asset choices and F's actual second-person handover and exact build-artifact provenance where these remain outstanding. C's response to D's account/session review and E's review of D are still pending in #48.
+The public source and technical evidence can be referenced now. C's technical response to D and C/D's presentation facts are received, and F's new-date build provenance is documented. The [final public hand-in map](./21_github_completion_scope.md) supersedes older missing-return reminders; there are no further public hand-in requests within the accepted scope.
+
+Dated evidence still distinguishes technical review from a named person's independent opinion, and controlled tests from actual device or participant activity. Classroom observations and the later startup walkthrough belong to their separate dated course records; they do not establish that a cold backup/restore was performed. Final asset decisions, narration, the group video and private reflections follow the coursework workflow below.
 
 The prototype runs as one local application with H2. Changing a password signs out the submitting session while other existing sessions remain active; current chat eligibility still depends on authentication and an active connection. Browser retry/concurrency evidence has a controlled scope, rather than establishing behaviour for every network condition or a multi-node deployment.
 
