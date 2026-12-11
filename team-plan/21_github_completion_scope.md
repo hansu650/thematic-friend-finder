@@ -10,22 +10,25 @@ A W6 return can consist of three to five sourced facts and one limitation. Final
 
 Keep all W1–W6 branches after merging. Branch history and the content actually delivered are recorded separately from human activity.
 
-## Current public hand-in map
+## Final public hand-in map
 
 “Received” means a submitted public record is integrated. “A supplement” means Qin Tian completed the remaining technical writing; it is not a newly received personal statement by that member.
 
 | Member | W1 | W2 | W3 | W4 | W5 | W6 | What remains outside the completed technical writing |
 |---|---|---|---|---|---|---|---|
-| A Qin Tian | Received | Received | Received | Received | Technical integration decision complete | Received; current closeout linked above | Actual team acceptance and the existing final coursework/material decisions. |
+| A Qin Tian | Received | Received | Received | Received | Technical integration decision complete | Received; current closeout linked above | Final recording, reflection and coursework submission remain in the separate course workflow. |
 | B Wang Yikai | Received with attribution limits: [#62](https://github.com/hansu650/thematic-friend-finder/pull/62) | Received | Received | Received | Scoped source review received: [#63](https://github.com/hansu650/thematic-friend-finder/pull/63) | Received | Unconfirmed historical details and B's own review remain labelled. Real-device/participant checks are NOT COVERED where stated; C's independent opinion is separate. |
-| C Tao Jiacheng | Received | Received | Account/session explanation supplied in A supplement | Received | Technical record received; A's product judgement recorded | Three sourced module facts supplied in A supplement | C's own response to D and independent opinion on B; personal/final material choices where still unconfirmed. No new C-authored W3/W6 return is claimed. |
-| D Zhou Ziyue | Received | Received | Received | Received | Received | Received: [#64](https://github.com/hansu650/thematic-friend-finder/pull/64) | E's independent opinion and C's response remain with those members. D's W6 technical writing is no longer missing. |
+| C Tao Jiacheng | Received | Received | Received: [#68](https://github.com/hansu650/thematic-friend-finder/pull/68), [account design and response to D](../code/thematic-friend/docs/progress/final/supplements/W3_C_account_design_review.md) | Received | Technical record received; A's product judgement recorded | Received: [#67](https://github.com/hansu650/thematic-friend-finder/pull/67), [presentation facts](../code/thematic-friend/docs/progress/final/supplements/W6_C_presentation_facts.md) | The submitted notes retain their personal acknowledgement and independent-review limits. No additional W3/W6 return or repeated test is required for this closeout. |
+| D Zhou Ziyue | Received | Received | Received | Received | Received | Received: [#64](https://github.com/hansu650/thematic-friend-finder/pull/64) | C's technical response is now received in #68. Historical independent-review fields retain their recorded scope. |
 | E Wu Zhuoda | Received | Received | Received | Received | Received with observation limits | Received: [#53](https://github.com/hansu650/thematic-friend-finder/pull/53) | E's actual personal observation scope and independent opinion on D. A has completed a separate technical integration review. |
-| F Song Peitong | Received | Received: [#56](https://github.com/hansu650/thematic-friend-finder/pull/56) | Received: [#57](https://github.com/hansu650/thematic-friend-finder/pull/57) | Received | New-date build provenance received: [#65](https://github.com/hansu650/thematic-friend-finder/pull/65) | Received: [#59](https://github.com/hansu650/thematic-friend-finder/pull/59) | The 4 December raw output is NOT RECOVERABLE. A real second-person operations handover is still NOT RUN. |
+| F Song Peitong | Received | Received: [#56](https://github.com/hansu650/thematic-friend-finder/pull/56) | Received: [#57](https://github.com/hansu650/thematic-friend-finder/pull/57) | Received | New-date build provenance received: [#65](https://github.com/hansu650/thematic-friend-finder/pull/65) | Received: [#59](https://github.com/hansu650/thematic-friend-finder/pull/59) | The 4 December raw output is NOT RECOVERABLE. Earlier records retain NOT RUN for the second-person operations handover; they do not describe later classroom startup activity. |
 
-The missing C technical explanations are now available through A's dated supplement, without inventing C's personal review or creating empty member-week branches. Existing C account/product and D messaging implementations were already integrated before this closeout.
+C's W3 and W6 returns are now integrated from C's own retained branches. A's earlier account/product supplement keeps its original date and attribution. Existing C account/product and D messaging implementations were already integrated before this documentation closeout.
 
 ## Completed on 11 December
+
+- Merged C's W3 [#68](https://github.com/hansu650/thematic-friend-finder/pull/68) as `adf2741868c73bc89afbab97bd0fdb935953864a` and W6 [#67](https://github.com/hansu650/thematic-friend-finder/pull/67) as `d342be17c04450795db9177954a49d547795e511`. Both were ready for review with passing PR CI. The final integration passed [Mingle Java CI #123](https://github.com/hansu650/thematic-friend-finder/actions/runs/48757055372).
+- Checked the two submitted Markdown files, 24 reference occurrences and 11 pinned source ranges. Production code, tests, scripts, build configuration and workflows remain unchanged. Keep `w3/c-design-review`, `w6/c-presentation-facts` and every other weekly branch.
 
 - Reviewed and merged B #62/#63, D #64 and F #65. B's two drafts were accepted as scoped factual documentation and marked ready before integration; their open personal/observation fields remain intact.
 - Verified that the four PRs only add four Markdown files and one build log. Their merged revision `f9da5f9db908ace0ead74c4278d3f25ee512096d` passed [all three CI jobs](https://github.com/hansu650/thematic-friend-finder/actions/runs/48741719262). Production source, tests, scripts, build configuration and workflows are unchanged from pre-merge main `696c0456099086e9dfe6c8c502a7a273dac5e5e8`.
@@ -33,20 +36,22 @@ The missing C technical explanations are now available through A's dated supplem
 - Checked F's new continuous build log and actual JAR path/hash. The 11 December 81-test build is separate from the original 79-test candidate and the unavailable 4 December raw output.
 - Retained the original historical logs and all four PR branches. No new local application run, physical-device observation, participant session or second-person handover was performed by this documentation work.
 
-## Minimum remaining returns: no new media requirement
+## Historical evidence limits retained after closure
 
-The following items require an actual person's statement or activity. They are not new implementation assignments, and the source-based technical writing does not need to be redone.
+The earlier records contain unconfirmed personal details and activities outside their measured scope. Keep those boundaries visible. They are not new public hand-in requirements, and the accepted technical records do not need to be rewritten or rerun.
 
-| Owner | Minimum actual addition |
+Qin Tian confirmed that the B/D follow-up no longer needs chasing and accepted B/E's existing public returns for this closeout. C subsequently supplied the missing W3/W6 technical documents. This status update does not create an independent review or certify an unrecorded test.
+
+| Owner | Boundary retained in the evidence |
 |---|---|
-| B | Confirm only supported historical details. If supplying B's named independent review, state the version read, own conclusion and reason. Unavailable historical detail can remain UNCONFIRMED. |
-| C | Read the prepared account/product explanation and record C's own response to D and review opinion on B. A's technical judgement and wording are already available. |
-| E | Identify the actual version/path inspected and the observation or reasoned opinion on D. Unremembered detail must not be reconstructed from automated results. |
-| B/C and the actual observer | Record any real phone/participant session: device/browser, task, help and outcome. If not performed, keep NOT COVERED. A photograph is not a prerequisite for the text record. |
-| F plus a second operator | Perform the agreed startup or cold backup/restore handover on isolated fictional data, then record environment, steps, help and result. Startup alone does not establish restore. |
+| B | Historical attribution and named-review fields remain limited to what the submitted records support. No additional public return is requested for this closeout. |
+| C | The technical response to D is received in #68. C's documents still distinguish it from personal acknowledgement and an independent opinion on B. |
+| E | The original observation scope and review limits remain as stated. No additional public return is requested for this closeout. |
+| B/C and the actual observer | Automated browser results keep their original scope. Actual classroom/device activity belongs to its separate dated course record; it is not inferred from CI. |
+| F plus a second operator | Historical build and recovery records keep their dates. A classroom startup walkthrough does not establish cold backup/restore. This update claims no new handover execution. |
 
-See [A's detailed remaining-action table](./evidence/A-2026-12-03/W6_public_closeout.md#remaining-actions-requiring-actual-people-or-activity) and the original member records for precise limitations. B's source supplements, D's W6 facts and F's new build can stay merged while these items remain visibly open.
+[A's earlier remaining-action table](./evidence/A-2026-12-03/W6_public_closeout.md#remaining-actions-requiring-actual-people-or-activity) is a dated record, not the current public submission checklist. The final map above supersedes its earlier missing-return reminders.
 
 ## Repository closure versus final coursework
 
-Public technical documentation and integration are complete for this closeout, with the boundaries above. This is not a declaration that every person's activity, final asset decision, rehearsal or coursework submission has happened. The final shared MMUTube URL and individual reflection template remain in the separate course submission workflow.
+Public technical documentation and integration are complete for this closeout, including C's W3/W6 returns. There are no further public hand-in requests within the accepted scope. Historical evidence limits remain visible. This is not a declaration that every person's activity, final asset decision, rehearsal or coursework submission has happened. The final shared MMUTube URL and individual reflection template remain in the separate course submission workflow.
