@@ -13,7 +13,7 @@ Source revision actually used: `696c0456099086e9dfe6c8c502a7a273dac5e5e8` (branc
 - [ID record](https://github.com/hansu650/thematic-friend-finder/blob/696c0456099086e9dfe6c8c502a7a273dac5e5e8/team-plan/evidence/2026-11-28-candidate/README.md)
 - [AR record](https://github.com/hansu650/thematic-friend-finder/blob/696c0456099086e9dfe6c8c502a7a273dac5e5e8/team-plan/evidence/A-2026-12-03/W5_acceptance_and_F_review.md)
 - Historical 100-line W5 extract (preserved byte-for-byte, unchanged): [F_W5_build_and_recovery.txt](../logs/F_W5_build_and_recovery.txt)
-- New-date continuous clean build log (2026-12-11): [W5_F_20261211_build.log](./logs/W5_F_20261211_build.log)
+- New-date continuous clean build log (2026-12-11): [W5_F_20261211_build.txt](./logs/W5_F_20261211_build.txt)
 
 ---
 
@@ -47,7 +47,7 @@ Per `OPERATIONS_HANDOVER.md`, a fresh clean build was executed on `2026-12-11` (
 | Artifact size & timestamp | `74,116,679` bytes; `1980-02-01 08:00:00 +08:00` (Spring Boot reproducible-build entry timestamp) |
 | Hash command | `Get-FileHash -LiteralPath '.\target\thematic-friend-0.0.1-SNAPSHOT.jar' -Algorithm SHA256` |
 | Actual JAR SHA-256 | `fbfac88545abf1b56b44f9249d8ef2e45d0e0cb50b3ccd19dbbc355ddc365273` (`FBFAC88545ABF1B56B44F9249D8EF2E45D0E0CB50B3CCD19DBBC355DDC365273`) |
-| Continuous raw log | [W5_F_20261211_build.log](./logs/W5_F_20261211_build.log) (618 lines; OS username redacted as `<REDACTED_OS_USER>`, all Maven/test/packaging/hash output preserved verbatim) |
+| Continuous raw log | [W5_F_20261211_build.txt](./logs/W5_F_20261211_build.txt) (618 lines; OS username redacted as `<REDACTED_OS_USER>`, all Maven/test/packaging/hash output preserved verbatim) |
 
 ### Version separation: 79-test candidate vs 81-test revisions
 
@@ -69,5 +69,5 @@ Per `OPERATIONS_HANDOVER.md`, a fresh clean build was executed on `2026-12-11` (
 
 - Actual activity and historical evidence are distinguished: YES — `2026-12-04` raw build provenance is marked `NOT RECOVERABLE` with its merged 100-line extract (`../logs/F_W5_build_and_recovery.txt`) untouched; the `2026-12-11` clean build on `696c0456` (81 tests) is recorded separately from both the `2026-11-28` candidate run (79 tests) and the `2026-12-04` extract.
 - Remaining limitations and next owner: Second-person live operations handover remains `NOT RUN` (next owner: F to coordinate with one teammate A/B/C/D/E to run `OPERATIONS_HANDOVER.md` on an isolated fictional database and record independent results); backup/restore remains a single-instance Windows PowerShell cold-backup workflow.
-- Supporting source/PR/log links checked: YES — all five pinned GitHub reference URLs (`696c0456`), the unchanged historical extract (`../logs/F_W5_build_and_recovery.txt`), the runbook (`../../../OPERATIONS_HANDOVER.md`), and the new continuous build log (`./logs/W5_F_20261211_build.log`) were checked.
+- Supporting source/PR/log links checked: YES — all five pinned GitHub reference URLs (`696c0456`), the unchanged historical extract (`../logs/F_W5_build_and_recovery.txt`), the runbook (`../../../OPERATIONS_HANDOVER.md`), and the new continuous build log (`./logs/W5_F_20261211_build.txt`) were checked.
 - No private coursework, credentials or runtime database attached: YES — only this supplement Markdown and the sanitized continuous build log (`started by <REDACTED_OS_USER>`) are committed; no H2 `*.mv.db` files, passwords, ZIP packages, or private coursework files are included.
